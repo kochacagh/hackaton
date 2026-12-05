@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # RE:HEAR baseline
 
 Fundament do wczytywania klipów i anotacji REHEAR, wysyłania WAV do API ASR,
@@ -146,3 +147,6 @@ Transkrypcje są zapisywane w `outputs/asr/`. Błędy, na przykład nieobsługiw
 format pliku lub problem z usługą ASR, pojawią się na stronie. Kliknięcie cytatu
 w odpowiedzi odtwarza wskazany fragment audio. Serwer jest dostępny wyłącznie
 lokalnie pod `http://127.0.0.1:8765`; zatrzymasz go przez `Ctrl+C`.
+=======
+# hackaton
+>>>>>>> 223937b49bbf6fbd8237266c03ca76e8d46c7a20
