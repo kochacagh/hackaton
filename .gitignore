@@ -1,7 +1,33 @@
-# Środowisko i sekrety
+# Śr
+# Python: środowiska wirtualne i cache
+
+# Python: środowiska wirtualne i cache
+.venv/
+venv/
+env/
+ENV/
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.tox/
+.nox/
+.coverage
+htmlcov/
+
+# Sekrety i konfiguracja lokalna
 .env
 .env.*
 !.env.example
+
+# Logi i pliki tymczasowe
+*.log
+*.tmp
+*.bak
+*.swp
+*.swo
 
 # System
 .DS_Store
@@ -12,23 +38,16 @@ desktop.ini
 .vscode/
 .idea/
 
-# Logi
-*.log
-
-# Python
-__pycache__/
-*.py[cod]
-venv/
-.venv/
-__pycache__
 # Node.js
 node_modules/
+npm-debug.log*
+yarn-debug.log*
+pnpm-debug.log*
+
+# Wyniki buildów
 dist/
 build/
 
-# Pliki tymczasowe
-*.tmp
-*.bak
+# Archiwa
+# *.zip
 
-REHAR.zip
-.pytest_cache
