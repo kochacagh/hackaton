@@ -1,0 +1,34 @@
+# Środowisko i sekrety
+.env
+.env.*
+!.env.example
+
+# System
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Edytory
+.vscode/
+.idea/
+
+# Logi
+*.log
+
+# Python
+__pycache__/
+*.py[cod]
+venv/
+.venv/
+__pycache__
+# Node.js
+node_modules/
+dist/
+build/
+
+# Pliki tymczasowe
+*.tmp
+*.bak
+
+REHAR.zip
+.pytest_cache
