@@ -1,0 +1,10 @@
+{
+  "clip": "overlap_0009_60s_5spk",
+  "question": "o co chodzi",
+  "answer": "Brak wystarczających danych w transkrypcji.",
+  "confidence": "low",
+  "evidence": [],
+  "abstained": true,
+  "reason": "insufficient_transcript_evidence",
+  "asr_warnings": []
+}

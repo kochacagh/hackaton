@@ -1,0 +1,52 @@
+{
+  "clip": "part012",
+  "audio_sha256": "eacea8828231fffc5285e79512c345b39a069cff7f4b9340181c3dea11d10a1f",
+  "diarization": {
+    "speakers": [
+      "Mówca 1",
+      "Mówca 2"
+    ],
+    "turns": [
+      {
+        "speaker": "Mówca 1",
+        "start": 0.03096875,
+        "end": 26.457218750000003
+      },
+      {
+        "speaker": "Mówca 2",
+        "start": 0.4697187500000001,
+        "end": 1.16159375
+      },
+      {
+        "speaker": "Mówca 1",
+        "start": 27.28409375,
+        "end": 31.95846875
+      },
+      {
+        "speaker": "Mówca 1",
+        "start": 32.24534375,
+        "end": 33.291593750000004
+      },
+      {
+        "speaker": "Mówca 1",
+        "start": 34.135343750000004,
+        "end": 45.64409375
+      },
+      {
+        "speaker": "Mówca 2",
+        "start": 45.89721875,
+        "end": 58.73909375
+      },
+      {
+        "speaker": "Mówca 1",
+        "start": 58.65471875,
+        "end": 59.17784375
+      },
+      {
+        "speaker": "Mówca 2",
+        "start": 58.84034375,
+        "end": 66.09
+      }
+    ]
+  }
+}

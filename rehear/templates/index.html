@@ -1,0 +1,482 @@
+<!doctype html>
+<html lang="pl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>RE:HEAR — pytania do nagrań</title>
+  <style>
+    :root {
+      color-scheme: light;
+      font-family: system-ui, -apple-system, "Segoe UI", sans-serif;
+      color: #172033;
+      background: #f3f5f9;
+    }
+    body { margin: 0; }
+    header {
+      padding: 22px max(20px, calc((100% - 900px) / 2));
+      color: white;
+      background: #172554;
+    }
+    header h1 { margin: 0; font-size: 1.35rem; }
+    header p { margin: 5px 0 0; color: #c7d2fe; }
+    main { max-width: 860px; margin: 28px auto; padding: 0 18px 40px; }
+    section {
+      margin-bottom: 16px;
+      padding: 20px;
+      border: 1px solid #e0e5ef;
+      border-radius: 12px;
+      background: white;
+      box-shadow: 0 3px 12px #1725540a;
+    }
+    label { display: block; margin-bottom: 8px; font-weight: 650; }
+    select, textarea {
+      box-sizing: border-box;
+      width: 100%;
+      padding: 11px 12px;
+      border: 1px solid #cbd5e1;
+      border-radius: 8px;
+      color: inherit;
+      background: white;
+      font: inherit;
+    }
+    textarea { min-height: 84px; resize: vertical; }
+    audio { display: block; width: 100%; margin-top: 16px; }
+    button {
+      padding: 10px 16px;
+      border: 0;
+      border-radius: 8px;
+      color: white;
+      background: #1d4ed8;
+      font: inherit;
+      font-weight: 650;
+      cursor: pointer;
+    }
+    button:hover { background: #1e40af; }
+    button:disabled { opacity: .6; cursor: wait; }
+    .hint, #status { color: #64748b; font-size: .92rem; }
+    #status { min-height: 1.4em; margin: 12px 0 0; }
+    #answer { margin: 0; white-space: pre-wrap; line-height: 1.55; }
+    #confidence { margin: 10px 0 0; color: #64748b; font-size: .9rem; }
+    #evidence { display: grid; gap: 8px; margin-top: 14px; }
+    .citation {
+      width: 100%;
+      text-align: left;
+      color: #1e3a8a;
+      background: #eff6ff;
+      font-weight: 500;
+    }
+    .citation:hover { background: #dbeafe; }
+    .drop-zone {
+      display: grid;
+      gap: 8px;
+      margin-top: 16px;
+      padding: 18px;
+      border: 2px dashed #94a3b8;
+      border-radius: 10px;
+      color: #334155;
+      text-align: center;
+      background: #f8fafc;
+      transition: background .15s, border-color .15s;
+    }
+    .drop-zone.drag-over { border-color: #2563eb; background: #eff6ff; }
+    .drop-zone input { justify-self: center; max-width: 100%; }
+    #upload-status { min-height: 1.4em; margin: 8px 0 0; }
+    #speaker-status { min-height: 1.4em; }
+    #speaker-turns { display: grid; gap: 6px; padding: 0; list-style: none; }
+    .speaker-turn {
+      width: 100%;
+      text-align: left;
+      color: #1e3a8a;
+      background: #eff6ff;
+      font-weight: 500;
+    }
+    #word-status { min-height: 1.4em; }
+    #speaker-words {
+      display: grid;
+      gap: 5px;
+      max-height: 320px;
+      overflow: auto;
+      padding-left: 20px;
+    }
+    .speaker-word {
+      padding: 6px 9px;
+      text-align: left;
+      color: #1e3a8a;
+      background: #eff6ff;
+      font-weight: 400;
+    }
+    .error { color: #b91c1c; }
+    .empty { color: #64748b; }
+    @media (max-width: 600px) {
+      main { margin-top: 16px; }
+      section { padding: 16px; }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>RE:HEAR</h1>
+    <p>Wybierz nagranie, odsłuchaj je i zadaj pytanie.</p>
+  </header>
+  <main>
+    <section>
+      <label for="clip">Nagranie</label>
+      <select id="clip" disabled>
+        <option>Wczytuję nagrania…</option>
+      </select>
+      <audio id="audio" controls preload="metadata"></audio>
+      <p class="hint">Kliknij cytat w odpowiedzi, aby przejść do wskazanego fragmentu.</p>
+      <p class="hint">
+        Nowe pliki WAV w <code>data\audio</code> pojawią się automatycznie i zostaną
+        wysłane do skonfigurowanej usługi ASR. Wymagany WAV PCM 16-bit, maks. 120 s.
+      </p>
+      <p class="hint">Obsługujemy nagrania po angielsku. Inny lub nierozpoznany język zostanie oznaczony.</p>
+      <p id="audio-errors" class="hint error" hidden></p>
+      <div id="drop-zone" class="drop-zone">
+        <strong>Przeciągnij nagranie WAV tutaj</strong>
+        <span>albo wybierz je z komputera:</span>
+        <input id="audio-file" type="file" accept=".wav,audio/wav">
+      </div>
+      <p id="upload-status" class="hint" role="status"></p>
+      <h2>Mówcy</h2>
+      <p id="speaker-status" class="hint" role="status"></p>
+      <ul id="speaker-turns"></ul>
+      <details id="word-view">
+        <summary>Słowa rozpoznane lokalnie z przypisanymi mówcami</summary>
+        <p id="word-status" class="hint" role="status"></p>
+        <ol id="speaker-words"></ol>
+      </details>
+    </section>
+    <section>
+      <form id="question-form">
+        <label for="question">O co chcesz zapytać?</label>
+        <textarea id="question" required maxlength="2000"
+          placeholder="Np. What did they say about the search?"></textarea>
+        <p class="hint">Nagrania są po angielsku. Możesz pytać po angielsku lub po polsku.</p>
+        <button id="submit" type="submit">Zapytaj</button>
+        <p id="status" role="status"></p>
+      </form>
+    </section>
+    <section id="answer-card" hidden>
+      <h2>Odpowiedź</h2>
+      <p id="answer"></p>
+      <p id="confidence"></p>
+      <div id="evidence"></div>
+    </section>
+    <p class="hint">Etykiety mówców są anonimowe (np. „Mówca 1”) i nie ustalają
+      prawdziwej tożsamości osoby.</p>
+  </main>
+  <script>
+    const clipSelect = document.getElementById("clip");
+    const audio = document.getElementById("audio");
+    const form = document.getElementById("question-form");
+    const questionInput = document.getElementById("question");
+    const submitButton = document.getElementById("submit");
+    const status = document.getElementById("status");
+    const answerCard = document.getElementById("answer-card");
+    const answerText = document.getElementById("answer");
+    const confidence = document.getElementById("confidence");
+    const evidence = document.getElementById("evidence");
+    const audioErrors = document.getElementById("audio-errors");
+    const dropZone = document.getElementById("drop-zone");
+    const audioFileInput = document.getElementById("audio-file");
+    const uploadStatus = document.getElementById("upload-status");
+    const speakerStatus = document.getElementById("speaker-status");
+    const speakerTurns = document.getElementById("speaker-turns");
+    const wordStatus = document.getElementById("word-status");
+    const speakerWords = document.getElementById("speaker-words");
+    let stopAt = null;
+    let clips = [];
+    let currentClip = null;
+    let questionPending = false;
+    let loadingClips = false;
+    let uploading = false;
+    let preferredClipId = null;
+    let uploadedClipId = null;
+
+    audio.addEventListener("timeupdate", () => {
+      if (stopAt !== null && audio.currentTime >= stopAt) {
+        audio.pause();
+        stopAt = null;
+      }
+    });
+
+    function selectClip(clip) {
+      currentClip = clip;
+      if (audio.dataset.clipId !== clip.id) {
+        stopAt = null;
+        audio.pause();
+        audio.dataset.clipId = clip.id;
+        audio.src = clip.audio_url;
+        audio.load();
+      }
+      submitButton.disabled = questionPending || !clip.asr_available;
+      if (questionPending) return;
+      const transcriptionFailed = [
+        "error",
+        "unsupported_language",
+        "language_unknown"
+      ].includes(clip.transcription_status);
+      status.classList.toggle("error", transcriptionFailed);
+      if (clip.transcription_status === "processing" ||
+          clip.transcription_status === "queued") {
+        status.textContent = `${clip.id} · transkrypcja w toku…`;
+      } else if (transcriptionFailed) {
+        status.textContent = `${clip.id} · ${clip.transcription_error}`;
+      } else if (!clip.asr_available) {
+        status.textContent = `${clip.id} · oczekuje na transkrypcję`;
+      } else {
+        status.textContent = `${clip.id} · ${clip.duration_sec.toFixed(1)} s`;
+      }
+      speakerTurns.replaceChildren();
+      speakerWords.replaceChildren();
+      const diarizationStatus = clip.diarization_status || "not_configured";
+      if (diarizationStatus === "complete") {
+        speakerStatus.classList.remove("error");
+        speakerStatus.textContent = clip.speakers.length
+          ? `Rozpoznano ${clip.speakers.length} anonimowych mówców. Kliknij segment, aby go odsłuchać.`
+          : "Nie wykryto mówców.";
+        for (const turn of clip.speaker_turns) {
+          const item = document.createElement("li");
+          const button = document.createElement("button");
+          button.type = "button";
+          button.className = "speaker-turn";
+          button.textContent =
+            `${turn.speaker} · ${turn.start.toFixed(2)}–${turn.end.toFixed(2)} s`;
+          button.addEventListener("click", () => {
+            audio.currentTime = turn.start;
+            stopAt = turn.end;
+            audio.play();
+          });
+          item.append(button);
+          speakerTurns.append(item);
+        }
+      } else if (diarizationStatus === "queued" ||
+                 diarizationStatus === "processing" ||
+                 diarizationStatus === "waiting_asr") {
+        speakerStatus.classList.remove("error");
+        speakerStatus.textContent = "Lokalna diarizacja mówców w toku…";
+      } else if (diarizationStatus === "error") {
+        speakerStatus.classList.add("error");
+        speakerStatus.textContent = `Błąd diarizacji: ${clip.diarization_error}`;
+      } else {
+        speakerStatus.classList.remove("error");
+        speakerStatus.textContent = clip.diarization_error ||
+          "Diarizacja wyłączona. Skonfiguruj REHEAR_HF_TOKEN w pliku .env.";
+      }
+      const wordStatusValue = clip.word_asr_status || "waiting_diarization";
+      wordStatus.classList.toggle("error", wordStatusValue === "error");
+      if (wordStatusValue === "complete") {
+        wordStatus.textContent = clip.speaker_words.length
+          ? `Lokalny ASR rozpoznał ${clip.speaker_words.length} słów.`
+          : "Lokalny ASR nie rozpoznał słów.";
+        for (const word of clip.speaker_words) {
+          const item = document.createElement("li");
+          const button = document.createElement("button");
+          const speakers = word.speakers.length
+            ? word.speakers.join(", ")
+            : "mówca nieprzypisany";
+          button.type = "button";
+          button.className = "speaker-word";
+          button.textContent =
+            `${word.text} · ${speakers} · ${word.start.toFixed(2)}–${word.end.toFixed(2)} s`;
+          button.addEventListener("click", () => {
+            audio.currentTime = word.start;
+            stopAt = word.end;
+            audio.play();
+          });
+          item.append(button);
+          speakerWords.append(item);
+        }
+      } else if (wordStatusValue === "queued" ||
+                 wordStatusValue === "processing") {
+        wordStatus.textContent = "Lokalne rozpoznawanie słów w toku…";
+      } else if (wordStatusValue === "error") {
+        wordStatus.textContent = clip.word_asr_error;
+      } else {
+        wordStatus.textContent = "Oczekiwanie na zakończenie diarizacji.";
+      }
+      if (clip.id === uploadedClipId) {
+        uploadStatus.classList.toggle("error", transcriptionFailed);
+        uploadStatus.textContent = transcriptionFailed
+          ? clip.transcription_error
+          : clip.asr_available
+            ? `Gotowe: ${clip.id} jest na liście i można o nie pytać.`
+            : `Wgrano ${clip.id}; trwa transkrypcja…`;
+      }
+    }
+
+    async function loadClips() {
+      if (loadingClips) return;
+      loadingClips = true;
+      try {
+        const response = await fetch("/api/clips");
+        if (!response.ok) throw new Error("Nie udało się wczytać listy nagrań.");
+        const result = await response.json();
+        clips = result.clips;
+        audioErrors.hidden = result.errors.length === 0;
+        audioErrors.textContent = result.errors
+          .map(item => `${item.file}: ${item.message}`)
+          .join("\n");
+        const previousClipId = clipSelect.value;
+        clipSelect.replaceChildren();
+        for (const clip of clips) {
+          const option = document.createElement("option");
+          option.value = clip.id;
+          const label = `${clip.id} · ${clip.duration_sec.toFixed(1)} s`;
+          let stateLabel = "";
+          if (clip.transcription_status === "processing" ||
+              clip.transcription_status === "queued") {
+            stateLabel = "transkrypcja…";
+          } else if (clip.transcription_status === "unsupported_language") {
+            stateLabel = "język nieobsługiwany";
+          } else if (clip.transcription_status === "language_unknown") {
+            stateLabel = "nie rozpoznano języka";
+          } else if (clip.transcription_status === "error") {
+            stateLabel = "błąd transkrypcji";
+          }
+          option.textContent = stateLabel ? `${label} · ${stateLabel}` : label;
+          option.dataset.audioUrl = clip.audio_url;
+          option.dataset.asrAvailable = String(clip.asr_available);
+          clipSelect.append(option);
+        }
+        clipSelect.disabled = clips.length === 0;
+        if (clips.length) {
+          const selected = clips.find(item => item.id === preferredClipId) ||
+            clips.find(item => item.id === previousClipId) || clips[0];
+          if (selected.id === preferredClipId) preferredClipId = null;
+          clipSelect.value = selected.id;
+          selectClip(selected);
+        } else {
+          currentClip = null;
+          submitButton.disabled = true;
+          status.textContent = "Brak nagrań. Dodaj plik WAV do data\\audio.";
+        }
+      } catch (error) {
+        status.textContent = error.message;
+        status.classList.add("error");
+      } finally {
+        loadingClips = false;
+      }
+    }
+
+    async function uploadFile(file) {
+      if (!file || uploading) return;
+      if (!file.name.toLowerCase().endsWith(".wav")) {
+        uploadStatus.textContent = "Wybierz plik WAV.";
+        uploadStatus.classList.add("error");
+        return;
+      }
+      if (file.size > 16 * 1024 * 1024) {
+        uploadStatus.textContent = "Plik może mieć maksymalnie 16 MiB.";
+        uploadStatus.classList.add("error");
+        return;
+      }
+
+      uploading = true;
+      audioFileInput.disabled = true;
+      uploadStatus.classList.remove("error");
+      uploadStatus.textContent = `Wgrywam ${file.name}…`;
+      try {
+        const response = await fetch(
+          `/api/upload?filename=${encodeURIComponent(file.name)}`,
+          { method: "POST", body: file }
+        );
+        const result = await response.json();
+        if (!response.ok) throw new Error(result.error || "Nie udało się wgrać pliku.");
+        uploadedClipId = result.id;
+        preferredClipId = result.id;
+        uploadStatus.textContent = `Wgrano ${file.name}. Dodaję do listy…`;
+        await loadClips();
+      } catch (error) {
+        uploadStatus.textContent = error.message;
+        uploadStatus.classList.add("error");
+      } finally {
+        uploading = false;
+        audioFileInput.disabled = false;
+        audioFileInput.value = "";
+      }
+    }
+
+    audioFileInput.addEventListener("change", () => {
+      if (audioFileInput.files.length) uploadFile(audioFileInput.files[0]);
+    });
+    dropZone.addEventListener("dragover", event => {
+      event.preventDefault();
+      dropZone.classList.add("drag-over");
+    });
+    dropZone.addEventListener("dragleave", () => {
+      dropZone.classList.remove("drag-over");
+    });
+    dropZone.addEventListener("drop", event => {
+      event.preventDefault();
+      dropZone.classList.remove("drag-over");
+      if (event.dataTransfer.files.length !== 1) {
+        uploadStatus.textContent = "Wgraj jedno nagranie WAV naraz.";
+        uploadStatus.classList.add("error");
+        return;
+      }
+      uploadFile(event.dataTransfer.files[0]);
+    });
+
+    clipSelect.addEventListener("change", () => {
+      const selected = clips.find(item => item.id === clipSelect.value);
+      if (selected) selectClip(selected);
+    });
+
+    form.addEventListener("submit", async event => {
+      event.preventDefault();
+      const question = questionInput.value.trim();
+      if (!question || !currentClip || !currentClip.asr_available) return;
+      questionPending = true;
+      submitButton.disabled = true;
+      status.classList.remove("error");
+      status.textContent = "Szukam odpowiedzi…";
+      evidence.replaceChildren();
+      answerCard.hidden = true;
+
+      try {
+        const response = await fetch("/api/ask", {
+          method: "POST",
+          headers: { "Content-Type": "application/json" },
+          body: JSON.stringify({ clip_id: clipSelect.value, question })
+        });
+        const result = await response.json();
+        if (!response.ok) throw new Error(result.error || "Nie udało się uzyskać odpowiedzi.");
+
+        answerText.textContent = result.answer;
+        confidence.textContent = result.abstained
+          ? "Brak wystarczających danych."
+          : `Pewność modelu: ${result.confidence}`;
+        for (const item of result.evidence) {
+          const citation = document.createElement("button");
+          citation.type = "button";
+          citation.className = "citation";
+          const speakers = item.speakers && item.speakers.length
+            ? ` · ${item.speakers.join(", ")}`
+            : "";
+          citation.textContent =
+            `[${item.segment_id} ${item.start.toFixed(2)}–${item.end.toFixed(2)} s${speakers}] ${item.text}`;
+          citation.addEventListener("click", () => {
+            audio.currentTime = item.start;
+            stopAt = item.end;
+            audio.play();
+          });
+          evidence.append(citation);
+        }
+        answerCard.hidden = false;
+        status.textContent = `Zapisano wynik: ${result.saved_as}`;
+      } catch (error) {
+        status.textContent = error.message;
+        status.classList.add("error");
+      } finally {
+        questionPending = false;
+        submitButton.disabled = !currentClip || !currentClip.asr_available;
+      }
+    });
+
+    loadClips();
+    window.setInterval(loadClips, 2500);
+  </script>
+</body>
+</html>

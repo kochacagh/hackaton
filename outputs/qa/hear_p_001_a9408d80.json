@@ -1,0 +1,20 @@
+{
+  "clip": "hear_p_001",
+  "question": "Who says: \\\"on the menu you can select a summarisation box which pops up and an audio player\\\"? Give the time interval.",
+  "answer": "Mówca 1",
+  "confidence": "high",
+  "evidence": [
+    {
+      "segment_id": "S001",
+      "start": 0.0,
+      "end": 6.64,
+      "text": "on the menu you can select a summarization box which pops up and an audio player.",
+      "speakers": [
+        "Mówca 1"
+      ]
+    }
+  ],
+  "abstained": false,
+  "reason": null,
+  "asr_warnings": []
+}

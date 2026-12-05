@@ -1,0 +1,45 @@
+{
+  "request": {
+    "file": "EN2002a_30s.wav",
+    "language": "auto",
+    "audio_mode": "raw"
+  },
+  "latency_sec": 5.875,
+  "response": {
+    "text": "Yeah, yeah, but I don't know about you, but usually in Windows, right click doesn't do anything, it opens a menu. A menu, yeah. It might be a bit weird for it to just start bringing up stuff. Yeah, to just have the same sort of video throughout. Yeah. Or just a button. I guess a button makes a bit more sense because otherwise you don't really know that.",
+    "language": "en",
+    "language_probability": 0.998,
+    "segments": [
+      {
+        "id": 1,
+        "start": 0.0,
+        "end": 8.0,
+        "text": " Yeah, yeah, but I don't know about you, but usually in Windows, right click doesn't do anything, it opens a menu."
+      },
+      {
+        "id": 2,
+        "start": 8.0,
+        "end": 14.0,
+        "text": " A menu, yeah. It might be a bit weird for it to just start bringing up stuff."
+      },
+      {
+        "id": 3,
+        "start": 14.0,
+        "end": 18.0,
+        "text": " Yeah, to just have the same sort of video throughout."
+      },
+      {
+        "id": 4,
+        "start": 18.0,
+        "end": 23.0,
+        "text": " Yeah. Or just a button."
+      },
+      {
+        "id": 5,
+        "start": 23.0,
+        "end": 29.72,
+        "text": " I guess a button makes a bit more sense because otherwise you don't really know that."
+      }
+    ]
+  }
+}

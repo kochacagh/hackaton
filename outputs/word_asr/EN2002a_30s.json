@@ -1,0 +1,284 @@
+{
+  "clip": "EN2002a_30s",
+  "audio_sha256": "55aa90540de2a01e6824ee2862d08763026d1752a3d7f6f8870015c74424e900",
+  "model": "small.en",
+  "diarization_signature": "4b22cae83564cc96f92b11d093555937347d9cc24d0b21eada39dd73a8a3550e",
+  "words": [
+    {
+      "start": 1.6399999999999988,
+      "end": 2.2799999999999994,
+      "text": "I",
+      "speakers": [
+        "Mówca 1",
+        "Mówca 2"
+      ]
+    },
+    {
+      "start": 2.2799999999999994,
+      "end": 2.92,
+      "text": "don't",
+      "speakers": [
+        "Mówca 2"
+      ]
+    },
+    {
+      "start": 2.92,
+      "end": 3.08,
+      "text": "know",
+      "speakers": [
+        "Mówca 2"
+      ]
+    },
+    {
+      "start": 3.08,
+      "end": 3.24,
+      "text": "about",
+      "speakers": [
+        "Mówca 2"
+      ]
+    },
+    {
+      "start": 3.24,
+      "end": 3.46,
+      "text": "you,",
+      "speakers": [
+        "Mówca 2"
+      ]
+    },
+    {
+      "start": 3.54,
+      "end": 3.68,
+      "text": "but",
+      "speakers": [
+        "Mówca 2"
+      ]
+    },
+    {
+      "start": 3.68,
+      "end": 4.12,
+      "text": "usually",
+      "speakers": [
+        "Mówca 2"
+      ]
+    },
+    {
+      "start": 4.12,
+      "end": 4.3,
+      "text": "in",
+      "speakers": [
+        "Mówca 2"
+      ]
+    },
+    {
+      "start": 4.3,
+      "end": 4.62,
+      "text": "Windows,",
+      "speakers": [
+        "Mówca 2"
+      ]
+    },
+    {
+      "start": 4.78,
+      "end": 5.0,
+      "text": "right",
+      "speakers": [
+        "Mówca 2"
+      ]
+    },
+    {
+      "start": 5.0,
+      "end": 5.56,
+      "text": "click,",
+      "speakers": [
+        "Mówca 2"
+      ]
+    },
+    {
+      "start": 5.9,
+      "end": 7.5,
+      "text": "opens",
+      "speakers": [
+        "Mówca 1",
+        "Mówca 2"
+      ]
+    },
+    {
+      "start": 7.5,
+      "end": 7.76,
+      "text": "a",
+      "speakers": [
+        "Mówca 2"
+      ]
+    },
+    {
+      "start": 7.76,
+      "end": 7.98,
+      "text": "menu,",
+      "speakers": [
+        "Mówca 2"
+      ]
+    },
+    {
+      "start": 10.02,
+      "end": 10.5,
+      "text": "or",
+      "speakers": [
+        "Mówca 1",
+        "Mówca 2"
+      ]
+    },
+    {
+      "start": 10.5,
+      "end": 19.58,
+      "text": "just",
+      "speakers": [
+        "Mówca 1",
+        "Mówca 2"
+      ]
+    },
+    {
+      "start": 21.44,
+      "end": 21.76,
+      "text": "a",
+      "speakers": [
+        "Mówca 2"
+      ]
+    },
+    {
+      "start": 21.76,
+      "end": 22.08,
+      "text": "button.",
+      "speakers": [
+        "Mówca 2"
+      ]
+    },
+    {
+      "start": 23.040000000000003,
+      "end": 23.6,
+      "text": "I",
+      "speakers": [
+        "Mówca 2"
+      ]
+    },
+    {
+      "start": 23.6,
+      "end": 23.74,
+      "text": "guess",
+      "speakers": [
+        "Mówca 2"
+      ]
+    },
+    {
+      "start": 23.74,
+      "end": 23.92,
+      "text": "the",
+      "speakers": [
+        "Mówca 2"
+      ]
+    },
+    {
+      "start": 23.92,
+      "end": 24.2,
+      "text": "button",
+      "speakers": [
+        "Mówca 2"
+      ]
+    },
+    {
+      "start": 24.2,
+      "end": 25.26,
+      "text": "makes",
+      "speakers": [
+        "Mówca 2"
+      ]
+    },
+    {
+      "start": 25.26,
+      "end": 25.56,
+      "text": "a",
+      "speakers": [
+        "Mówca 2"
+      ]
+    },
+    {
+      "start": 25.56,
+      "end": 25.68,
+      "text": "bit",
+      "speakers": [
+        "Mówca 2"
+      ]
+    },
+    {
+      "start": 25.68,
+      "end": 25.96,
+      "text": "more",
+      "speakers": [
+        "Mówca 2"
+      ]
+    },
+    {
+      "start": 25.96,
+      "end": 26.4,
+      "text": "sense,",
+      "speakers": [
+        "Mówca 1"
+      ]
+    },
+    {
+      "start": 26.64,
+      "end": 26.74,
+      "text": "because",
+      "speakers": [
+        "Mówca 1"
+      ]
+    },
+    {
+      "start": 26.74,
+      "end": 27.68,
+      "text": "otherwise",
+      "speakers": [
+        "Mówca 1"
+      ]
+    },
+    {
+      "start": 27.68,
+      "end": 27.92,
+      "text": "you",
+      "speakers": [
+        "Mówca 1"
+      ]
+    },
+    {
+      "start": 27.92,
+      "end": 28.1,
+      "text": "don't",
+      "speakers": [
+        "Mówca 1"
+      ]
+    },
+    {
+      "start": 28.1,
+      "end": 28.36,
+      "text": "really",
+      "speakers": [
+        "Mówca 1"
+      ]
+    },
+    {
+      "start": 28.36,
+      "end": 28.86,
+      "text": "know",
+      "speakers": [
+        "Mówca 1"
+      ]
+    },
+    {
+      "start": 28.86,
+      "end": 29.14,
+      "text": "that.",
+      "speakers": [
+        "Mówca 1"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,129 @@
+{
+  "request": {
+    "file": "hear_p_003.wav",
+    "language": "en",
+    "audio_mode": "raw"
+  },
+  "latency_sec": 6.828,
+  "response": {
+    "text": "which you probably already know. We want it to be original, something that people haven't thought of, it's not out in the shops. Trendy, appealing to a wide market, but not a hunk of metal. And user-friendly, grannies to kids, maybe even pooches, should be able to use it. Okay. First is the functional design. This is where we all go off and do our individual work. what needs need to be fulfilled by the product, what effect the product has to have, and how it's actually going to do that. Conceptual design, what we're thinking, how it's going to go, and then the detailed design, how we're actually going to put it into practice and make it work. Okay, right. We're going to practice with the pens and draw our favourite animal on the whiteboard. I'll go first.",
+    "language": "en",
+    "language_probability": 1.0,
+    "segments": [
+      {
+        "id": 1,
+        "start": 0.0,
+        "end": 0.92,
+        "text": " which you probably already know."
+      },
+      {
+        "id": 2,
+        "start": 2.06,
+        "end": 6.98,
+        "text": " We want it to be original, something that people haven't thought of,"
+      },
+      {
+        "id": 3,
+        "start": 7.02,
+        "end": 8.06,
+        "text": " it's not out in the shops."
+      },
+      {
+        "id": 4,
+        "start": 9.38,
+        "end": 14.82,
+        "text": " Trendy, appealing to a wide market, but not a hunk of metal."
+      },
+      {
+        "id": 5,
+        "start": 15.56,
+        "end": 20.12,
+        "text": " And user-friendly, grannies to kids, maybe even pooches,"
+      },
+      {
+        "id": 6,
+        "start": 20.2,
+        "end": 21.02,
+        "text": " should be able to use it."
+      },
+      {
+        "id": 7,
+        "start": 22.8,
+        "end": 23.16,
+        "text": " Okay."
+      },
+      {
+        "id": 8,
+        "start": 24.14,
+        "end": 25.96,
+        "text": " First is the functional design."
+      },
+      {
+        "id": 9,
+        "start": 26.74,
+        "end": 28.96,
+        "text": " This is where we all go off and do our individual work."
+      },
+      {
+        "id": 10,
+        "start": 30.0,
+        "end": 33.34,
+        "text": " what needs need to be fulfilled by the product,"
+      },
+      {
+        "id": 11,
+        "start": 34.06,
+        "end": 36.02,
+        "text": " what effect the product has to have,"
+      },
+      {
+        "id": 12,
+        "start": 36.68,
+        "end": 38.6,
+        "text": " and how it's actually going to do that."
+      },
+      {
+        "id": 13,
+        "start": 39.76,
+        "end": 43.94,
+        "text": " Conceptual design, what we're thinking, how it's going to go,"
+      },
+      {
+        "id": 14,
+        "start": 44.28,
+        "end": 45.46,
+        "text": " and then the detailed design,"
+      },
+      {
+        "id": 15,
+        "start": 45.56,
+        "end": 47.76,
+        "text": " how we're actually going to put it into practice and make it work."
+      },
+      {
+        "id": 16,
+        "start": 50.36,
+        "end": 51.58,
+        "text": " Okay, right."
+      },
+      {
+        "id": 17,
+        "start": 51.88,
+        "end": 53.84,
+        "text": " We're going to practice with the pens"
+      },
+      {
+        "id": 18,
+        "start": 53.84,
+        "end": 58.18,
+        "text": " and draw our favourite animal on the whiteboard."
+      },
+      {
+        "id": 19,
+        "start": 58.18,
+        "end": 59.04,
+        "text": " I'll go first."
+      }
+    ]
+  }
+}

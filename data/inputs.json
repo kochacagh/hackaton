@@ -1,0 +1,32 @@
+[
+  {
+    "id": "hear_p_001",
+    "audio": "audio/hear_p_001.wav",
+    "duration_sec": 60.0
+  },
+  {
+    "id": "hear_p_002",
+    "audio": "audio/hear_p_002.wav",
+    "duration_sec": 60.0
+  },
+  {
+    "id": "hear_p_003",
+    "audio": "audio/hear_p_003.wav",
+    "duration_sec": 60.0
+  },
+  {
+    "id": "hear_p_004",
+    "audio": "audio/hear_p_004.wav",
+    "duration_sec": 60.0
+  },
+  {
+    "id": "hear_p_005",
+    "audio": "audio/hear_p_005.wav",
+    "duration_sec": 60.0
+  },
+  {
+    "id": "hear_p_006",
+    "audio": "audio/hear_p_006.wav",
+    "duration_sec": 60.0
+  }
+]

@@ -1,0 +1,87 @@
+{
+  "request": {
+    "file": "overlap_0009_60s_5spk.wav",
+    "language": "auto",
+    "audio_mode": "raw"
+  },
+  "latency_sec": 7.39,
+  "response": {
+    "text": "Când am intrat, cedea acolo la fereastră și se uita la ei. Mulți au decida din cauza condițiilor, bolilor sau erau executați, corpurile lor fiind îngropate în morminte comune din preajmă. Unii dispun și de o excreșcență în zona ciocului. Deși au fost judecate într-o tădare și condamna la moarte, nu se știe că te mălțeșteați pe complot. La acestea s-adaugă locul filmării, puține fiind serialele TV care au fost filmate într-o închisoare propriu-zisă. A, au capacitatea de plină de exercițiu. Să faceți cum voi învăța eu și habar să n-aveți. În urmă cu două săptămâni, pompierau interveniu la aceleași măl, după izbunirea unui incendiu. Ei au rășit să mobilizeze în cele din urmă o puternică forță de avioane de vânătoare care se spune de atacul ei. Aveai un model în familie, cineva căruia să-i calci pe urme? Au transmis luni reprezentanții cosilului județean Sibiu. Actele normative care reglimatează organizarea și funcționarea autorității",
+    "language": "ro",
+    "language_probability": 0.996,
+    "segments": [
+      {
+        "id": 1,
+        "start": 0.0,
+        "end": 3.48,
+        "text": " Când am intrat, cedea acolo la fereastră și se uita la ei."
+      },
+      {
+        "id": 2,
+        "start": 4.44,
+        "end": 11.18,
+        "text": " Mulți au decida din cauza condițiilor, bolilor sau erau executați, corpurile lor fiind îngropate în morminte comune din preajmă."
+      },
+      {
+        "id": 3,
+        "start": 11.6,
+        "end": 15.0,
+        "text": " Unii dispun și de o excreșcență în zona ciocului."
+      },
+      {
+        "id": 4,
+        "start": 15.9,
+        "end": 21.0,
+        "text": " Deși au fost judecate într-o tădare și condamna la moarte, nu se știe că te mălțeșteați pe complot."
+      },
+      {
+        "id": 5,
+        "start": 21.76,
+        "end": 28.54,
+        "text": " La acestea s-adaugă locul filmării, puține fiind serialele TV care au fost filmate într-o închisoare propriu-zisă."
+      },
+      {
+        "id": 6,
+        "start": 28.54,
+        "end": 31.9,
+        "text": " A, au capacitatea de plină de exercițiu."
+      },
+      {
+        "id": 7,
+        "start": 32.62,
+        "end": 35.18,
+        "text": " Să faceți cum voi învăța eu și habar să n-aveți."
+      },
+      {
+        "id": 8,
+        "start": 35.42,
+        "end": 39.2,
+        "text": " În urmă cu două săptămâni, pompierau interveniu la aceleași măl, după izbunirea unui incendiu."
+      },
+      {
+        "id": 9,
+        "start": 39.78,
+        "end": 46.04,
+        "text": " Ei au rășit să mobilizeze în cele din urmă o puternică forță de avioane de vânătoare care se spune de atacul ei."
+      },
+      {
+        "id": 10,
+        "start": 46.8,
+        "end": 50.14,
+        "text": " Aveai un model în familie, cineva căruia să-i calci pe urme?"
+      },
+      {
+        "id": 11,
+        "start": 50.9,
+        "end": 55.14,
+        "text": " Au transmis luni reprezentanții cosilului județean Sibiu."
+      },
+      {
+        "id": 12,
+        "start": 55.14,
+        "end": 59.94,
+        "text": " Actele normative care reglimatează organizarea și funcționarea autorității"
+      }
+    ]
+  }
+}

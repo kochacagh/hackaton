@@ -1,0 +1,6404 @@
+[
+  {
+    "id": "hear_p_001",
+    "audio": "audio/hear_p_001.wav",
+    "duration_sec": 60.0,
+    "sha256": "755c80a83fcff086d415d9958e4eda6f7865d72b146ded5b360c48ab3b378635",
+    "meeting_id": "EN2002a",
+    "source_start_sec": 60,
+    "artificial_noise_global_snr_db": null,
+    "segments": [
+      {
+        "speaker": "C",
+        "start_sec": 0,
+        "end_sec": 6.96,
+        "text": "on the menu you can select a summarisation box which pops up and an audio player"
+      },
+      {
+        "speaker": "D",
+        "start_sec": 8.208,
+        "end_sec": 8.674,
+        "text": "Right"
+      },
+      {
+        "speaker": "C",
+        "start_sec": 8.768,
+        "end_sec": 24.808,
+        "text": "Um and a s I think the search works as well so you could pop up a search And it loads up um just the background window is empty and um so when you start you have to either open open a particular observation or do a search and open it through that"
+      },
+      {
+        "speaker": "C",
+        "start_sec": 26.464,
+        "end_sec": 27.104,
+        "text": "Does that make sense"
+      },
+      {
+        "speaker": "C",
+        "start_sec": 28.576,
+        "end_sec": 43.984,
+        "text": "Um the transcription box has got a summarise but button which doesn't do anything yet Um now I wonder wh how we wanna do you know we want a pop-up window with the speaker characterisation"
+      },
+      {
+        "speaker": "C",
+        "start_sec": 46.167,
+        "end_sec": 60,
+        "text": "Um either we could do that you know when does the pop-up come Either we can when you click on the the I_D_ any sort of I_D_ in the transcription box or we can put an extra button extra few buttons next to the summarise"
+      },
+      {
+        "speaker": "D",
+        "start_sec": 46.183,
+        "end_sec": 46.808,
+        "text": "D yeah"
+      },
+      {
+        "speaker": "A",
+        "start_sec": 46.656,
+        "end_sec": 47.034,
+        "text": "Hmm"
+      }
+    ],
+    "words": [
+      {
+        "speaker": "C",
+        "start_sec": 0.06,
+        "end_sec": 0.15,
+        "text": "on"
+      },
+      {
+        "speaker": "C",
+        "start_sec": 0.15,
+        "end_sec": 0.21,
+        "text": "the"
+      },
+      {
+        "speaker": "C",
+        "start_sec": 0.21,
+        "end_sec": 0.98,
+        "text": "menu"
+      },
+      {
+        "speaker": "C",
+        "start_sec": 0.98,
+        "end_sec": 1.18,
+        "text": "you"
+      },
+      {
+        "speaker": "C",
+        "start_sec": 1.18,
+        "end_sec": 1.66,
+        "text": "can"
+      },
+      {
+        "speaker": "C",
+        "start_sec": 1.66,
+        "end_sec": 2.46,
+        "text": "select"
+      },
+      {
+        "speaker": "C",
+        "start_sec": 2.46,
+        "end_sec": 2.69,
+        "text": "a"
+      },
+      {
+        "speaker": "C",
+        "start_sec": 2.69,
+        "end_sec": 3.41,
+        "text": "summarisation"
+      },
+      {
+        "speaker": "C",
+        "start_sec": 3.41,
+        "end_sec": 3.94,
+        "text": "box"
+      },
+      {
+        "speaker": "C",
+        "start_sec": 3.94,
+        "end_sec": 4.13,
+        "text": "which"
+      },
+      {
+        "speaker": "C",
+        "start_sec": 4.13,
+        "end_sec": 4.42,
+        "text": "pops"
+      },
+      {
+        "speaker": "C",
+        "start_sec": 4.42,
+        "end_sec": 5.11,
+        "text": "up"
+      },
+      {
+        "speaker": "C",
+        "start_sec": 5.11,
+        "end_sec": 5.89,
+        "text": "and"
+      },
+      {
+        "speaker": "C",
+        "start_sec": 5.89,
+        "end_sec": 6.02,
+        "text": "an"
+      },
+      {
+        "speaker": "C",
+        "start_sec": 6.02,
+        "end_sec": 6.31,
+        "text": "audio"
+      },
+      {
+        "speaker": "C",
+        "start_sec": 6.31,
+        "end_sec": 6.81,
+        "text": "player"
+      },
+      {
+        "speaker": "D",
+        "start_sec": 8.23,
+        "end_sec": 8.55,
+        "text": "Right"
+      },
+      {
+        "speaker": "C",
+        "start_sec": 8.79,
+        "end_sec": 9.09,
+        "text": "Um"
+      },
+      {
+        "speaker": "C",
+        "start_sec": 9.09,
+        "end_sec": 9.26,
+        "text": "and"
+      },
+      {
+        "speaker": "C",
+        "start_sec": 9.26,
+        "end_sec": 9.32,
+        "text": "a"
+      },
+      {
+        "speaker": "C",
+        "start_sec": 9.32,
+        "end_sec": 9.53,
+        "text": "s"
+      },
+      {
+        "speaker": "C",
+        "start_sec": 9.53,
+        "end_sec": 9.65,
+        "text": "I"
+      },
+      {
+        "speaker": "C",
+        "start_sec": 9.65,
+        "end_sec": 9.84,
+        "text": "think"
+      },
+      {
+        "speaker": "C",
+        "start_sec": 9.84,
+        "end_sec": 9.9,
+        "text": "the"
+      },
+      {
+        "speaker": "C",
+        "start_sec": 9.9,
+        "end_sec": 10.18,
+        "text": "search"
+      },
+      {
+        "speaker": "C",
+        "start_sec": 10.18,
+        "end_sec": 11.04,
+        "text": "works"
+      },
+      {
+        "speaker": "C",
+        "start_sec": 11.04,
+        "end_sec": 11.15,
+        "text": "as"
+      },
+      {
+        "speaker": "C",
+        "start_sec": 11.15,
+        "end_sec": 11.52,
+        "text": "well"
+      },
+      {
+        "speaker": "C",
+        "start_sec": 11.52,
+        "end_sec": 11.68,
+        "text": "so"
+      },
+      {
+        "speaker": "C",
+        "start_sec": 11.68,
+        "end_sec": 11.74,
+        "text": "you"
+      },
+      {
+        "speaker": "C",
+        "start_sec": 11.74,
+        "end_sec": 11.83,
+        "text": "could"
+      },
+      {
+        "speaker": "C",
+        "start_sec": 11.83,
+        "end_sec": 12.07,
+        "text": "pop"
+      },
+      {
+        "speaker": "C",
+        "start_sec": 12.07,
+        "end_sec": 12.22,
+        "text": "up"
+      },
+      {
+        "speaker": "C",
+        "start_sec": 12.22,
+        "end_sec": 12.28,
+        "text": "a"
+      },
+      {
+        "speaker": "C",
+        "start_sec": 12.28,
+        "end_sec": 13.04,
+        "text": "search"
+      },
+      {
+        "speaker": "C",
+        "start_sec": 13.04,
+        "end_sec": 13.38,
+        "text": "And"
+      },
+      {
+        "speaker": "C",
+        "start_sec": 13.38,
+        "end_sec": 13.53,
+        "text": "it"
+      },
+      {
+        "speaker": "C",
+        "start_sec": 13.53,
+        "end_sec": 13.81,
+        "text": "loads"
+      },
+      {
+        "speaker": "C",
+        "start_sec": 13.81,
+        "end_sec": 14.19,
+        "text": "up"
+      },
+      {
+        "speaker": "C",
+        "start_sec": 14.19,
+        "end_sec": 14.69,
+        "text": "um"
+      },
+      {
+        "speaker": "C",
+        "start_sec": 14.69,
+        "end_sec": 15.02,
+        "text": "just"
+      },
+      {
+        "speaker": "C",
+        "start_sec": 15.02,
+        "end_sec": 15.1,
+        "text": "the"
+      },
+      {
+        "speaker": "C",
+        "start_sec": 15.1,
+        "end_sec": 15.57,
+        "text": "background"
+      },
+      {
+        "speaker": "C",
+        "start_sec": 15.57,
+        "end_sec": 15.79,
+        "text": "window"
+      },
+      {
+        "speaker": "C",
+        "start_sec": 15.79,
+        "end_sec": 16.03,
+        "text": "is"
+      },
+      {
+        "speaker": "C",
+        "start_sec": 16.03,
+        "end_sec": 16.65,
+        "text": "empty"
+      },
+      {
+        "speaker": "C",
+        "start_sec": 16.65,
+        "end_sec": 17.2,
+        "text": "and"
+      },
+      {
+        "speaker": "C",
+        "start_sec": 17.2,
+        "end_sec": 18.08,
+        "text": "um"
+      },
+      {
+        "speaker": "C",
+        "start_sec": 18.08,
+        "end_sec": 19.09,
+        "text": "so"
+      },
+      {
+        "speaker": "C",
+        "start_sec": 19.09,
+        "end_sec": 19.29,
+        "text": "when"
+      },
+      {
+        "speaker": "C",
+        "start_sec": 19.29,
+        "end_sec": 19.39,
+        "text": "you"
+      },
+      {
+        "speaker": "C",
+        "start_sec": 19.39,
+        "end_sec": 19.75,
+        "text": "start"
+      },
+      {
+        "speaker": "C",
+        "start_sec": 19.75,
+        "end_sec": 19.86,
+        "text": "you"
+      },
+      {
+        "speaker": "C",
+        "start_sec": 19.86,
+        "end_sec": 20.03,
+        "text": "have"
+      },
+      {
+        "speaker": "C",
+        "start_sec": 20.03,
+        "end_sec": 20.16,
+        "text": "to"
+      },
+      {
+        "speaker": "C",
+        "start_sec": 20.16,
+        "end_sec": 20.34,
+        "text": "either"
+      },
+      {
+        "speaker": "C",
+        "start_sec": 20.34,
+        "end_sec": 20.51,
+        "text": "open"
+      },
+      {
+        "speaker": "C",
+        "start_sec": 20.51,
+        "end_sec": 21.6,
+        "text": "open"
+      },
+      {
+        "speaker": "C",
+        "start_sec": 21.6,
+        "end_sec": 21.73,
+        "text": "a"
+      },
+      {
+        "speaker": "C",
+        "start_sec": 21.73,
+        "end_sec": 22.44,
+        "text": "particular"
+      },
+      {
+        "speaker": "C",
+        "start_sec": 22.44,
+        "end_sec": 22.93,
+        "text": "observation"
+      },
+      {
+        "speaker": "C",
+        "start_sec": 22.93,
+        "end_sec": 23.06,
+        "text": "or"
+      },
+      {
+        "speaker": "C",
+        "start_sec": 23.06,
+        "end_sec": 23.19,
+        "text": "do"
+      },
+      {
+        "speaker": "C",
+        "start_sec": 23.19,
+        "end_sec": 23.24,
+        "text": "a"
+      },
+      {
+        "speaker": "C",
+        "start_sec": 23.24,
+        "end_sec": 23.85,
+        "text": "search"
+      },
+      {
+        "speaker": "C",
+        "start_sec": 23.85,
+        "end_sec": 24.06,
+        "text": "and"
+      },
+      {
+        "speaker": "C",
+        "start_sec": 24.06,
+        "end_sec": 24.28,
+        "text": "open"
+      },
+      {
+        "speaker": "C",
+        "start_sec": 24.28,
+        "end_sec": 24.4,
+        "text": "it"
+      },
+      {
+        "speaker": "C",
+        "start_sec": 24.4,
+        "end_sec": 24.56,
+        "text": "through"
+      },
+      {
+        "speaker": "C",
+        "start_sec": 24.56,
+        "end_sec": 24.75,
+        "text": "that"
+      },
+      {
+        "speaker": "C",
+        "start_sec": 26.48,
+        "end_sec": 26.57,
+        "text": "Does"
+      },
+      {
+        "speaker": "C",
+        "start_sec": 26.57,
+        "end_sec": 26.68,
+        "text": "that"
+      },
+      {
+        "speaker": "C",
+        "start_sec": 26.68,
+        "end_sec": 26.77,
+        "text": "make"
+      },
+      {
+        "speaker": "C",
+        "start_sec": 26.77,
+        "end_sec": 27.07,
+        "text": "sense"
+      },
+      {
+        "speaker": "C",
+        "start_sec": 28.61,
+        "end_sec": 30.1,
+        "text": "Um"
+      },
+      {
+        "speaker": "C",
+        "start_sec": 30.1,
+        "end_sec": 31.07,
+        "text": "the"
+      },
+      {
+        "speaker": "C",
+        "start_sec": 31.07,
+        "end_sec": 32.03,
+        "text": "transcription"
+      },
+      {
+        "speaker": "C",
+        "start_sec": 32.03,
+        "end_sec": 32.45,
+        "text": "box"
+      },
+      {
+        "speaker": "C",
+        "start_sec": 32.45,
+        "end_sec": 32.6,
+        "text": "has"
+      },
+      {
+        "speaker": "C",
+        "start_sec": 32.6,
+        "end_sec": 32.81,
+        "text": "got"
+      },
+      {
+        "speaker": "C",
+        "start_sec": 32.81,
+        "end_sec": 32.85,
+        "text": "a"
+      },
+      {
+        "speaker": "C",
+        "start_sec": 32.85,
+        "end_sec": 33.35,
+        "text": "summarise"
+      },
+      {
+        "speaker": "C",
+        "start_sec": 33.35,
+        "end_sec": 33.61,
+        "text": "but"
+      },
+      {
+        "speaker": "C",
+        "start_sec": 33.61,
+        "end_sec": 34.0,
+        "text": "button"
+      },
+      {
+        "speaker": "C",
+        "start_sec": 34.0,
+        "end_sec": 34.23,
+        "text": "which"
+      },
+      {
+        "speaker": "C",
+        "start_sec": 34.23,
+        "end_sec": 34.47,
+        "text": "doesn't"
+      },
+      {
+        "speaker": "C",
+        "start_sec": 34.47,
+        "end_sec": 34.58,
+        "text": "do"
+      },
+      {
+        "speaker": "C",
+        "start_sec": 34.58,
+        "end_sec": 34.97,
+        "text": "anything"
+      },
+      {
+        "speaker": "C",
+        "start_sec": 34.97,
+        "end_sec": 36.03,
+        "text": "yet"
+      },
+      {
+        "speaker": "C",
+        "start_sec": 36.03,
+        "end_sec": 37.25,
+        "text": "Um"
+      },
+      {
+        "speaker": "C",
+        "start_sec": 37.25,
+        "end_sec": 38.55,
+        "text": "now"
+      },
+      {
+        "speaker": "C",
+        "start_sec": 38.55,
+        "end_sec": 38.69,
+        "text": "I"
+      },
+      {
+        "speaker": "C",
+        "start_sec": 38.69,
+        "end_sec": 39.04,
+        "text": "wonder"
+      },
+      {
+        "speaker": "C",
+        "start_sec": 39.04,
+        "end_sec": 39.22,
+        "text": "wh"
+      },
+      {
+        "speaker": "C",
+        "start_sec": 39.22,
+        "end_sec": 39.42,
+        "text": "how"
+      },
+      {
+        "speaker": "C",
+        "start_sec": 39.42,
+        "end_sec": 39.56,
+        "text": "we"
+      },
+      {
+        "speaker": "C",
+        "start_sec": 39.56,
+        "end_sec": 39.82,
+        "text": "wanna"
+      },
+      {
+        "speaker": "C",
+        "start_sec": 39.82,
+        "end_sec": 40.33,
+        "text": "do"
+      },
+      {
+        "speaker": "C",
+        "start_sec": 40.33,
+        "end_sec": 40.48,
+        "text": "you"
+      },
+      {
+        "speaker": "C",
+        "start_sec": 40.48,
+        "end_sec": 41.44,
+        "text": "know"
+      },
+      {
+        "speaker": "C",
+        "start_sec": 41.44,
+        "end_sec": 41.56,
+        "text": "we"
+      },
+      {
+        "speaker": "C",
+        "start_sec": 41.56,
+        "end_sec": 41.75,
+        "text": "want"
+      },
+      {
+        "speaker": "C",
+        "start_sec": 41.75,
+        "end_sec": 41.8,
+        "text": "a"
+      },
+      {
+        "speaker": "C",
+        "start_sec": 41.8,
+        "end_sec": 42.18,
+        "text": "pop-up"
+      },
+      {
+        "speaker": "C",
+        "start_sec": 42.18,
+        "end_sec": 42.43,
+        "text": "window"
+      },
+      {
+        "speaker": "C",
+        "start_sec": 42.43,
+        "end_sec": 42.57,
+        "text": "with"
+      },
+      {
+        "speaker": "C",
+        "start_sec": 42.57,
+        "end_sec": 42.67,
+        "text": "the"
+      },
+      {
+        "speaker": "C",
+        "start_sec": 42.67,
+        "end_sec": 43.01,
+        "text": "speaker"
+      },
+      {
+        "speaker": "C",
+        "start_sec": 43.01,
+        "end_sec": 43.91,
+        "text": "characterisation"
+      },
+      {
+        "speaker": "C",
+        "start_sec": 46.2,
+        "end_sec": 46.95,
+        "text": "Um"
+      },
+      {
+        "speaker": "D",
+        "start_sec": 46.38,
+        "end_sec": 46.41,
+        "text": "D"
+      },
+      {
+        "speaker": "D",
+        "start_sec": 46.41,
+        "end_sec": 46.62,
+        "text": "yeah"
+      },
+      {
+        "speaker": "A",
+        "start_sec": 46.69,
+        "end_sec": 46.87,
+        "text": "Hmm"
+      },
+      {
+        "speaker": "C",
+        "start_sec": 46.95,
+        "end_sec": 47.28,
+        "text": "either"
+      },
+      {
+        "speaker": "C",
+        "start_sec": 47.28,
+        "end_sec": 47.39,
+        "text": "we"
+      },
+      {
+        "speaker": "C",
+        "start_sec": 47.39,
+        "end_sec": 47.51,
+        "text": "could"
+      },
+      {
+        "speaker": "C",
+        "start_sec": 47.51,
+        "end_sec": 47.69,
+        "text": "do"
+      },
+      {
+        "speaker": "C",
+        "start_sec": 47.69,
+        "end_sec": 48.19,
+        "text": "that"
+      },
+      {
+        "speaker": "C",
+        "start_sec": 48.19,
+        "end_sec": 48.3,
+        "text": "you"
+      },
+      {
+        "speaker": "C",
+        "start_sec": 48.3,
+        "end_sec": 48.45,
+        "text": "know"
+      },
+      {
+        "speaker": "C",
+        "start_sec": 48.45,
+        "end_sec": 48.63,
+        "text": "when"
+      },
+      {
+        "speaker": "C",
+        "start_sec": 48.63,
+        "end_sec": 48.76,
+        "text": "does"
+      },
+      {
+        "speaker": "C",
+        "start_sec": 48.76,
+        "end_sec": 48.85,
+        "text": "the"
+      },
+      {
+        "speaker": "C",
+        "start_sec": 48.85,
+        "end_sec": 49.27,
+        "text": "pop-up"
+      },
+      {
+        "speaker": "C",
+        "start_sec": 49.27,
+        "end_sec": 49.58,
+        "text": "come"
+      },
+      {
+        "speaker": "C",
+        "start_sec": 49.58,
+        "end_sec": 49.91,
+        "text": "Either"
+      },
+      {
+        "speaker": "C",
+        "start_sec": 49.91,
+        "end_sec": 50.04,
+        "text": "we"
+      },
+      {
+        "speaker": "C",
+        "start_sec": 50.04,
+        "end_sec": 50.61,
+        "text": "can"
+      },
+      {
+        "speaker": "C",
+        "start_sec": 50.61,
+        "end_sec": 50.75,
+        "text": "when"
+      },
+      {
+        "speaker": "C",
+        "start_sec": 50.75,
+        "end_sec": 50.83,
+        "text": "you"
+      },
+      {
+        "speaker": "C",
+        "start_sec": 50.83,
+        "end_sec": 51.14,
+        "text": "click"
+      },
+      {
+        "speaker": "C",
+        "start_sec": 51.14,
+        "end_sec": 51.34,
+        "text": "on"
+      },
+      {
+        "speaker": "C",
+        "start_sec": 51.34,
+        "end_sec": 51.66,
+        "text": "the"
+      },
+      {
+        "speaker": "C",
+        "start_sec": 51.66,
+        "end_sec": 51.83,
+        "text": "the"
+      },
+      {
+        "speaker": "C",
+        "start_sec": 51.83,
+        "end_sec": 52.35,
+        "text": "I_D_"
+      },
+      {
+        "speaker": "C",
+        "start_sec": 52.35,
+        "end_sec": 52.7,
+        "text": "any"
+      },
+      {
+        "speaker": "C",
+        "start_sec": 52.7,
+        "end_sec": 52.95,
+        "text": "sort"
+      },
+      {
+        "speaker": "C",
+        "start_sec": 52.95,
+        "end_sec": 53.09,
+        "text": "of"
+      },
+      {
+        "speaker": "C",
+        "start_sec": 53.09,
+        "end_sec": 53.67,
+        "text": "I_D_"
+      },
+      {
+        "speaker": "C",
+        "start_sec": 53.67,
+        "end_sec": 53.9,
+        "text": "in"
+      },
+      {
+        "speaker": "C",
+        "start_sec": 53.9,
+        "end_sec": 53.99,
+        "text": "the"
+      },
+      {
+        "speaker": "C",
+        "start_sec": 53.99,
+        "end_sec": 54.56,
+        "text": "transcription"
+      },
+      {
+        "speaker": "C",
+        "start_sec": 54.56,
+        "end_sec": 55.82,
+        "text": "box"
+      },
+      {
+        "speaker": "C",
+        "start_sec": 55.82,
+        "end_sec": 56.2,
+        "text": "or"
+      },
+      {
+        "speaker": "C",
+        "start_sec": 56.2,
+        "end_sec": 56.38,
+        "text": "we"
+      },
+      {
+        "speaker": "C",
+        "start_sec": 56.38,
+        "end_sec": 57.3,
+        "text": "can"
+      },
+      {
+        "speaker": "C",
+        "start_sec": 57.3,
+        "end_sec": 57.5,
+        "text": "put"
+      },
+      {
+        "speaker": "C",
+        "start_sec": 57.5,
+        "end_sec": 57.57,
+        "text": "an"
+      },
+      {
+        "speaker": "C",
+        "start_sec": 57.57,
+        "end_sec": 57.94,
+        "text": "extra"
+      },
+      {
+        "speaker": "C",
+        "start_sec": 57.94,
+        "end_sec": 58.25,
+        "text": "button"
+      },
+      {
+        "speaker": "C",
+        "start_sec": 58.25,
+        "end_sec": 58.56,
+        "text": "extra"
+      },
+      {
+        "speaker": "C",
+        "start_sec": 58.56,
+        "end_sec": 58.72,
+        "text": "few"
+      },
+      {
+        "speaker": "C",
+        "start_sec": 58.72,
+        "end_sec": 59.15,
+        "text": "buttons"
+      },
+      {
+        "speaker": "C",
+        "start_sec": 59.15,
+        "end_sec": 59.39,
+        "text": "next"
+      },
+      {
+        "speaker": "C",
+        "start_sec": 59.39,
+        "end_sec": 59.47,
+        "text": "to"
+      },
+      {
+        "speaker": "C",
+        "start_sec": 59.47,
+        "end_sec": 59.55,
+        "text": "the"
+      },
+      {
+        "speaker": "C",
+        "start_sec": 59.55,
+        "end_sec": 59.97,
+        "text": "summarise"
+      }
+    ]
+  },
+  {
+    "id": "hear_p_002",
+    "audio": "audio/hear_p_002.wav",
+    "duration_sec": 60.0,
+    "sha256": "b410eefd865eba3b026889b7147357a869cf4be877ffb7216efacd96bb1b5676",
+    "meeting_id": "EN2002a",
+    "source_start_sec": 1440,
+    "artificial_noise_global_snr_db": 12,
+    "segments": [
+      {
+        "speaker": "D",
+        "start_sec": 0,
+        "end_sec": 7.184,
+        "text": "Okay get rid of that next Good fun aye"
+      },
+      {
+        "speaker": "C",
+        "start_sec": 0,
+        "end_sec": 3.467,
+        "text": "yes Yeah Precisely"
+      },
+      {
+        "speaker": "A",
+        "start_sec": 0,
+        "end_sec": 1.639,
+        "text": "M yeah Yeah"
+      },
+      {
+        "speaker": "B",
+        "start_sec": 0,
+        "end_sec": 1.404,
+        "text": ""
+      },
+      {
+        "speaker": "C",
+        "start_sec": 4.361,
+        "end_sec": 7.104,
+        "text": ""
+      },
+      {
+        "speaker": "B",
+        "start_sec": 4.364,
+        "end_sec": 5.054,
+        "text": "Oh yeah"
+      },
+      {
+        "speaker": "B",
+        "start_sec": 6.61,
+        "end_sec": 7.084,
+        "text": "Yeah"
+      },
+      {
+        "speaker": "B",
+        "start_sec": 8.574,
+        "end_sec": 9.48,
+        "text": "Oh no"
+      },
+      {
+        "speaker": "A",
+        "start_sec": 8.775,
+        "end_sec": 9.186,
+        "text": "Hmm"
+      },
+      {
+        "speaker": "B",
+        "start_sec": 11.928,
+        "end_sec": 12.427,
+        "text": "Yeah"
+      },
+      {
+        "speaker": "D",
+        "start_sec": 12.01,
+        "end_sec": 18.276,
+        "text": "So basically we go and go and do some work really I think that's the um the um the answer to that isn't it The long and the short of it"
+      },
+      {
+        "speaker": "A",
+        "start_sec": 13.971,
+        "end_sec": 16.16,
+        "text": "Yeah seriously on the weekend"
+      },
+      {
+        "speaker": "C",
+        "start_sec": 14.48,
+        "end_sec": 23.326,
+        "text": "The weekend The weekend's still four days off"
+      },
+      {
+        "speaker": "A",
+        "start_sec": 18.088,
+        "end_sec": 18.992,
+        "text": "Yeah Well f"
+      },
+      {
+        "speaker": "A",
+        "start_sec": 20.02,
+        "end_sec": 28.499,
+        "text": "Uh Um Yeah Yeah How many hours is this Hmm"
+      },
+      {
+        "speaker": "B",
+        "start_sec": 20.699,
+        "end_sec": 22.961,
+        "text": ""
+      },
+      {
+        "speaker": "D",
+        "start_sec": 21.097,
+        "end_sec": 26.16,
+        "text": "Yeah Proba I'm still at the bottom of the mountain"
+      },
+      {
+        "speaker": "B",
+        "start_sec": 24.791,
+        "end_sec": 25.797,
+        "text": ""
+      },
+      {
+        "speaker": "C",
+        "start_sec": 24.842,
+        "end_sec": 25.78,
+        "text": "Oh"
+      },
+      {
+        "speaker": "B",
+        "start_sec": 27.429,
+        "end_sec": 28.103,
+        "text": ""
+      },
+      {
+        "speaker": "D",
+        "start_sec": 27.436,
+        "end_sec": 28.572,
+        "text": "Yeah"
+      },
+      {
+        "speaker": "C",
+        "start_sec": 27.452,
+        "end_sec": 29.592,
+        "text": "I don't actually have that much to do at the moment"
+      },
+      {
+        "speaker": "D",
+        "start_sec": 29.888,
+        "end_sec": 44.281,
+        "text": "Well should you find you want to explore any other perhaps you as your um uh quantify raising"
+      },
+      {
+        "speaker": "B",
+        "start_sec": 30.734,
+        "end_sec": 36.077,
+        "text": "Yeah"
+      },
+      {
+        "speaker": "C",
+        "start_sec": 31.141,
+        "end_sec": 36.17,
+        "text": "Well Oh dear Well"
+      },
+      {
+        "speaker": "A",
+        "start_sec": 31.205,
+        "end_sec": 34.761,
+        "text": "Yeah seriously"
+      },
+      {
+        "speaker": "A",
+        "start_sec": 40.096,
+        "end_sec": 43.119,
+        "text": "Hmm Yeah Yeah That's what I gotta work on"
+      },
+      {
+        "speaker": "C",
+        "start_sec": 40.336,
+        "end_sec": 47.644,
+        "text": "I can't remember what I'm supposed to do by the way Am I supposed to do the summarisation thingibob"
+      },
+      {
+        "speaker": "A",
+        "start_sec": 48.704,
+        "end_sec": 49.296,
+        "text": "Mm"
+      },
+      {
+        "speaker": "C",
+        "start_sec": 50.751,
+        "end_sec": 51.012,
+        "text": ""
+      },
+      {
+        "speaker": "B",
+        "start_sec": 52.928,
+        "end_sec": 54.535,
+        "text": "Mm I don't know"
+      },
+      {
+        "speaker": "C",
+        "start_sec": 53.984,
+        "end_sec": 54.394,
+        "text": "No"
+      },
+      {
+        "speaker": "A",
+        "start_sec": 55.52,
+        "end_sec": 56.197,
+        "text": "Who was doing that"
+      },
+      {
+        "speaker": "A",
+        "start_sec": 58.8,
+        "end_sec": 60,
+        "text": "Oh"
+      },
+      {
+        "speaker": "C",
+        "start_sec": 59.296,
+        "end_sec": 60,
+        "text": "You"
+      }
+    ],
+    "words": [
+      {
+        "speaker": "A",
+        "start_sec": 0.17,
+        "end_sec": 0.36,
+        "text": "M"
+      },
+      {
+        "speaker": "A",
+        "start_sec": 0.36,
+        "end_sec": 1.15,
+        "text": "yeah"
+      },
+      {
+        "speaker": "D",
+        "start_sec": 0.45,
+        "end_sec": 0.83,
+        "text": "Okay"
+      },
+      {
+        "speaker": "C",
+        "start_sec": 0.53,
+        "end_sec": 1.43,
+        "text": "yes"
+      },
+      {
+        "speaker": "D",
+        "start_sec": 0.83,
+        "end_sec": 0.96,
+        "text": "get"
+      },
+      {
+        "speaker": "D",
+        "start_sec": 0.96,
+        "end_sec": 1.06,
+        "text": "rid"
+      },
+      {
+        "speaker": "D",
+        "start_sec": 1.06,
+        "end_sec": 1.12,
+        "text": "of"
+      },
+      {
+        "speaker": "D",
+        "start_sec": 1.12,
+        "end_sec": 1.3,
+        "text": "that"
+      },
+      {
+        "speaker": "A",
+        "start_sec": 1.15,
+        "end_sec": 1.33,
+        "text": "Yeah"
+      },
+      {
+        "speaker": "D",
+        "start_sec": 1.3,
+        "end_sec": 6.3,
+        "text": "next"
+      },
+      {
+        "speaker": "C",
+        "start_sec": 1.43,
+        "end_sec": 2.48,
+        "text": "Yeah"
+      },
+      {
+        "speaker": "C",
+        "start_sec": 2.48,
+        "end_sec": 3.33,
+        "text": "Precisely"
+      },
+      {
+        "speaker": "B",
+        "start_sec": 4.48,
+        "end_sec": 4.59,
+        "text": "Oh"
+      },
+      {
+        "speaker": "B",
+        "start_sec": 4.59,
+        "end_sec": 4.93,
+        "text": "yeah"
+      },
+      {
+        "speaker": "D",
+        "start_sec": 6.3,
+        "end_sec": 6.53,
+        "text": "Good"
+      },
+      {
+        "speaker": "D",
+        "start_sec": 6.53,
+        "end_sec": 6.9,
+        "text": "fun"
+      },
+      {
+        "speaker": "B",
+        "start_sec": 6.67,
+        "end_sec": 6.93,
+        "text": "Yeah"
+      },
+      {
+        "speaker": "D",
+        "start_sec": 6.9,
+        "end_sec": 7.09,
+        "text": "aye"
+      },
+      {
+        "speaker": "B",
+        "start_sec": 8.67,
+        "end_sec": 8.73,
+        "text": "Oh"
+      },
+      {
+        "speaker": "B",
+        "start_sec": 8.73,
+        "end_sec": 8.99,
+        "text": "no"
+      },
+      {
+        "speaker": "A",
+        "start_sec": 8.83,
+        "end_sec": 9.15,
+        "text": "Hmm"
+      },
+      {
+        "speaker": "B",
+        "start_sec": 12.0,
+        "end_sec": 12.27,
+        "text": "Yeah"
+      },
+      {
+        "speaker": "D",
+        "start_sec": 12.09,
+        "end_sec": 12.3,
+        "text": "So"
+      },
+      {
+        "speaker": "D",
+        "start_sec": 12.3,
+        "end_sec": 12.7,
+        "text": "basically"
+      },
+      {
+        "speaker": "D",
+        "start_sec": 12.7,
+        "end_sec": 12.8,
+        "text": "we"
+      },
+      {
+        "speaker": "D",
+        "start_sec": 12.8,
+        "end_sec": 12.91,
+        "text": "go"
+      },
+      {
+        "speaker": "D",
+        "start_sec": 12.91,
+        "end_sec": 13.05,
+        "text": "and"
+      },
+      {
+        "speaker": "D",
+        "start_sec": 13.05,
+        "end_sec": 13.18,
+        "text": "go"
+      },
+      {
+        "speaker": "D",
+        "start_sec": 13.18,
+        "end_sec": 13.29,
+        "text": "and"
+      },
+      {
+        "speaker": "D",
+        "start_sec": 13.29,
+        "end_sec": 13.37,
+        "text": "do"
+      },
+      {
+        "speaker": "D",
+        "start_sec": 13.37,
+        "end_sec": 13.52,
+        "text": "some"
+      },
+      {
+        "speaker": "D",
+        "start_sec": 13.52,
+        "end_sec": 13.83,
+        "text": "work"
+      },
+      {
+        "speaker": "D",
+        "start_sec": 13.83,
+        "end_sec": 14.09,
+        "text": "really"
+      },
+      {
+        "speaker": "D",
+        "start_sec": 14.09,
+        "end_sec": 14.26,
+        "text": "I"
+      },
+      {
+        "speaker": "A",
+        "start_sec": 14.16,
+        "end_sec": 14.63,
+        "text": "Yeah"
+      },
+      {
+        "speaker": "D",
+        "start_sec": 14.26,
+        "end_sec": 14.39,
+        "text": "think"
+      },
+      {
+        "speaker": "D",
+        "start_sec": 14.39,
+        "end_sec": 14.62,
+        "text": "that's"
+      },
+      {
+        "speaker": "D",
+        "start_sec": 14.62,
+        "end_sec": 14.8,
+        "text": "the"
+      },
+      {
+        "speaker": "A",
+        "start_sec": 14.63,
+        "end_sec": 15.21,
+        "text": "seriously"
+      },
+      {
+        "speaker": "D",
+        "start_sec": 14.8,
+        "end_sec": 15.13,
+        "text": "um"
+      },
+      {
+        "speaker": "D",
+        "start_sec": 15.13,
+        "end_sec": 15.39,
+        "text": "the"
+      },
+      {
+        "speaker": "A",
+        "start_sec": 15.21,
+        "end_sec": 15.27,
+        "text": "on"
+      },
+      {
+        "speaker": "A",
+        "start_sec": 15.27,
+        "end_sec": 15.33,
+        "text": "the"
+      },
+      {
+        "speaker": "A",
+        "start_sec": 15.33,
+        "end_sec": 15.76,
+        "text": "weekend"
+      },
+      {
+        "speaker": "D",
+        "start_sec": 15.39,
+        "end_sec": 16.15,
+        "text": "um"
+      },
+      {
+        "speaker": "C",
+        "start_sec": 15.45,
+        "end_sec": 18.2,
+        "text": "The"
+      },
+      {
+        "speaker": "D",
+        "start_sec": 16.15,
+        "end_sec": 16.22,
+        "text": "the"
+      },
+      {
+        "speaker": "D",
+        "start_sec": 16.22,
+        "end_sec": 16.5,
+        "text": "answer"
+      },
+      {
+        "speaker": "D",
+        "start_sec": 16.5,
+        "end_sec": 16.58,
+        "text": "to"
+      },
+      {
+        "speaker": "D",
+        "start_sec": 16.58,
+        "end_sec": 16.83,
+        "text": "that"
+      },
+      {
+        "speaker": "D",
+        "start_sec": 16.83,
+        "end_sec": 17.06,
+        "text": "isn't"
+      },
+      {
+        "speaker": "D",
+        "start_sec": 17.06,
+        "end_sec": 17.14,
+        "text": "it"
+      },
+      {
+        "speaker": "D",
+        "start_sec": 17.14,
+        "end_sec": 17.22,
+        "text": "The"
+      },
+      {
+        "speaker": "D",
+        "start_sec": 17.22,
+        "end_sec": 17.36,
+        "text": "long"
+      },
+      {
+        "speaker": "D",
+        "start_sec": 17.36,
+        "end_sec": 17.45,
+        "text": "and"
+      },
+      {
+        "speaker": "D",
+        "start_sec": 17.45,
+        "end_sec": 17.52,
+        "text": "the"
+      },
+      {
+        "speaker": "D",
+        "start_sec": 17.52,
+        "end_sec": 17.75,
+        "text": "short"
+      },
+      {
+        "speaker": "D",
+        "start_sec": 17.75,
+        "end_sec": 17.88,
+        "text": "of"
+      },
+      {
+        "speaker": "D",
+        "start_sec": 17.88,
+        "end_sec": 18.06,
+        "text": "it"
+      },
+      {
+        "speaker": "C",
+        "start_sec": 18.2,
+        "end_sec": 18.54,
+        "text": "weekend"
+      },
+      {
+        "speaker": "A",
+        "start_sec": 18.22,
+        "end_sec": 18.73,
+        "text": "Yeah"
+      },
+      {
+        "speaker": "C",
+        "start_sec": 18.54,
+        "end_sec": 18.75,
+        "text": "The"
+      },
+      {
+        "speaker": "A",
+        "start_sec": 18.73,
+        "end_sec": 18.82,
+        "text": "Well"
+      },
+      {
+        "speaker": "C",
+        "start_sec": 18.75,
+        "end_sec": 19.19,
+        "text": "weekend's"
+      },
+      {
+        "speaker": "A",
+        "start_sec": 18.82,
+        "end_sec": 18.86,
+        "text": "f"
+      },
+      {
+        "speaker": "C",
+        "start_sec": 19.19,
+        "end_sec": 19.42,
+        "text": "still"
+      },
+      {
+        "speaker": "C",
+        "start_sec": 19.42,
+        "end_sec": 19.71,
+        "text": "four"
+      },
+      {
+        "speaker": "C",
+        "start_sec": 19.71,
+        "end_sec": 19.96,
+        "text": "days"
+      },
+      {
+        "speaker": "C",
+        "start_sec": 19.96,
+        "end_sec": 20.61,
+        "text": "off"
+      },
+      {
+        "speaker": "A",
+        "start_sec": 20.04,
+        "end_sec": 20.1,
+        "text": "Uh"
+      },
+      {
+        "speaker": "A",
+        "start_sec": 20.1,
+        "end_sec": 20.42,
+        "text": "Um"
+      },
+      {
+        "speaker": "A",
+        "start_sec": 20.42,
+        "end_sec": 22.01,
+        "text": "Yeah"
+      },
+      {
+        "speaker": "D",
+        "start_sec": 21.23,
+        "end_sec": 21.77,
+        "text": "Yeah"
+      },
+      {
+        "speaker": "D",
+        "start_sec": 21.77,
+        "end_sec": 22.34,
+        "text": "Proba"
+      },
+      {
+        "speaker": "A",
+        "start_sec": 22.01,
+        "end_sec": 23.04,
+        "text": "Yeah"
+      },
+      {
+        "speaker": "D",
+        "start_sec": 22.34,
+        "end_sec": 23.41,
+        "text": "I'm"
+      },
+      {
+        "speaker": "A",
+        "start_sec": 23.04,
+        "end_sec": 26.13,
+        "text": "How"
+      },
+      {
+        "speaker": "D",
+        "start_sec": 23.41,
+        "end_sec": 23.64,
+        "text": "still"
+      },
+      {
+        "speaker": "D",
+        "start_sec": 23.64,
+        "end_sec": 23.7,
+        "text": "at"
+      },
+      {
+        "speaker": "D",
+        "start_sec": 23.7,
+        "end_sec": 23.8,
+        "text": "the"
+      },
+      {
+        "speaker": "D",
+        "start_sec": 23.8,
+        "end_sec": 24.0,
+        "text": "bottom"
+      },
+      {
+        "speaker": "D",
+        "start_sec": 24.0,
+        "end_sec": 24.06,
+        "text": "of"
+      },
+      {
+        "speaker": "D",
+        "start_sec": 24.06,
+        "end_sec": 24.13,
+        "text": "the"
+      },
+      {
+        "speaker": "D",
+        "start_sec": 24.13,
+        "end_sec": 25.99,
+        "text": "mountain"
+      },
+      {
+        "speaker": "C",
+        "start_sec": 25.05,
+        "end_sec": 25.7,
+        "text": "Oh"
+      },
+      {
+        "speaker": "A",
+        "start_sec": 26.13,
+        "end_sec": 26.46,
+        "text": "many"
+      },
+      {
+        "speaker": "A",
+        "start_sec": 26.46,
+        "end_sec": 26.79,
+        "text": "hours"
+      },
+      {
+        "speaker": "A",
+        "start_sec": 26.79,
+        "end_sec": 26.89,
+        "text": "is"
+      },
+      {
+        "speaker": "A",
+        "start_sec": 26.89,
+        "end_sec": 28.26,
+        "text": "this"
+      },
+      {
+        "speaker": "C",
+        "start_sec": 27.51,
+        "end_sec": 27.58,
+        "text": "I"
+      },
+      {
+        "speaker": "C",
+        "start_sec": 27.58,
+        "end_sec": 27.81,
+        "text": "don't"
+      },
+      {
+        "speaker": "D",
+        "start_sec": 27.61,
+        "end_sec": 28.3,
+        "text": "Yeah"
+      },
+      {
+        "speaker": "C",
+        "start_sec": 27.81,
+        "end_sec": 28.1,
+        "text": "actually"
+      },
+      {
+        "speaker": "C",
+        "start_sec": 28.1,
+        "end_sec": 28.32,
+        "text": "have"
+      },
+      {
+        "speaker": "A",
+        "start_sec": 28.26,
+        "end_sec": 28.38,
+        "text": "Hmm"
+      },
+      {
+        "speaker": "C",
+        "start_sec": 28.32,
+        "end_sec": 28.46,
+        "text": "that"
+      },
+      {
+        "speaker": "C",
+        "start_sec": 28.46,
+        "end_sec": 28.7,
+        "text": "much"
+      },
+      {
+        "speaker": "C",
+        "start_sec": 28.7,
+        "end_sec": 28.78,
+        "text": "to"
+      },
+      {
+        "speaker": "C",
+        "start_sec": 28.78,
+        "end_sec": 28.94,
+        "text": "do"
+      },
+      {
+        "speaker": "C",
+        "start_sec": 28.94,
+        "end_sec": 29.03,
+        "text": "at"
+      },
+      {
+        "speaker": "C",
+        "start_sec": 29.03,
+        "end_sec": 29.16,
+        "text": "the"
+      },
+      {
+        "speaker": "C",
+        "start_sec": 29.16,
+        "end_sec": 29.53,
+        "text": "moment"
+      },
+      {
+        "speaker": "D",
+        "start_sec": 29.91,
+        "end_sec": 30.24,
+        "text": "Well"
+      },
+      {
+        "speaker": "D",
+        "start_sec": 30.24,
+        "end_sec": 30.4,
+        "text": "should"
+      },
+      {
+        "speaker": "D",
+        "start_sec": 30.4,
+        "end_sec": 30.57,
+        "text": "you"
+      },
+      {
+        "speaker": "D",
+        "start_sec": 30.57,
+        "end_sec": 30.8,
+        "text": "find"
+      },
+      {
+        "speaker": "D",
+        "start_sec": 30.8,
+        "end_sec": 30.99,
+        "text": "you"
+      },
+      {
+        "speaker": "D",
+        "start_sec": 30.99,
+        "end_sec": 31.19,
+        "text": "want"
+      },
+      {
+        "speaker": "D",
+        "start_sec": 31.19,
+        "end_sec": 31.35,
+        "text": "to"
+      },
+      {
+        "speaker": "C",
+        "start_sec": 31.25,
+        "end_sec": 33.04,
+        "text": "Well"
+      },
+      {
+        "speaker": "D",
+        "start_sec": 31.35,
+        "end_sec": 31.84,
+        "text": "explore"
+      },
+      {
+        "speaker": "D",
+        "start_sec": 31.84,
+        "end_sec": 32.02,
+        "text": "any"
+      },
+      {
+        "speaker": "D",
+        "start_sec": 32.02,
+        "end_sec": 35.46,
+        "text": "other"
+      },
+      {
+        "speaker": "B",
+        "start_sec": 32.51,
+        "end_sec": 35.68,
+        "text": "Yeah"
+      },
+      {
+        "speaker": "C",
+        "start_sec": 33.04,
+        "end_sec": 34.23,
+        "text": "Oh"
+      },
+      {
+        "speaker": "A",
+        "start_sec": 33.74,
+        "end_sec": 34.13,
+        "text": "Yeah"
+      },
+      {
+        "speaker": "A",
+        "start_sec": 34.13,
+        "end_sec": 34.59,
+        "text": "seriously"
+      },
+      {
+        "speaker": "C",
+        "start_sec": 34.23,
+        "end_sec": 35.73,
+        "text": "dear"
+      },
+      {
+        "speaker": "D",
+        "start_sec": 35.46,
+        "end_sec": 36.14,
+        "text": "perhaps"
+      },
+      {
+        "speaker": "C",
+        "start_sec": 35.73,
+        "end_sec": 36.04,
+        "text": "Well"
+      },
+      {
+        "speaker": "D",
+        "start_sec": 36.14,
+        "end_sec": 36.29,
+        "text": "you"
+      },
+      {
+        "speaker": "D",
+        "start_sec": 36.29,
+        "end_sec": 36.56,
+        "text": "as"
+      },
+      {
+        "speaker": "D",
+        "start_sec": 36.56,
+        "end_sec": 36.76,
+        "text": "your"
+      },
+      {
+        "speaker": "D",
+        "start_sec": 36.76,
+        "end_sec": 37.94,
+        "text": "um"
+      },
+      {
+        "speaker": "D",
+        "start_sec": 37.94,
+        "end_sec": 38.47,
+        "text": "uh"
+      },
+      {
+        "speaker": "D",
+        "start_sec": 38.47,
+        "end_sec": 38.93,
+        "text": "quantify"
+      },
+      {
+        "speaker": "D",
+        "start_sec": 38.93,
+        "end_sec": 44.09,
+        "text": "raising"
+      },
+      {
+        "speaker": "A",
+        "start_sec": 40.13,
+        "end_sec": 40.9,
+        "text": "Hmm"
+      },
+      {
+        "speaker": "A",
+        "start_sec": 40.9,
+        "end_sec": 41.5,
+        "text": "Yeah"
+      },
+      {
+        "speaker": "A",
+        "start_sec": 41.5,
+        "end_sec": 42.12,
+        "text": "Yeah"
+      },
+      {
+        "speaker": "A",
+        "start_sec": 42.12,
+        "end_sec": 42.27,
+        "text": "That's"
+      },
+      {
+        "speaker": "A",
+        "start_sec": 42.27,
+        "end_sec": 42.37,
+        "text": "what"
+      },
+      {
+        "speaker": "A",
+        "start_sec": 42.37,
+        "end_sec": 42.42,
+        "text": "I"
+      },
+      {
+        "speaker": "A",
+        "start_sec": 42.42,
+        "end_sec": 42.55,
+        "text": "gotta"
+      },
+      {
+        "speaker": "A",
+        "start_sec": 42.55,
+        "end_sec": 42.77,
+        "text": "work"
+      },
+      {
+        "speaker": "A",
+        "start_sec": 42.77,
+        "end_sec": 42.93,
+        "text": "on"
+      },
+      {
+        "speaker": "C",
+        "start_sec": 43.08,
+        "end_sec": 43.21,
+        "text": "I"
+      },
+      {
+        "speaker": "C",
+        "start_sec": 43.21,
+        "end_sec": 43.43,
+        "text": "can't"
+      },
+      {
+        "speaker": "C",
+        "start_sec": 43.43,
+        "end_sec": 43.73,
+        "text": "remember"
+      },
+      {
+        "speaker": "C",
+        "start_sec": 43.73,
+        "end_sec": 43.85,
+        "text": "what"
+      },
+      {
+        "speaker": "C",
+        "start_sec": 43.85,
+        "end_sec": 43.98,
+        "text": "I'm"
+      },
+      {
+        "speaker": "C",
+        "start_sec": 43.98,
+        "end_sec": 44.25,
+        "text": "supposed"
+      },
+      {
+        "speaker": "C",
+        "start_sec": 44.25,
+        "end_sec": 44.33,
+        "text": "to"
+      },
+      {
+        "speaker": "C",
+        "start_sec": 44.33,
+        "end_sec": 44.53,
+        "text": "do"
+      },
+      {
+        "speaker": "C",
+        "start_sec": 44.53,
+        "end_sec": 44.66,
+        "text": "by"
+      },
+      {
+        "speaker": "C",
+        "start_sec": 44.66,
+        "end_sec": 44.75,
+        "text": "the"
+      },
+      {
+        "speaker": "C",
+        "start_sec": 44.75,
+        "end_sec": 44.94,
+        "text": "way"
+      },
+      {
+        "speaker": "C",
+        "start_sec": 44.94,
+        "end_sec": 45.09,
+        "text": "Am"
+      },
+      {
+        "speaker": "C",
+        "start_sec": 45.09,
+        "end_sec": 45.17,
+        "text": "I"
+      },
+      {
+        "speaker": "C",
+        "start_sec": 45.17,
+        "end_sec": 45.44,
+        "text": "supposed"
+      },
+      {
+        "speaker": "C",
+        "start_sec": 45.44,
+        "end_sec": 45.51,
+        "text": "to"
+      },
+      {
+        "speaker": "C",
+        "start_sec": 45.51,
+        "end_sec": 45.65,
+        "text": "do"
+      },
+      {
+        "speaker": "C",
+        "start_sec": 45.65,
+        "end_sec": 46.41,
+        "text": "the"
+      },
+      {
+        "speaker": "C",
+        "start_sec": 46.41,
+        "end_sec": 47.12,
+        "text": "summarisation"
+      },
+      {
+        "speaker": "C",
+        "start_sec": 47.12,
+        "end_sec": 47.52,
+        "text": "thingibob"
+      },
+      {
+        "speaker": "A",
+        "start_sec": 48.73,
+        "end_sec": 49.24,
+        "text": "Mm"
+      },
+      {
+        "speaker": "B",
+        "start_sec": 53.19,
+        "end_sec": 53.97,
+        "text": "Mm"
+      },
+      {
+        "speaker": "B",
+        "start_sec": 53.97,
+        "end_sec": 54.1,
+        "text": "I"
+      },
+      {
+        "speaker": "C",
+        "start_sec": 54.01,
+        "end_sec": 54.36,
+        "text": "No"
+      },
+      {
+        "speaker": "B",
+        "start_sec": 54.1,
+        "end_sec": 54.25,
+        "text": "don't"
+      },
+      {
+        "speaker": "B",
+        "start_sec": 54.25,
+        "end_sec": 54.37,
+        "text": "know"
+      },
+      {
+        "speaker": "A",
+        "start_sec": 55.54,
+        "end_sec": 55.62,
+        "text": "Who"
+      },
+      {
+        "speaker": "A",
+        "start_sec": 55.62,
+        "end_sec": 55.84,
+        "text": "was"
+      },
+      {
+        "speaker": "A",
+        "start_sec": 55.84,
+        "end_sec": 56.01,
+        "text": "doing"
+      },
+      {
+        "speaker": "A",
+        "start_sec": 56.01,
+        "end_sec": 56.14,
+        "text": "that"
+      },
+      {
+        "speaker": "C",
+        "start_sec": 59.32,
+        "end_sec": 59.43,
+        "text": "You"
+      },
+      {
+        "speaker": "A",
+        "start_sec": 59.74,
+        "end_sec": 59.85,
+        "text": "Oh"
+      }
+    ]
+  },
+  {
+    "id": "hear_p_003",
+    "audio": "audio/hear_p_003.wav",
+    "duration_sec": 60.0,
+    "sha256": "aa36b405b976435eca4f4d62c1493f7669c2bdfcde4d8b7d56c6b51d0cbf0b19",
+    "meeting_id": "ES2004a",
+    "source_start_sec": 120,
+    "artificial_noise_global_snr_db": null,
+    "segments": [
+      {
+        "speaker": "B",
+        "start_sec": 0,
+        "end_sec": 41.04,
+        "text": "you probably already know Um we want it to be original something that's uh people haven't thought of that's not out in the shops um trendy appealing to a wide market but you know not a hunk of metal and user-friendly grannies to kids maybe even pooches should be able to use it Okay um first is the functional design um this is where we all go off and do our individual work um what needs need to be fulfilled by the product um what effects the product has to have and how it's actually going to do that Um conceptual design"
+      },
+      {
+        "speaker": "B",
+        "start_sec": 42.288,
+        "end_sec": 47.904,
+        "text": "what we're thinking how it's gonna go and then the detailed design how we're actually gonna put it into practice and make it work"
+      },
+      {
+        "speaker": "A",
+        "start_sec": 48.768,
+        "end_sec": 49.04,
+        "text": "'Kay"
+      },
+      {
+        "speaker": "B",
+        "start_sec": 50.288,
+        "end_sec": 60,
+        "text": "Okay right We're gonna practice with the pens and draw our favourite animal on the white board I'll go first"
+      }
+    ],
+    "words": [
+      {
+        "speaker": "B",
+        "start_sec": 0.04,
+        "end_sec": 0.1,
+        "text": "you"
+      },
+      {
+        "speaker": "B",
+        "start_sec": 0.1,
+        "end_sec": 0.34,
+        "text": "probably"
+      },
+      {
+        "speaker": "B",
+        "start_sec": 0.34,
+        "end_sec": 0.57,
+        "text": "already"
+      },
+      {
+        "speaker": "B",
+        "start_sec": 0.57,
+        "end_sec": 1.54,
+        "text": "know"
+      },
+      {
+        "speaker": "B",
+        "start_sec": 1.54,
+        "end_sec": 2.46,
+        "text": "Um"
+      },
+      {
+        "speaker": "B",
+        "start_sec": 2.46,
+        "end_sec": 2.57,
+        "text": "we"
+      },
+      {
+        "speaker": "B",
+        "start_sec": 2.57,
+        "end_sec": 2.85,
+        "text": "want"
+      },
+      {
+        "speaker": "B",
+        "start_sec": 2.85,
+        "end_sec": 2.91,
+        "text": "it"
+      },
+      {
+        "speaker": "B",
+        "start_sec": 2.91,
+        "end_sec": 3.07,
+        "text": "to"
+      },
+      {
+        "speaker": "B",
+        "start_sec": 3.07,
+        "end_sec": 3.61,
+        "text": "be"
+      },
+      {
+        "speaker": "B",
+        "start_sec": 3.61,
+        "end_sec": 4.73,
+        "text": "original"
+      },
+      {
+        "speaker": "B",
+        "start_sec": 4.73,
+        "end_sec": 5.05,
+        "text": "something"
+      },
+      {
+        "speaker": "B",
+        "start_sec": 5.05,
+        "end_sec": 5.29,
+        "text": "that's"
+      },
+      {
+        "speaker": "B",
+        "start_sec": 5.29,
+        "end_sec": 5.98,
+        "text": "uh"
+      },
+      {
+        "speaker": "B",
+        "start_sec": 5.98,
+        "end_sec": 6.24,
+        "text": "people"
+      },
+      {
+        "speaker": "B",
+        "start_sec": 6.24,
+        "end_sec": 6.51,
+        "text": "haven't"
+      },
+      {
+        "speaker": "B",
+        "start_sec": 6.51,
+        "end_sec": 6.83,
+        "text": "thought"
+      },
+      {
+        "speaker": "B",
+        "start_sec": 6.83,
+        "end_sec": 6.99,
+        "text": "of"
+      },
+      {
+        "speaker": "B",
+        "start_sec": 6.99,
+        "end_sec": 7.16,
+        "text": "that's"
+      },
+      {
+        "speaker": "B",
+        "start_sec": 7.16,
+        "end_sec": 7.36,
+        "text": "not"
+      },
+      {
+        "speaker": "B",
+        "start_sec": 7.36,
+        "end_sec": 7.47,
+        "text": "out"
+      },
+      {
+        "speaker": "B",
+        "start_sec": 7.47,
+        "end_sec": 7.55,
+        "text": "in"
+      },
+      {
+        "speaker": "B",
+        "start_sec": 7.55,
+        "end_sec": 7.61,
+        "text": "the"
+      },
+      {
+        "speaker": "B",
+        "start_sec": 7.61,
+        "end_sec": 8.78,
+        "text": "shops"
+      },
+      {
+        "speaker": "B",
+        "start_sec": 8.78,
+        "end_sec": 9.29,
+        "text": "um"
+      },
+      {
+        "speaker": "B",
+        "start_sec": 9.29,
+        "end_sec": 10.31,
+        "text": "trendy"
+      },
+      {
+        "speaker": "B",
+        "start_sec": 10.31,
+        "end_sec": 10.65,
+        "text": "appealing"
+      },
+      {
+        "speaker": "B",
+        "start_sec": 10.65,
+        "end_sec": 10.75,
+        "text": "to"
+      },
+      {
+        "speaker": "B",
+        "start_sec": 10.75,
+        "end_sec": 10.82,
+        "text": "a"
+      },
+      {
+        "speaker": "B",
+        "start_sec": 10.82,
+        "end_sec": 11.18,
+        "text": "wide"
+      },
+      {
+        "speaker": "B",
+        "start_sec": 11.18,
+        "end_sec": 12.01,
+        "text": "market"
+      },
+      {
+        "speaker": "B",
+        "start_sec": 12.01,
+        "end_sec": 13.23,
+        "text": "but"
+      },
+      {
+        "speaker": "B",
+        "start_sec": 13.23,
+        "end_sec": 13.36,
+        "text": "you"
+      },
+      {
+        "speaker": "B",
+        "start_sec": 13.36,
+        "end_sec": 13.95,
+        "text": "know"
+      },
+      {
+        "speaker": "B",
+        "start_sec": 13.95,
+        "end_sec": 14.11,
+        "text": "not"
+      },
+      {
+        "speaker": "B",
+        "start_sec": 14.11,
+        "end_sec": 14.16,
+        "text": "a"
+      },
+      {
+        "speaker": "B",
+        "start_sec": 14.16,
+        "end_sec": 14.38,
+        "text": "hunk"
+      },
+      {
+        "speaker": "B",
+        "start_sec": 14.38,
+        "end_sec": 14.48,
+        "text": "of"
+      },
+      {
+        "speaker": "B",
+        "start_sec": 14.48,
+        "end_sec": 15.52,
+        "text": "metal"
+      },
+      {
+        "speaker": "B",
+        "start_sec": 15.52,
+        "end_sec": 15.68,
+        "text": "and"
+      },
+      {
+        "speaker": "B",
+        "start_sec": 15.68,
+        "end_sec": 17.06,
+        "text": "user-friendly"
+      },
+      {
+        "speaker": "B",
+        "start_sec": 17.06,
+        "end_sec": 17.62,
+        "text": "grannies"
+      },
+      {
+        "speaker": "B",
+        "start_sec": 17.62,
+        "end_sec": 17.78,
+        "text": "to"
+      },
+      {
+        "speaker": "B",
+        "start_sec": 17.78,
+        "end_sec": 19.3,
+        "text": "kids"
+      },
+      {
+        "speaker": "B",
+        "start_sec": 19.3,
+        "end_sec": 19.56,
+        "text": "maybe"
+      },
+      {
+        "speaker": "B",
+        "start_sec": 19.56,
+        "end_sec": 19.73,
+        "text": "even"
+      },
+      {
+        "speaker": "B",
+        "start_sec": 19.73,
+        "end_sec": 20.16,
+        "text": "pooches"
+      },
+      {
+        "speaker": "B",
+        "start_sec": 20.16,
+        "end_sec": 20.36,
+        "text": "should"
+      },
+      {
+        "speaker": "B",
+        "start_sec": 20.36,
+        "end_sec": 20.45,
+        "text": "be"
+      },
+      {
+        "speaker": "B",
+        "start_sec": 20.45,
+        "end_sec": 20.54,
+        "text": "able"
+      },
+      {
+        "speaker": "B",
+        "start_sec": 20.54,
+        "end_sec": 20.67,
+        "text": "to"
+      },
+      {
+        "speaker": "B",
+        "start_sec": 20.67,
+        "end_sec": 20.85,
+        "text": "use"
+      },
+      {
+        "speaker": "B",
+        "start_sec": 20.85,
+        "end_sec": 22.83,
+        "text": "it"
+      },
+      {
+        "speaker": "B",
+        "start_sec": 22.83,
+        "end_sec": 23.81,
+        "text": "Okay"
+      },
+      {
+        "speaker": "B",
+        "start_sec": 23.81,
+        "end_sec": 24.29,
+        "text": "um"
+      },
+      {
+        "speaker": "B",
+        "start_sec": 24.29,
+        "end_sec": 24.83,
+        "text": "first"
+      },
+      {
+        "speaker": "B",
+        "start_sec": 24.83,
+        "end_sec": 24.99,
+        "text": "is"
+      },
+      {
+        "speaker": "B",
+        "start_sec": 24.99,
+        "end_sec": 25.07,
+        "text": "the"
+      },
+      {
+        "speaker": "B",
+        "start_sec": 25.07,
+        "end_sec": 25.51,
+        "text": "functional"
+      },
+      {
+        "speaker": "B",
+        "start_sec": 25.51,
+        "end_sec": 26.26,
+        "text": "design"
+      },
+      {
+        "speaker": "B",
+        "start_sec": 26.26,
+        "end_sec": 26.85,
+        "text": "um"
+      },
+      {
+        "speaker": "B",
+        "start_sec": 26.85,
+        "end_sec": 26.98,
+        "text": "this"
+      },
+      {
+        "speaker": "B",
+        "start_sec": 26.98,
+        "end_sec": 27.1,
+        "text": "is"
+      },
+      {
+        "speaker": "B",
+        "start_sec": 27.1,
+        "end_sec": 27.23,
+        "text": "where"
+      },
+      {
+        "speaker": "B",
+        "start_sec": 27.23,
+        "end_sec": 27.33,
+        "text": "we"
+      },
+      {
+        "speaker": "B",
+        "start_sec": 27.33,
+        "end_sec": 27.46,
+        "text": "all"
+      },
+      {
+        "speaker": "B",
+        "start_sec": 27.46,
+        "end_sec": 27.63,
+        "text": "go"
+      },
+      {
+        "speaker": "B",
+        "start_sec": 27.63,
+        "end_sec": 27.77,
+        "text": "off"
+      },
+      {
+        "speaker": "B",
+        "start_sec": 27.77,
+        "end_sec": 27.91,
+        "text": "and"
+      },
+      {
+        "speaker": "B",
+        "start_sec": 27.91,
+        "end_sec": 27.98,
+        "text": "do"
+      },
+      {
+        "speaker": "B",
+        "start_sec": 27.98,
+        "end_sec": 28.12,
+        "text": "our"
+      },
+      {
+        "speaker": "B",
+        "start_sec": 28.12,
+        "end_sec": 28.57,
+        "text": "individual"
+      },
+      {
+        "speaker": "B",
+        "start_sec": 28.57,
+        "end_sec": 29.58,
+        "text": "work"
+      },
+      {
+        "speaker": "B",
+        "start_sec": 29.58,
+        "end_sec": 30.35,
+        "text": "um"
+      },
+      {
+        "speaker": "B",
+        "start_sec": 30.35,
+        "end_sec": 30.85,
+        "text": "what"
+      },
+      {
+        "speaker": "B",
+        "start_sec": 30.85,
+        "end_sec": 31.43,
+        "text": "needs"
+      },
+      {
+        "speaker": "B",
+        "start_sec": 31.43,
+        "end_sec": 31.63,
+        "text": "need"
+      },
+      {
+        "speaker": "B",
+        "start_sec": 31.63,
+        "end_sec": 31.75,
+        "text": "to"
+      },
+      {
+        "speaker": "B",
+        "start_sec": 31.75,
+        "end_sec": 32.07,
+        "text": "be"
+      },
+      {
+        "speaker": "B",
+        "start_sec": 32.07,
+        "end_sec": 32.56,
+        "text": "fulfilled"
+      },
+      {
+        "speaker": "B",
+        "start_sec": 32.56,
+        "end_sec": 32.75,
+        "text": "by"
+      },
+      {
+        "speaker": "B",
+        "start_sec": 32.75,
+        "end_sec": 32.83,
+        "text": "the"
+      },
+      {
+        "speaker": "B",
+        "start_sec": 32.83,
+        "end_sec": 33.98,
+        "text": "product"
+      },
+      {
+        "speaker": "B",
+        "start_sec": 33.98,
+        "end_sec": 34.39,
+        "text": "um"
+      },
+      {
+        "speaker": "B",
+        "start_sec": 34.39,
+        "end_sec": 34.59,
+        "text": "what"
+      },
+      {
+        "speaker": "B",
+        "start_sec": 34.59,
+        "end_sec": 34.91,
+        "text": "effects"
+      },
+      {
+        "speaker": "B",
+        "start_sec": 34.91,
+        "end_sec": 34.97,
+        "text": "the"
+      },
+      {
+        "speaker": "B",
+        "start_sec": 34.97,
+        "end_sec": 35.28,
+        "text": "product"
+      },
+      {
+        "speaker": "B",
+        "start_sec": 35.28,
+        "end_sec": 35.48,
+        "text": "has"
+      },
+      {
+        "speaker": "B",
+        "start_sec": 35.48,
+        "end_sec": 35.57,
+        "text": "to"
+      },
+      {
+        "speaker": "B",
+        "start_sec": 35.57,
+        "end_sec": 36.63,
+        "text": "have"
+      },
+      {
+        "speaker": "B",
+        "start_sec": 36.63,
+        "end_sec": 37.12,
+        "text": "and"
+      },
+      {
+        "speaker": "B",
+        "start_sec": 37.12,
+        "end_sec": 37.35,
+        "text": "how"
+      },
+      {
+        "speaker": "B",
+        "start_sec": 37.35,
+        "end_sec": 37.56,
+        "text": "it's"
+      },
+      {
+        "speaker": "B",
+        "start_sec": 37.56,
+        "end_sec": 37.84,
+        "text": "actually"
+      },
+      {
+        "speaker": "B",
+        "start_sec": 37.84,
+        "end_sec": 38.02,
+        "text": "going"
+      },
+      {
+        "speaker": "B",
+        "start_sec": 38.02,
+        "end_sec": 38.13,
+        "text": "to"
+      },
+      {
+        "speaker": "B",
+        "start_sec": 38.13,
+        "end_sec": 38.28,
+        "text": "do"
+      },
+      {
+        "speaker": "B",
+        "start_sec": 38.28,
+        "end_sec": 39.4,
+        "text": "that"
+      },
+      {
+        "speaker": "B",
+        "start_sec": 39.4,
+        "end_sec": 39.73,
+        "text": "Um"
+      },
+      {
+        "speaker": "B",
+        "start_sec": 39.73,
+        "end_sec": 40.24,
+        "text": "conceptual"
+      },
+      {
+        "speaker": "B",
+        "start_sec": 40.24,
+        "end_sec": 40.95,
+        "text": "design"
+      },
+      {
+        "speaker": "B",
+        "start_sec": 42.31,
+        "end_sec": 42.54,
+        "text": "what"
+      },
+      {
+        "speaker": "B",
+        "start_sec": 42.54,
+        "end_sec": 42.65,
+        "text": "we're"
+      },
+      {
+        "speaker": "B",
+        "start_sec": 42.65,
+        "end_sec": 43.11,
+        "text": "thinking"
+      },
+      {
+        "speaker": "B",
+        "start_sec": 43.11,
+        "end_sec": 43.27,
+        "text": "how"
+      },
+      {
+        "speaker": "B",
+        "start_sec": 43.27,
+        "end_sec": 43.43,
+        "text": "it's"
+      },
+      {
+        "speaker": "B",
+        "start_sec": 43.43,
+        "end_sec": 43.62,
+        "text": "gonna"
+      },
+      {
+        "speaker": "B",
+        "start_sec": 43.62,
+        "end_sec": 44.33,
+        "text": "go"
+      },
+      {
+        "speaker": "B",
+        "start_sec": 44.33,
+        "end_sec": 44.52,
+        "text": "and"
+      },
+      {
+        "speaker": "B",
+        "start_sec": 44.52,
+        "end_sec": 44.64,
+        "text": "then"
+      },
+      {
+        "speaker": "B",
+        "start_sec": 44.64,
+        "end_sec": 44.73,
+        "text": "the"
+      },
+      {
+        "speaker": "B",
+        "start_sec": 44.73,
+        "end_sec": 45.13,
+        "text": "detailed"
+      },
+      {
+        "speaker": "B",
+        "start_sec": 45.13,
+        "end_sec": 45.49,
+        "text": "design"
+      },
+      {
+        "speaker": "B",
+        "start_sec": 45.49,
+        "end_sec": 45.71,
+        "text": "how"
+      },
+      {
+        "speaker": "B",
+        "start_sec": 45.71,
+        "end_sec": 45.82,
+        "text": "we're"
+      },
+      {
+        "speaker": "B",
+        "start_sec": 45.82,
+        "end_sec": 46.12,
+        "text": "actually"
+      },
+      {
+        "speaker": "B",
+        "start_sec": 46.12,
+        "end_sec": 46.29,
+        "text": "gonna"
+      },
+      {
+        "speaker": "B",
+        "start_sec": 46.29,
+        "end_sec": 46.43,
+        "text": "put"
+      },
+      {
+        "speaker": "B",
+        "start_sec": 46.43,
+        "end_sec": 46.5,
+        "text": "it"
+      },
+      {
+        "speaker": "B",
+        "start_sec": 46.5,
+        "end_sec": 46.66,
+        "text": "into"
+      },
+      {
+        "speaker": "B",
+        "start_sec": 46.66,
+        "end_sec": 47.05,
+        "text": "practice"
+      },
+      {
+        "speaker": "B",
+        "start_sec": 47.05,
+        "end_sec": 47.16,
+        "text": "and"
+      },
+      {
+        "speaker": "B",
+        "start_sec": 47.16,
+        "end_sec": 47.35,
+        "text": "make"
+      },
+      {
+        "speaker": "B",
+        "start_sec": 47.35,
+        "end_sec": 47.46,
+        "text": "it"
+      },
+      {
+        "speaker": "B",
+        "start_sec": 47.46,
+        "end_sec": 47.8,
+        "text": "work"
+      },
+      {
+        "speaker": "A",
+        "start_sec": 48.79,
+        "end_sec": 48.88,
+        "text": "'Kay"
+      },
+      {
+        "speaker": "B",
+        "start_sec": 50.38,
+        "end_sec": 51.29,
+        "text": "Okay"
+      },
+      {
+        "speaker": "B",
+        "start_sec": 51.29,
+        "end_sec": 52.03,
+        "text": "right"
+      },
+      {
+        "speaker": "B",
+        "start_sec": 52.03,
+        "end_sec": 52.15,
+        "text": "We're"
+      },
+      {
+        "speaker": "B",
+        "start_sec": 52.15,
+        "end_sec": 52.83,
+        "text": "gonna"
+      },
+      {
+        "speaker": "B",
+        "start_sec": 52.83,
+        "end_sec": 53.2,
+        "text": "practice"
+      },
+      {
+        "speaker": "B",
+        "start_sec": 53.2,
+        "end_sec": 53.3,
+        "text": "with"
+      },
+      {
+        "speaker": "B",
+        "start_sec": 53.3,
+        "end_sec": 53.37,
+        "text": "the"
+      },
+      {
+        "speaker": "B",
+        "start_sec": 53.37,
+        "end_sec": 54.48,
+        "text": "pens"
+      },
+      {
+        "speaker": "B",
+        "start_sec": 54.48,
+        "end_sec": 55.08,
+        "text": "and"
+      },
+      {
+        "speaker": "B",
+        "start_sec": 55.08,
+        "end_sec": 55.54,
+        "text": "draw"
+      },
+      {
+        "speaker": "B",
+        "start_sec": 55.54,
+        "end_sec": 55.77,
+        "text": "our"
+      },
+      {
+        "speaker": "B",
+        "start_sec": 55.77,
+        "end_sec": 56.31,
+        "text": "favourite"
+      },
+      {
+        "speaker": "B",
+        "start_sec": 56.31,
+        "end_sec": 57.19,
+        "text": "animal"
+      },
+      {
+        "speaker": "B",
+        "start_sec": 57.19,
+        "end_sec": 57.48,
+        "text": "on"
+      },
+      {
+        "speaker": "B",
+        "start_sec": 57.48,
+        "end_sec": 57.57,
+        "text": "the"
+      },
+      {
+        "speaker": "B",
+        "start_sec": 57.57,
+        "end_sec": 57.9,
+        "text": "white"
+      },
+      {
+        "speaker": "B",
+        "start_sec": 57.9,
+        "end_sec": 58.32,
+        "text": "board"
+      },
+      {
+        "speaker": "B",
+        "start_sec": 58.32,
+        "end_sec": 58.5,
+        "text": "I'll"
+      },
+      {
+        "speaker": "B",
+        "start_sec": 58.5,
+        "end_sec": 58.63,
+        "text": "go"
+      },
+      {
+        "speaker": "B",
+        "start_sec": 58.63,
+        "end_sec": 59.71,
+        "text": "first"
+      }
+    ]
+  },
+  {
+    "id": "hear_p_004",
+    "audio": "audio/hear_p_004.wav",
+    "duration_sec": 60.0,
+    "sha256": "426be3b14bfc13fc63256e7cc8c4b624fdd5528dfaa8c54aca641cf0a66716db",
+    "meeting_id": "ES2004a",
+    "source_start_sec": 360,
+    "artificial_noise_global_snr_db": null,
+    "segments": [
+      {
+        "speaker": "D",
+        "start_sec": 0,
+        "end_sec": 2.224,
+        "text": "with standing on a chair"
+      },
+      {
+        "speaker": "B",
+        "start_sec": 0,
+        "end_sec": 0.912,
+        "text": ""
+      },
+      {
+        "speaker": "C",
+        "start_sec": 0,
+        "end_sec": 7.697,
+        "text": "Well since you guys have chosen the ones I wanted to do I'll have to have to go for something a bit random"
+      },
+      {
+        "speaker": "A",
+        "start_sec": 4.336,
+        "end_sec": 8.077,
+        "text": "Does it look like a dog actually"
+      },
+      {
+        "speaker": "B",
+        "start_sec": 4.608,
+        "end_sec": 6.423,
+        "text": "Okay"
+      },
+      {
+        "speaker": "C",
+        "start_sec": 11.376,
+        "end_sec": 15.525,
+        "text": "And also my drawing skill isn't that great so yeah"
+      },
+      {
+        "speaker": "D",
+        "start_sec": 13.52,
+        "end_sec": 14.626,
+        "text": ""
+      },
+      {
+        "speaker": "B",
+        "start_sec": 13.576,
+        "end_sec": 16.864,
+        "text": "Well as you can see the quality of the work today is um"
+      },
+      {
+        "speaker": "A",
+        "start_sec": 14.885,
+        "end_sec": 15.843,
+        "text": "Mm"
+      },
+      {
+        "speaker": "D",
+        "start_sec": 16.784,
+        "end_sec": 19.584,
+        "text": "I think it's outstandingly good"
+      },
+      {
+        "speaker": "B",
+        "start_sec": 17.914,
+        "end_sec": 19.452,
+        "text": ""
+      },
+      {
+        "speaker": "C",
+        "start_sec": 18.48,
+        "end_sec": 24.768,
+        "text": "Okay now I'm gonna have to change what is was originally gonna be because that looks like a beak now so"
+      },
+      {
+        "speaker": "B",
+        "start_sec": 22.048,
+        "end_sec": 23.223,
+        "text": ""
+      },
+      {
+        "speaker": "C",
+        "start_sec": 30.412,
+        "end_sec": 46.304,
+        "text": "Yeah it can be a crocodile it can be a crocodile Well it was it was an at first firstly it was an attempt at a T_ Rex and then it sort of changed into a pelican but it can be a crocodile now actually"
+      },
+      {
+        "speaker": "D",
+        "start_sec": 30.818,
+        "end_sec": 31.776,
+        "text": "Crocodile"
+      },
+      {
+        "speaker": "B",
+        "start_sec": 33.968,
+        "end_sec": 35.001,
+        "text": "Gonna be a bird"
+      },
+      {
+        "speaker": "B",
+        "start_sec": 36.063,
+        "end_sec": 40.142,
+        "text": "Is it gonna be it's gonna be a bird"
+      },
+      {
+        "speaker": "D",
+        "start_sec": 37.008,
+        "end_sec": 38.565,
+        "text": ""
+      },
+      {
+        "speaker": "A",
+        "start_sec": 37.65,
+        "end_sec": 39.178,
+        "text": ""
+      },
+      {
+        "speaker": "D",
+        "start_sec": 43.097,
+        "end_sec": 43.707,
+        "text": "O"
+      },
+      {
+        "speaker": "D",
+        "start_sec": 45.28,
+        "end_sec": 47.376,
+        "text": ""
+      },
+      {
+        "speaker": "B",
+        "start_sec": 45.306,
+        "end_sec": 47.104,
+        "text": ""
+      },
+      {
+        "speaker": "B",
+        "start_sec": 56.688,
+        "end_sec": 57.376,
+        "text": ""
+      }
+    ],
+    "words": [
+      {
+        "speaker": "D",
+        "start_sec": 0.48,
+        "end_sec": 0.87,
+        "text": "with"
+      },
+      {
+        "speaker": "D",
+        "start_sec": 0.87,
+        "end_sec": 1.23,
+        "text": "standing"
+      },
+      {
+        "speaker": "D",
+        "start_sec": 1.23,
+        "end_sec": 1.33,
+        "text": "on"
+      },
+      {
+        "speaker": "D",
+        "start_sec": 1.33,
+        "end_sec": 1.39,
+        "text": "a"
+      },
+      {
+        "speaker": "D",
+        "start_sec": 1.39,
+        "end_sec": 2.14,
+        "text": "chair"
+      },
+      {
+        "speaker": "C",
+        "start_sec": 1.74,
+        "end_sec": 1.98,
+        "text": "Well"
+      },
+      {
+        "speaker": "C",
+        "start_sec": 1.98,
+        "end_sec": 2.29,
+        "text": "since"
+      },
+      {
+        "speaker": "C",
+        "start_sec": 2.29,
+        "end_sec": 2.41,
+        "text": "you"
+      },
+      {
+        "speaker": "C",
+        "start_sec": 2.41,
+        "end_sec": 2.63,
+        "text": "guys"
+      },
+      {
+        "speaker": "C",
+        "start_sec": 2.63,
+        "end_sec": 2.76,
+        "text": "have"
+      },
+      {
+        "speaker": "C",
+        "start_sec": 2.76,
+        "end_sec": 3.18,
+        "text": "chosen"
+      },
+      {
+        "speaker": "C",
+        "start_sec": 3.18,
+        "end_sec": 3.41,
+        "text": "the"
+      },
+      {
+        "speaker": "C",
+        "start_sec": 3.41,
+        "end_sec": 3.7,
+        "text": "ones"
+      },
+      {
+        "speaker": "C",
+        "start_sec": 3.7,
+        "end_sec": 3.78,
+        "text": "I"
+      },
+      {
+        "speaker": "C",
+        "start_sec": 3.78,
+        "end_sec": 4.16,
+        "text": "wanted"
+      },
+      {
+        "speaker": "C",
+        "start_sec": 4.16,
+        "end_sec": 4.39,
+        "text": "to"
+      },
+      {
+        "speaker": "C",
+        "start_sec": 4.39,
+        "end_sec": 4.48,
+        "text": "do"
+      },
+      {
+        "speaker": "C",
+        "start_sec": 4.48,
+        "end_sec": 4.66,
+        "text": "I'll"
+      },
+      {
+        "speaker": "C",
+        "start_sec": 4.66,
+        "end_sec": 4.89,
+        "text": "have"
+      },
+      {
+        "speaker": "B",
+        "start_sec": 4.81,
+        "end_sec": 6.01,
+        "text": "Okay"
+      },
+      {
+        "speaker": "C",
+        "start_sec": 4.89,
+        "end_sec": 5.72,
+        "text": "to"
+      },
+      {
+        "speaker": "C",
+        "start_sec": 5.72,
+        "end_sec": 5.89,
+        "text": "have"
+      },
+      {
+        "speaker": "C",
+        "start_sec": 5.89,
+        "end_sec": 5.98,
+        "text": "to"
+      },
+      {
+        "speaker": "A",
+        "start_sec": 5.93,
+        "end_sec": 6.13,
+        "text": "Does"
+      },
+      {
+        "speaker": "C",
+        "start_sec": 5.98,
+        "end_sec": 6.17,
+        "text": "go"
+      },
+      {
+        "speaker": "A",
+        "start_sec": 6.13,
+        "end_sec": 6.23,
+        "text": "it"
+      },
+      {
+        "speaker": "C",
+        "start_sec": 6.17,
+        "end_sec": 6.29,
+        "text": "for"
+      },
+      {
+        "speaker": "A",
+        "start_sec": 6.23,
+        "end_sec": 6.34,
+        "text": "look"
+      },
+      {
+        "speaker": "C",
+        "start_sec": 6.29,
+        "end_sec": 6.64,
+        "text": "something"
+      },
+      {
+        "speaker": "A",
+        "start_sec": 6.34,
+        "end_sec": 6.51,
+        "text": "like"
+      },
+      {
+        "speaker": "A",
+        "start_sec": 6.51,
+        "end_sec": 6.61,
+        "text": "a"
+      },
+      {
+        "speaker": "A",
+        "start_sec": 6.61,
+        "end_sec": 6.84,
+        "text": "dog"
+      },
+      {
+        "speaker": "C",
+        "start_sec": 6.64,
+        "end_sec": 6.69,
+        "text": "a"
+      },
+      {
+        "speaker": "C",
+        "start_sec": 6.69,
+        "end_sec": 6.9,
+        "text": "bit"
+      },
+      {
+        "speaker": "A",
+        "start_sec": 6.84,
+        "end_sec": 7.84,
+        "text": "actually"
+      },
+      {
+        "speaker": "C",
+        "start_sec": 6.9,
+        "end_sec": 7.65,
+        "text": "random"
+      },
+      {
+        "speaker": "C",
+        "start_sec": 11.43,
+        "end_sec": 11.76,
+        "text": "And"
+      },
+      {
+        "speaker": "C",
+        "start_sec": 11.76,
+        "end_sec": 12.17,
+        "text": "also"
+      },
+      {
+        "speaker": "C",
+        "start_sec": 12.17,
+        "end_sec": 12.32,
+        "text": "my"
+      },
+      {
+        "speaker": "C",
+        "start_sec": 12.32,
+        "end_sec": 12.73,
+        "text": "drawing"
+      },
+      {
+        "speaker": "C",
+        "start_sec": 12.73,
+        "end_sec": 13.1,
+        "text": "skill"
+      },
+      {
+        "speaker": "C",
+        "start_sec": 13.1,
+        "end_sec": 13.33,
+        "text": "isn't"
+      },
+      {
+        "speaker": "C",
+        "start_sec": 13.33,
+        "end_sec": 13.5,
+        "text": "that"
+      },
+      {
+        "speaker": "C",
+        "start_sec": 13.5,
+        "end_sec": 13.87,
+        "text": "great"
+      },
+      {
+        "speaker": "B",
+        "start_sec": 13.84,
+        "end_sec": 14.09,
+        "text": "Well"
+      },
+      {
+        "speaker": "C",
+        "start_sec": 13.87,
+        "end_sec": 15.0,
+        "text": "so"
+      },
+      {
+        "speaker": "B",
+        "start_sec": 14.09,
+        "end_sec": 14.27,
+        "text": "as"
+      },
+      {
+        "speaker": "B",
+        "start_sec": 14.27,
+        "end_sec": 14.39,
+        "text": "you"
+      },
+      {
+        "speaker": "B",
+        "start_sec": 14.39,
+        "end_sec": 14.59,
+        "text": "can"
+      },
+      {
+        "speaker": "B",
+        "start_sec": 14.59,
+        "end_sec": 14.83,
+        "text": "see"
+      },
+      {
+        "speaker": "B",
+        "start_sec": 14.83,
+        "end_sec": 14.94,
+        "text": "the"
+      },
+      {
+        "speaker": "B",
+        "start_sec": 14.94,
+        "end_sec": 15.44,
+        "text": "quality"
+      },
+      {
+        "speaker": "C",
+        "start_sec": 15.0,
+        "end_sec": 15.29,
+        "text": "yeah"
+      },
+      {
+        "speaker": "A",
+        "start_sec": 15.08,
+        "end_sec": 15.43,
+        "text": "Mm"
+      },
+      {
+        "speaker": "B",
+        "start_sec": 15.44,
+        "end_sec": 15.54,
+        "text": "of"
+      },
+      {
+        "speaker": "B",
+        "start_sec": 15.54,
+        "end_sec": 15.67,
+        "text": "the"
+      },
+      {
+        "speaker": "B",
+        "start_sec": 15.67,
+        "end_sec": 15.93,
+        "text": "work"
+      },
+      {
+        "speaker": "B",
+        "start_sec": 15.93,
+        "end_sec": 16.31,
+        "text": "today"
+      },
+      {
+        "speaker": "B",
+        "start_sec": 16.31,
+        "end_sec": 16.48,
+        "text": "is"
+      },
+      {
+        "speaker": "B",
+        "start_sec": 16.48,
+        "end_sec": 16.83,
+        "text": "um"
+      },
+      {
+        "speaker": "D",
+        "start_sec": 16.8,
+        "end_sec": 16.88,
+        "text": "I"
+      },
+      {
+        "speaker": "D",
+        "start_sec": 16.88,
+        "end_sec": 17.06,
+        "text": "think"
+      },
+      {
+        "speaker": "D",
+        "start_sec": 17.06,
+        "end_sec": 17.22,
+        "text": "it's"
+      },
+      {
+        "speaker": "D",
+        "start_sec": 17.22,
+        "end_sec": 17.9,
+        "text": "outstandingly"
+      },
+      {
+        "speaker": "D",
+        "start_sec": 17.9,
+        "end_sec": 18.94,
+        "text": "good"
+      },
+      {
+        "speaker": "C",
+        "start_sec": 19.6,
+        "end_sec": 19.86,
+        "text": "Okay"
+      },
+      {
+        "speaker": "C",
+        "start_sec": 19.86,
+        "end_sec": 20.08,
+        "text": "now"
+      },
+      {
+        "speaker": "C",
+        "start_sec": 20.08,
+        "end_sec": 20.14,
+        "text": "I'm"
+      },
+      {
+        "speaker": "C",
+        "start_sec": 20.14,
+        "end_sec": 20.29,
+        "text": "gonna"
+      },
+      {
+        "speaker": "C",
+        "start_sec": 20.29,
+        "end_sec": 20.41,
+        "text": "have"
+      },
+      {
+        "speaker": "C",
+        "start_sec": 20.41,
+        "end_sec": 20.52,
+        "text": "to"
+      },
+      {
+        "speaker": "C",
+        "start_sec": 20.52,
+        "end_sec": 20.97,
+        "text": "change"
+      },
+      {
+        "speaker": "C",
+        "start_sec": 20.97,
+        "end_sec": 21.15,
+        "text": "what"
+      },
+      {
+        "speaker": "C",
+        "start_sec": 21.15,
+        "end_sec": 21.33,
+        "text": "is"
+      },
+      {
+        "speaker": "C",
+        "start_sec": 21.33,
+        "end_sec": 21.6,
+        "text": "was"
+      },
+      {
+        "speaker": "C",
+        "start_sec": 21.6,
+        "end_sec": 22.08,
+        "text": "originally"
+      },
+      {
+        "speaker": "C",
+        "start_sec": 22.08,
+        "end_sec": 22.32,
+        "text": "gonna"
+      },
+      {
+        "speaker": "C",
+        "start_sec": 22.32,
+        "end_sec": 22.51,
+        "text": "be"
+      },
+      {
+        "speaker": "C",
+        "start_sec": 22.51,
+        "end_sec": 22.75,
+        "text": "because"
+      },
+      {
+        "speaker": "C",
+        "start_sec": 22.75,
+        "end_sec": 22.96,
+        "text": "that"
+      },
+      {
+        "speaker": "C",
+        "start_sec": 22.96,
+        "end_sec": 23.15,
+        "text": "looks"
+      },
+      {
+        "speaker": "C",
+        "start_sec": 23.15,
+        "end_sec": 23.32,
+        "text": "like"
+      },
+      {
+        "speaker": "C",
+        "start_sec": 23.32,
+        "end_sec": 23.44,
+        "text": "a"
+      },
+      {
+        "speaker": "C",
+        "start_sec": 23.44,
+        "end_sec": 23.78,
+        "text": "beak"
+      },
+      {
+        "speaker": "C",
+        "start_sec": 23.78,
+        "end_sec": 24.05,
+        "text": "now"
+      },
+      {
+        "speaker": "C",
+        "start_sec": 24.05,
+        "end_sec": 24.48,
+        "text": "so"
+      },
+      {
+        "speaker": "D",
+        "start_sec": 31.13,
+        "end_sec": 31.74,
+        "text": "Crocodile"
+      },
+      {
+        "speaker": "B",
+        "start_sec": 33.99,
+        "end_sec": 34.15,
+        "text": "Gonna"
+      },
+      {
+        "speaker": "B",
+        "start_sec": 34.15,
+        "end_sec": 34.45,
+        "text": "be"
+      },
+      {
+        "speaker": "C",
+        "start_sec": 34.38,
+        "end_sec": 34.65,
+        "text": "Yeah"
+      },
+      {
+        "speaker": "B",
+        "start_sec": 34.45,
+        "end_sec": 34.68,
+        "text": "a"
+      },
+      {
+        "speaker": "C",
+        "start_sec": 34.65,
+        "end_sec": 34.74,
+        "text": "it"
+      },
+      {
+        "speaker": "B",
+        "start_sec": 34.68,
+        "end_sec": 34.92,
+        "text": "bird"
+      },
+      {
+        "speaker": "C",
+        "start_sec": 34.74,
+        "end_sec": 34.84,
+        "text": "can"
+      },
+      {
+        "speaker": "C",
+        "start_sec": 34.84,
+        "end_sec": 34.93,
+        "text": "be"
+      },
+      {
+        "speaker": "C",
+        "start_sec": 34.93,
+        "end_sec": 35.0,
+        "text": "a"
+      },
+      {
+        "speaker": "C",
+        "start_sec": 35.0,
+        "end_sec": 35.89,
+        "text": "crocodile"
+      },
+      {
+        "speaker": "C",
+        "start_sec": 35.89,
+        "end_sec": 36.05,
+        "text": "it"
+      },
+      {
+        "speaker": "C",
+        "start_sec": 36.05,
+        "end_sec": 36.27,
+        "text": "can"
+      },
+      {
+        "speaker": "C",
+        "start_sec": 36.27,
+        "end_sec": 36.36,
+        "text": "be"
+      },
+      {
+        "speaker": "B",
+        "start_sec": 36.31,
+        "end_sec": 36.4,
+        "text": "Is"
+      },
+      {
+        "speaker": "C",
+        "start_sec": 36.36,
+        "end_sec": 36.44,
+        "text": "a"
+      },
+      {
+        "speaker": "B",
+        "start_sec": 36.4,
+        "end_sec": 36.52,
+        "text": "it"
+      },
+      {
+        "speaker": "C",
+        "start_sec": 36.44,
+        "end_sec": 37.95,
+        "text": "crocodile"
+      },
+      {
+        "speaker": "B",
+        "start_sec": 36.52,
+        "end_sec": 37.11,
+        "text": "gonna"
+      },
+      {
+        "speaker": "B",
+        "start_sec": 37.11,
+        "end_sec": 38.76,
+        "text": "be"
+      },
+      {
+        "speaker": "C",
+        "start_sec": 37.95,
+        "end_sec": 38.18,
+        "text": "Well"
+      },
+      {
+        "speaker": "C",
+        "start_sec": 38.18,
+        "end_sec": 38.33,
+        "text": "it"
+      },
+      {
+        "speaker": "C",
+        "start_sec": 38.33,
+        "end_sec": 38.59,
+        "text": "was"
+      },
+      {
+        "speaker": "C",
+        "start_sec": 38.59,
+        "end_sec": 38.72,
+        "text": "it"
+      },
+      {
+        "speaker": "C",
+        "start_sec": 38.72,
+        "end_sec": 38.9,
+        "text": "was"
+      },
+      {
+        "speaker": "B",
+        "start_sec": 38.76,
+        "end_sec": 38.99,
+        "text": "it's"
+      },
+      {
+        "speaker": "C",
+        "start_sec": 38.9,
+        "end_sec": 39.04,
+        "text": "an"
+      },
+      {
+        "speaker": "B",
+        "start_sec": 38.99,
+        "end_sec": 39.22,
+        "text": "gonna"
+      },
+      {
+        "speaker": "C",
+        "start_sec": 39.04,
+        "end_sec": 39.23,
+        "text": "at"
+      },
+      {
+        "speaker": "B",
+        "start_sec": 39.22,
+        "end_sec": 39.3,
+        "text": "be"
+      },
+      {
+        "speaker": "C",
+        "start_sec": 39.23,
+        "end_sec": 39.76,
+        "text": "first"
+      },
+      {
+        "speaker": "B",
+        "start_sec": 39.3,
+        "end_sec": 39.41,
+        "text": "a"
+      },
+      {
+        "speaker": "B",
+        "start_sec": 39.41,
+        "end_sec": 39.8,
+        "text": "bird"
+      },
+      {
+        "speaker": "C",
+        "start_sec": 39.76,
+        "end_sec": 40.21,
+        "text": "firstly"
+      },
+      {
+        "speaker": "C",
+        "start_sec": 40.21,
+        "end_sec": 40.28,
+        "text": "it"
+      },
+      {
+        "speaker": "C",
+        "start_sec": 40.28,
+        "end_sec": 40.42,
+        "text": "was"
+      },
+      {
+        "speaker": "C",
+        "start_sec": 40.42,
+        "end_sec": 40.54,
+        "text": "an"
+      },
+      {
+        "speaker": "C",
+        "start_sec": 40.54,
+        "end_sec": 40.95,
+        "text": "attempt"
+      },
+      {
+        "speaker": "C",
+        "start_sec": 40.95,
+        "end_sec": 41.25,
+        "text": "at"
+      },
+      {
+        "speaker": "C",
+        "start_sec": 41.25,
+        "end_sec": 41.28,
+        "text": "a"
+      },
+      {
+        "speaker": "C",
+        "start_sec": 41.28,
+        "end_sec": 41.37,
+        "text": "T_"
+      },
+      {
+        "speaker": "C",
+        "start_sec": 41.37,
+        "end_sec": 42.05,
+        "text": "Rex"
+      },
+      {
+        "speaker": "C",
+        "start_sec": 42.05,
+        "end_sec": 42.22,
+        "text": "and"
+      },
+      {
+        "speaker": "C",
+        "start_sec": 42.22,
+        "end_sec": 42.66,
+        "text": "then"
+      },
+      {
+        "speaker": "C",
+        "start_sec": 42.66,
+        "end_sec": 43.03,
+        "text": "it"
+      },
+      {
+        "speaker": "C",
+        "start_sec": 43.03,
+        "end_sec": 43.28,
+        "text": "sort"
+      },
+      {
+        "speaker": "D",
+        "start_sec": 43.24,
+        "end_sec": 43.35,
+        "text": "O"
+      },
+      {
+        "speaker": "C",
+        "start_sec": 43.28,
+        "end_sec": 43.4,
+        "text": "of"
+      },
+      {
+        "speaker": "C",
+        "start_sec": 43.4,
+        "end_sec": 43.73,
+        "text": "changed"
+      },
+      {
+        "speaker": "C",
+        "start_sec": 43.73,
+        "end_sec": 43.92,
+        "text": "into"
+      },
+      {
+        "speaker": "C",
+        "start_sec": 43.92,
+        "end_sec": 43.99,
+        "text": "a"
+      },
+      {
+        "speaker": "C",
+        "start_sec": 43.99,
+        "end_sec": 44.53,
+        "text": "pelican"
+      },
+      {
+        "speaker": "C",
+        "start_sec": 44.53,
+        "end_sec": 44.68,
+        "text": "but"
+      },
+      {
+        "speaker": "C",
+        "start_sec": 44.68,
+        "end_sec": 44.78,
+        "text": "it"
+      },
+      {
+        "speaker": "C",
+        "start_sec": 44.78,
+        "end_sec": 44.92,
+        "text": "can"
+      },
+      {
+        "speaker": "C",
+        "start_sec": 44.92,
+        "end_sec": 44.99,
+        "text": "be"
+      },
+      {
+        "speaker": "C",
+        "start_sec": 44.99,
+        "end_sec": 45.06,
+        "text": "a"
+      },
+      {
+        "speaker": "C",
+        "start_sec": 45.06,
+        "end_sec": 45.63,
+        "text": "crocodile"
+      },
+      {
+        "speaker": "C",
+        "start_sec": 45.63,
+        "end_sec": 45.88,
+        "text": "now"
+      },
+      {
+        "speaker": "C",
+        "start_sec": 45.88,
+        "end_sec": 46.27,
+        "text": "actually"
+      }
+    ]
+  },
+  {
+    "id": "hear_p_005",
+    "audio": "audio/hear_p_005.wav",
+    "duration_sec": 60.0,
+    "sha256": "068191618f4f42cd73d5a385b074333c7de8087b41de8c17bed8894682dc6047",
+    "meeting_id": "IS1009a",
+    "source_start_sec": 120,
+    "artificial_noise_global_snr_db": 12,
+    "segments": [
+      {
+        "speaker": "A",
+        "start_sec": 1.344,
+        "end_sec": 12.845,
+        "text": "Yes y opening acquaintance tool training well the tools are I think we already I guess the tool is really our the computer as far as I can see"
+      },
+      {
+        "speaker": "D",
+        "start_sec": 11.104,
+        "end_sec": 11.568,
+        "text": "Mm-hmm"
+      },
+      {
+        "speaker": "A",
+        "start_sec": 12.845,
+        "end_sec": 26.8,
+        "text": "Uh we get ins each of us will get instructions and we'll take it from there Project plan that falls under the same heading pretty much Um I don't think we have any great discussion at this point Um"
+      },
+      {
+        "speaker": "D",
+        "start_sec": 25.52,
+        "end_sec": 25.856,
+        "text": "No"
+      },
+      {
+        "speaker": "A",
+        "start_sec": 29.424,
+        "end_sec": 42.352,
+        "text": "Here is what this thing should be This thing we are gonna um uh design is a new remote control Uh should be original trendy and of course user friendly"
+      },
+      {
+        "speaker": "D",
+        "start_sec": 39.472,
+        "end_sec": 40.057,
+        "text": "Mm-hmm"
+      },
+      {
+        "speaker": "D",
+        "start_sec": 42.992,
+        "end_sec": 43.392,
+        "text": ""
+      },
+      {
+        "speaker": "D",
+        "start_sec": 44.672,
+        "end_sec": 45.008,
+        "text": ""
+      },
+      {
+        "speaker": "A",
+        "start_sec": 45.104,
+        "end_sec": 47.14,
+        "text": "So maybe you wanna make some notes of that"
+      }
+    ],
+    "words": [
+      {
+        "speaker": "A",
+        "start_sec": 2.4,
+        "end_sec": 2.67,
+        "text": "Yes"
+      },
+      {
+        "speaker": "A",
+        "start_sec": 2.67,
+        "end_sec": 2.87,
+        "text": "y"
+      },
+      {
+        "speaker": "A",
+        "start_sec": 2.87,
+        "end_sec": 3.54,
+        "text": "opening"
+      },
+      {
+        "speaker": "A",
+        "start_sec": 3.54,
+        "end_sec": 4.76,
+        "text": "acquaintance"
+      },
+      {
+        "speaker": "A",
+        "start_sec": 4.76,
+        "end_sec": 5.01,
+        "text": "tool"
+      },
+      {
+        "speaker": "A",
+        "start_sec": 5.01,
+        "end_sec": 5.54,
+        "text": "training"
+      },
+      {
+        "speaker": "A",
+        "start_sec": 5.54,
+        "end_sec": 6.11,
+        "text": "well"
+      },
+      {
+        "speaker": "A",
+        "start_sec": 6.11,
+        "end_sec": 6.26,
+        "text": "the"
+      },
+      {
+        "speaker": "A",
+        "start_sec": 6.26,
+        "end_sec": 7.26,
+        "text": "tools"
+      },
+      {
+        "speaker": "A",
+        "start_sec": 7.26,
+        "end_sec": 7.64,
+        "text": "are"
+      },
+      {
+        "speaker": "A",
+        "start_sec": 7.64,
+        "end_sec": 7.74,
+        "text": "I"
+      },
+      {
+        "speaker": "A",
+        "start_sec": 7.74,
+        "end_sec": 8.05,
+        "text": "think"
+      },
+      {
+        "speaker": "A",
+        "start_sec": 8.05,
+        "end_sec": 8.24,
+        "text": "we"
+      },
+      {
+        "speaker": "A",
+        "start_sec": 8.24,
+        "end_sec": 9.06,
+        "text": "already"
+      },
+      {
+        "speaker": "A",
+        "start_sec": 9.06,
+        "end_sec": 9.14,
+        "text": "I"
+      },
+      {
+        "speaker": "A",
+        "start_sec": 9.14,
+        "end_sec": 9.32,
+        "text": "guess"
+      },
+      {
+        "speaker": "A",
+        "start_sec": 9.32,
+        "end_sec": 9.43,
+        "text": "the"
+      },
+      {
+        "speaker": "A",
+        "start_sec": 9.43,
+        "end_sec": 9.66,
+        "text": "tool"
+      },
+      {
+        "speaker": "A",
+        "start_sec": 9.66,
+        "end_sec": 9.75,
+        "text": "is"
+      },
+      {
+        "speaker": "A",
+        "start_sec": 9.75,
+        "end_sec": 10.03,
+        "text": "really"
+      },
+      {
+        "speaker": "A",
+        "start_sec": 10.03,
+        "end_sec": 10.31,
+        "text": "our"
+      },
+      {
+        "speaker": "A",
+        "start_sec": 10.31,
+        "end_sec": 10.4,
+        "text": "the"
+      },
+      {
+        "speaker": "A",
+        "start_sec": 10.4,
+        "end_sec": 11.4,
+        "text": "computer"
+      },
+      {
+        "speaker": "D",
+        "start_sec": 11.13,
+        "end_sec": 11.49,
+        "text": "Mm-hmm"
+      },
+      {
+        "speaker": "A",
+        "start_sec": 11.4,
+        "end_sec": 11.49,
+        "text": "as"
+      },
+      {
+        "speaker": "A",
+        "start_sec": 11.49,
+        "end_sec": 11.64,
+        "text": "far"
+      },
+      {
+        "speaker": "A",
+        "start_sec": 11.64,
+        "end_sec": 11.73,
+        "text": "as"
+      },
+      {
+        "speaker": "A",
+        "start_sec": 11.73,
+        "end_sec": 11.81,
+        "text": "I"
+      },
+      {
+        "speaker": "A",
+        "start_sec": 11.81,
+        "end_sec": 12.02,
+        "text": "can"
+      },
+      {
+        "speaker": "A",
+        "start_sec": 12.02,
+        "end_sec": 12.39,
+        "text": "see"
+      },
+      {
+        "speaker": "A",
+        "start_sec": 12.87,
+        "end_sec": 13.23,
+        "text": "Uh"
+      },
+      {
+        "speaker": "A",
+        "start_sec": 13.23,
+        "end_sec": 13.41,
+        "text": "we"
+      },
+      {
+        "speaker": "A",
+        "start_sec": 13.41,
+        "end_sec": 13.58,
+        "text": "get"
+      },
+      {
+        "speaker": "A",
+        "start_sec": 13.58,
+        "end_sec": 13.88,
+        "text": "ins"
+      },
+      {
+        "speaker": "A",
+        "start_sec": 13.88,
+        "end_sec": 14.14,
+        "text": "each"
+      },
+      {
+        "speaker": "A",
+        "start_sec": 14.14,
+        "end_sec": 14.27,
+        "text": "of"
+      },
+      {
+        "speaker": "A",
+        "start_sec": 14.27,
+        "end_sec": 14.47,
+        "text": "us"
+      },
+      {
+        "speaker": "A",
+        "start_sec": 14.47,
+        "end_sec": 14.6,
+        "text": "will"
+      },
+      {
+        "speaker": "A",
+        "start_sec": 14.6,
+        "end_sec": 14.76,
+        "text": "get"
+      },
+      {
+        "speaker": "A",
+        "start_sec": 14.76,
+        "end_sec": 15.76,
+        "text": "instructions"
+      },
+      {
+        "speaker": "A",
+        "start_sec": 15.76,
+        "end_sec": 16.2,
+        "text": "and"
+      },
+      {
+        "speaker": "A",
+        "start_sec": 16.2,
+        "end_sec": 16.33,
+        "text": "we'll"
+      },
+      {
+        "speaker": "A",
+        "start_sec": 16.33,
+        "end_sec": 16.89,
+        "text": "take"
+      },
+      {
+        "speaker": "A",
+        "start_sec": 16.89,
+        "end_sec": 16.97,
+        "text": "it"
+      },
+      {
+        "speaker": "A",
+        "start_sec": 16.97,
+        "end_sec": 17.19,
+        "text": "from"
+      },
+      {
+        "speaker": "A",
+        "start_sec": 17.19,
+        "end_sec": 18.04,
+        "text": "there"
+      },
+      {
+        "speaker": "A",
+        "start_sec": 18.04,
+        "end_sec": 18.47,
+        "text": "Project"
+      },
+      {
+        "speaker": "A",
+        "start_sec": 18.47,
+        "end_sec": 18.76,
+        "text": "plan"
+      },
+      {
+        "speaker": "A",
+        "start_sec": 18.76,
+        "end_sec": 18.91,
+        "text": "that"
+      },
+      {
+        "speaker": "A",
+        "start_sec": 18.91,
+        "end_sec": 19.15,
+        "text": "falls"
+      },
+      {
+        "speaker": "A",
+        "start_sec": 19.15,
+        "end_sec": 19.34,
+        "text": "under"
+      },
+      {
+        "speaker": "A",
+        "start_sec": 19.34,
+        "end_sec": 19.45,
+        "text": "the"
+      },
+      {
+        "speaker": "A",
+        "start_sec": 19.45,
+        "end_sec": 19.76,
+        "text": "same"
+      },
+      {
+        "speaker": "A",
+        "start_sec": 19.76,
+        "end_sec": 20.11,
+        "text": "heading"
+      },
+      {
+        "speaker": "A",
+        "start_sec": 20.11,
+        "end_sec": 20.34,
+        "text": "pretty"
+      },
+      {
+        "speaker": "A",
+        "start_sec": 20.34,
+        "end_sec": 20.97,
+        "text": "much"
+      },
+      {
+        "speaker": "A",
+        "start_sec": 20.97,
+        "end_sec": 21.92,
+        "text": "Um"
+      },
+      {
+        "speaker": "A",
+        "start_sec": 21.92,
+        "end_sec": 22.08,
+        "text": "I"
+      },
+      {
+        "speaker": "A",
+        "start_sec": 22.08,
+        "end_sec": 22.31,
+        "text": "don't"
+      },
+      {
+        "speaker": "A",
+        "start_sec": 22.31,
+        "end_sec": 22.6,
+        "text": "think"
+      },
+      {
+        "speaker": "A",
+        "start_sec": 22.6,
+        "end_sec": 22.72,
+        "text": "we"
+      },
+      {
+        "speaker": "A",
+        "start_sec": 22.72,
+        "end_sec": 22.94,
+        "text": "have"
+      },
+      {
+        "speaker": "A",
+        "start_sec": 22.94,
+        "end_sec": 23.54,
+        "text": "any"
+      },
+      {
+        "speaker": "A",
+        "start_sec": 23.54,
+        "end_sec": 23.77,
+        "text": "great"
+      },
+      {
+        "speaker": "A",
+        "start_sec": 23.77,
+        "end_sec": 24.32,
+        "text": "discussion"
+      },
+      {
+        "speaker": "A",
+        "start_sec": 24.32,
+        "end_sec": 24.44,
+        "text": "at"
+      },
+      {
+        "speaker": "A",
+        "start_sec": 24.44,
+        "end_sec": 24.63,
+        "text": "this"
+      },
+      {
+        "speaker": "A",
+        "start_sec": 24.63,
+        "end_sec": 26.17,
+        "text": "point"
+      },
+      {
+        "speaker": "D",
+        "start_sec": 25.55,
+        "end_sec": 25.79,
+        "text": "No"
+      },
+      {
+        "speaker": "A",
+        "start_sec": 26.17,
+        "end_sec": 26.77,
+        "text": "Um"
+      },
+      {
+        "speaker": "A",
+        "start_sec": 29.44,
+        "end_sec": 29.75,
+        "text": "Here"
+      },
+      {
+        "speaker": "A",
+        "start_sec": 29.75,
+        "end_sec": 29.93,
+        "text": "is"
+      },
+      {
+        "speaker": "A",
+        "start_sec": 29.93,
+        "end_sec": 30.35,
+        "text": "what"
+      },
+      {
+        "speaker": "A",
+        "start_sec": 30.35,
+        "end_sec": 30.52,
+        "text": "this"
+      },
+      {
+        "speaker": "A",
+        "start_sec": 30.52,
+        "end_sec": 30.76,
+        "text": "thing"
+      },
+      {
+        "speaker": "A",
+        "start_sec": 30.76,
+        "end_sec": 31.01,
+        "text": "should"
+      },
+      {
+        "speaker": "A",
+        "start_sec": 31.01,
+        "end_sec": 31.68,
+        "text": "be"
+      },
+      {
+        "speaker": "A",
+        "start_sec": 31.68,
+        "end_sec": 31.88,
+        "text": "This"
+      },
+      {
+        "speaker": "A",
+        "start_sec": 31.88,
+        "end_sec": 32.06,
+        "text": "thing"
+      },
+      {
+        "speaker": "A",
+        "start_sec": 32.06,
+        "end_sec": 32.22,
+        "text": "we"
+      },
+      {
+        "speaker": "A",
+        "start_sec": 32.22,
+        "end_sec": 32.36,
+        "text": "are"
+      },
+      {
+        "speaker": "A",
+        "start_sec": 32.36,
+        "end_sec": 33.2,
+        "text": "gonna"
+      },
+      {
+        "speaker": "A",
+        "start_sec": 33.2,
+        "end_sec": 34.16,
+        "text": "um"
+      },
+      {
+        "speaker": "A",
+        "start_sec": 34.16,
+        "end_sec": 34.42,
+        "text": "uh"
+      },
+      {
+        "speaker": "A",
+        "start_sec": 34.42,
+        "end_sec": 35.19,
+        "text": "design"
+      },
+      {
+        "speaker": "A",
+        "start_sec": 35.19,
+        "end_sec": 35.56,
+        "text": "is"
+      },
+      {
+        "speaker": "A",
+        "start_sec": 35.56,
+        "end_sec": 35.61,
+        "text": "a"
+      },
+      {
+        "speaker": "A",
+        "start_sec": 35.61,
+        "end_sec": 35.77,
+        "text": "new"
+      },
+      {
+        "speaker": "A",
+        "start_sec": 35.77,
+        "end_sec": 36.21,
+        "text": "remote"
+      },
+      {
+        "speaker": "A",
+        "start_sec": 36.21,
+        "end_sec": 37.54,
+        "text": "control"
+      },
+      {
+        "speaker": "A",
+        "start_sec": 37.54,
+        "end_sec": 37.72,
+        "text": "Uh"
+      },
+      {
+        "speaker": "A",
+        "start_sec": 37.72,
+        "end_sec": 37.95,
+        "text": "should"
+      },
+      {
+        "speaker": "A",
+        "start_sec": 37.95,
+        "end_sec": 38.09,
+        "text": "be"
+      },
+      {
+        "speaker": "A",
+        "start_sec": 38.09,
+        "end_sec": 39.66,
+        "text": "original"
+      },
+      {
+        "speaker": "D",
+        "start_sec": 39.51,
+        "end_sec": 39.78,
+        "text": "Mm-hmm"
+      },
+      {
+        "speaker": "A",
+        "start_sec": 39.66,
+        "end_sec": 40.78,
+        "text": "trendy"
+      },
+      {
+        "speaker": "A",
+        "start_sec": 40.78,
+        "end_sec": 41.04,
+        "text": "and"
+      },
+      {
+        "speaker": "A",
+        "start_sec": 41.04,
+        "end_sec": 41.14,
+        "text": "of"
+      },
+      {
+        "speaker": "A",
+        "start_sec": 41.14,
+        "end_sec": 41.5,
+        "text": "course"
+      },
+      {
+        "speaker": "A",
+        "start_sec": 41.5,
+        "end_sec": 41.78,
+        "text": "user"
+      },
+      {
+        "speaker": "A",
+        "start_sec": 41.78,
+        "end_sec": 42.32,
+        "text": "friendly"
+      },
+      {
+        "speaker": "A",
+        "start_sec": 45.19,
+        "end_sec": 45.31,
+        "text": "So"
+      },
+      {
+        "speaker": "A",
+        "start_sec": 45.31,
+        "end_sec": 45.5,
+        "text": "maybe"
+      },
+      {
+        "speaker": "A",
+        "start_sec": 45.5,
+        "end_sec": 45.56,
+        "text": "you"
+      },
+      {
+        "speaker": "A",
+        "start_sec": 45.56,
+        "end_sec": 45.69,
+        "text": "wanna"
+      },
+      {
+        "speaker": "A",
+        "start_sec": 45.69,
+        "end_sec": 45.87,
+        "text": "make"
+      },
+      {
+        "speaker": "A",
+        "start_sec": 45.87,
+        "end_sec": 46.07,
+        "text": "some"
+      },
+      {
+        "speaker": "A",
+        "start_sec": 46.07,
+        "end_sec": 46.37,
+        "text": "notes"
+      },
+      {
+        "speaker": "A",
+        "start_sec": 46.37,
+        "end_sec": 46.5,
+        "text": "of"
+      },
+      {
+        "speaker": "A",
+        "start_sec": 46.5,
+        "end_sec": 46.99,
+        "text": "that"
+      }
+    ]
+  },
+  {
+    "id": "hear_p_006",
+    "audio": "audio/hear_p_006.wav",
+    "duration_sec": 60.0,
+    "sha256": "174eec2d53da689bac515a31c3df0d266bf33666bd36e6054974e79ece481963",
+    "meeting_id": "IS1009a",
+    "source_start_sec": 480,
+    "artificial_noise_global_snr_db": null,
+    "segments": [
+      {
+        "speaker": "B",
+        "start_sec": 0,
+        "end_sec": 6.768,
+        "text": "the uh temperature inside the house or for air-conditioners or for heating system"
+      },
+      {
+        "speaker": "A",
+        "start_sec": 0.963,
+        "end_sec": 2.945,
+        "text": "Mm-hmm"
+      },
+      {
+        "speaker": "C",
+        "start_sec": 1.473,
+        "end_sec": 4.514,
+        "text": "Audio player Oh Okay"
+      },
+      {
+        "speaker": "A",
+        "start_sec": 6.704,
+        "end_sec": 15.296,
+        "text": "So it should be a multi-functional uh gadget that would um control all your household uh uh machines basically"
+      },
+      {
+        "speaker": "B",
+        "start_sec": 8.443,
+        "end_sec": 9.493,
+        "text": "Yes exactly"
+      },
+      {
+        "speaker": "B",
+        "start_sec": 9.952,
+        "end_sec": 10.535,
+        "text": "Yes"
+      },
+      {
+        "speaker": "C",
+        "start_sec": 10.157,
+        "end_sec": 10.583,
+        "text": "Hmm"
+      },
+      {
+        "speaker": "B",
+        "start_sec": 12.54,
+        "end_sec": 13.231,
+        "text": "Yes"
+      },
+      {
+        "speaker": "C",
+        "start_sec": 12.784,
+        "end_sec": 15.568,
+        "text": "Divides us Yeah Yeah"
+      },
+      {
+        "speaker": "B",
+        "start_sec": 14.704,
+        "end_sec": 15.712,
+        "text": "Yeah Exactly"
+      },
+      {
+        "speaker": "D",
+        "start_sec": 16.144,
+        "end_sec": 22.768,
+        "text": "At um twelve fifty Euros per"
+      },
+      {
+        "speaker": "B",
+        "start_sec": 21.744,
+        "end_sec": 22.256,
+        "text": ""
+      },
+      {
+        "speaker": "C",
+        "start_sec": 22.24,
+        "end_sec": 23.92,
+        "text": ""
+      },
+      {
+        "speaker": "A",
+        "start_sec": 22.336,
+        "end_sec": 23.84,
+        "text": "Well"
+      },
+      {
+        "speaker": "D",
+        "start_sec": 23.76,
+        "end_sec": 26.784,
+        "text": "Well who knows if we get a really good designer maybe we can do that"
+      },
+      {
+        "speaker": "C",
+        "start_sec": 26.16,
+        "end_sec": 26.867,
+        "text": "Yeah"
+      },
+      {
+        "speaker": "D",
+        "start_sec": 27.808,
+        "end_sec": 33.642,
+        "text": "We certainly can try to I agree with her that to market something successfully it should do some more things"
+      },
+      {
+        "speaker": "A",
+        "start_sec": 33.088,
+        "end_sec": 41.104,
+        "text": "It should be something new it should be s it it should do something different than than just what we have Now of course the other thing to think there is maybe the design"
+      },
+      {
+        "speaker": "D",
+        "start_sec": 37.343,
+        "end_sec": 37.998,
+        "text": "That's right"
+      },
+      {
+        "speaker": "C",
+        "start_sec": 37.776,
+        "end_sec": 38.774,
+        "text": "Yeah of course"
+      },
+      {
+        "speaker": "B",
+        "start_sec": 38.058,
+        "end_sec": 38.657,
+        "text": "Yeah"
+      },
+      {
+        "speaker": "B",
+        "start_sec": 41.024,
+        "end_sec": 45.449,
+        "text": "Yeah design should be yeah it should be different All the almost all the remotes"
+      },
+      {
+        "speaker": "A",
+        "start_sec": 44.122,
+        "end_sec": 58.832,
+        "text": "Like trendy no like f for earlier we saw maybe it should be something trendy you know Maybe it should different colours or materials or you know Um so yeah shapes right you know like kidney shape feels better in your hand or something you know"
+      },
+      {
+        "speaker": "C",
+        "start_sec": 47.723,
+        "end_sec": 53.084,
+        "text": "Yeah maybe ten I do yeah colours and al shapes also Yeah"
+      },
+      {
+        "speaker": "B",
+        "start_sec": 47.736,
+        "end_sec": 49.117,
+        "text": "Yes exactly"
+      },
+      {
+        "speaker": "B",
+        "start_sec": 50.528,
+        "end_sec": 53.041,
+        "text": "Are different shapes Yes"
+      },
+      {
+        "speaker": "B",
+        "start_sec": 57.014,
+        "end_sec": 57.519,
+        "text": "Yes"
+      },
+      {
+        "speaker": "C",
+        "start_sec": 57.784,
+        "end_sec": 59.581,
+        "text": "Yeah of course yeah"
+      },
+      {
+        "speaker": "D",
+        "start_sec": 58.512,
+        "end_sec": 60,
+        "text": "Yeah okay friendly"
+      },
+      {
+        "speaker": "A",
+        "start_sec": 59.952,
+        "end_sec": 60,
+        "text": ""
+      }
+    ],
+    "words": [
+      {
+        "speaker": "B",
+        "start_sec": 0.62,
+        "end_sec": 1.43,
+        "text": "the"
+      },
+      {
+        "speaker": "A",
+        "start_sec": 1.37,
+        "end_sec": 2.62,
+        "text": "Mm-hmm"
+      },
+      {
+        "speaker": "B",
+        "start_sec": 1.43,
+        "end_sec": 1.78,
+        "text": "uh"
+      },
+      {
+        "speaker": "C",
+        "start_sec": 1.7,
+        "end_sec": 2.22,
+        "text": "Audio"
+      },
+      {
+        "speaker": "B",
+        "start_sec": 1.78,
+        "end_sec": 2.37,
+        "text": "temperature"
+      },
+      {
+        "speaker": "C",
+        "start_sec": 2.22,
+        "end_sec": 2.73,
+        "text": "player"
+      },
+      {
+        "speaker": "B",
+        "start_sec": 2.37,
+        "end_sec": 2.86,
+        "text": "inside"
+      },
+      {
+        "speaker": "C",
+        "start_sec": 2.73,
+        "end_sec": 3.66,
+        "text": "Oh"
+      },
+      {
+        "speaker": "B",
+        "start_sec": 2.86,
+        "end_sec": 3.1,
+        "text": "the"
+      },
+      {
+        "speaker": "B",
+        "start_sec": 3.1,
+        "end_sec": 3.63,
+        "text": "house"
+      },
+      {
+        "speaker": "B",
+        "start_sec": 3.63,
+        "end_sec": 3.82,
+        "text": "or"
+      },
+      {
+        "speaker": "C",
+        "start_sec": 3.66,
+        "end_sec": 4.34,
+        "text": "Okay"
+      },
+      {
+        "speaker": "B",
+        "start_sec": 3.82,
+        "end_sec": 3.96,
+        "text": "for"
+      },
+      {
+        "speaker": "B",
+        "start_sec": 3.96,
+        "end_sec": 5.39,
+        "text": "air-conditioners"
+      },
+      {
+        "speaker": "B",
+        "start_sec": 5.39,
+        "end_sec": 5.58,
+        "text": "or"
+      },
+      {
+        "speaker": "B",
+        "start_sec": 5.58,
+        "end_sec": 5.73,
+        "text": "for"
+      },
+      {
+        "speaker": "B",
+        "start_sec": 5.73,
+        "end_sec": 6.05,
+        "text": "heating"
+      },
+      {
+        "speaker": "B",
+        "start_sec": 6.05,
+        "end_sec": 6.73,
+        "text": "system"
+      },
+      {
+        "speaker": "A",
+        "start_sec": 6.72,
+        "end_sec": 6.83,
+        "text": "So"
+      },
+      {
+        "speaker": "A",
+        "start_sec": 6.83,
+        "end_sec": 7.02,
+        "text": "it"
+      },
+      {
+        "speaker": "A",
+        "start_sec": 7.02,
+        "end_sec": 7.17,
+        "text": "should"
+      },
+      {
+        "speaker": "A",
+        "start_sec": 7.17,
+        "end_sec": 7.33,
+        "text": "be"
+      },
+      {
+        "speaker": "A",
+        "start_sec": 7.33,
+        "end_sec": 7.4,
+        "text": "a"
+      },
+      {
+        "speaker": "A",
+        "start_sec": 7.4,
+        "end_sec": 8.77,
+        "text": "multi-functional"
+      },
+      {
+        "speaker": "B",
+        "start_sec": 8.48,
+        "end_sec": 9.12,
+        "text": "Yes"
+      },
+      {
+        "speaker": "A",
+        "start_sec": 8.77,
+        "end_sec": 9.17,
+        "text": "uh"
+      },
+      {
+        "speaker": "B",
+        "start_sec": 9.12,
+        "end_sec": 9.46,
+        "text": "exactly"
+      },
+      {
+        "speaker": "A",
+        "start_sec": 9.17,
+        "end_sec": 9.84,
+        "text": "gadget"
+      },
+      {
+        "speaker": "A",
+        "start_sec": 9.84,
+        "end_sec": 10.04,
+        "text": "that"
+      },
+      {
+        "speaker": "B",
+        "start_sec": 9.97,
+        "end_sec": 10.4,
+        "text": "Yes"
+      },
+      {
+        "speaker": "A",
+        "start_sec": 10.04,
+        "end_sec": 10.48,
+        "text": "would"
+      },
+      {
+        "speaker": "C",
+        "start_sec": 10.4,
+        "end_sec": 10.46,
+        "text": "Hmm"
+      },
+      {
+        "speaker": "A",
+        "start_sec": 10.48,
+        "end_sec": 11.15,
+        "text": "um"
+      },
+      {
+        "speaker": "A",
+        "start_sec": 11.15,
+        "end_sec": 11.56,
+        "text": "control"
+      },
+      {
+        "speaker": "A",
+        "start_sec": 11.56,
+        "end_sec": 11.71,
+        "text": "all"
+      },
+      {
+        "speaker": "A",
+        "start_sec": 11.71,
+        "end_sec": 11.88,
+        "text": "your"
+      },
+      {
+        "speaker": "A",
+        "start_sec": 11.88,
+        "end_sec": 12.55,
+        "text": "household"
+      },
+      {
+        "speaker": "A",
+        "start_sec": 12.55,
+        "end_sec": 13.17,
+        "text": "uh"
+      },
+      {
+        "speaker": "B",
+        "start_sec": 12.57,
+        "end_sec": 12.92,
+        "text": "Yes"
+      },
+      {
+        "speaker": "A",
+        "start_sec": 13.17,
+        "end_sec": 14.03,
+        "text": "uh"
+      },
+      {
+        "speaker": "C",
+        "start_sec": 13.31,
+        "end_sec": 14.44,
+        "text": "Divides"
+      },
+      {
+        "speaker": "A",
+        "start_sec": 14.03,
+        "end_sec": 14.55,
+        "text": "machines"
+      },
+      {
+        "speaker": "C",
+        "start_sec": 14.44,
+        "end_sec": 14.65,
+        "text": "us"
+      },
+      {
+        "speaker": "A",
+        "start_sec": 14.55,
+        "end_sec": 15.26,
+        "text": "basically"
+      },
+      {
+        "speaker": "C",
+        "start_sec": 14.65,
+        "end_sec": 15.24,
+        "text": "Yeah"
+      },
+      {
+        "speaker": "B",
+        "start_sec": 14.72,
+        "end_sec": 15.04,
+        "text": "Yeah"
+      },
+      {
+        "speaker": "B",
+        "start_sec": 15.04,
+        "end_sec": 15.68,
+        "text": "Exactly"
+      },
+      {
+        "speaker": "C",
+        "start_sec": 15.24,
+        "end_sec": 15.51,
+        "text": "Yeah"
+      },
+      {
+        "speaker": "D",
+        "start_sec": 17.24,
+        "end_sec": 17.71,
+        "text": "At"
+      },
+      {
+        "speaker": "D",
+        "start_sec": 17.71,
+        "end_sec": 18.51,
+        "text": "um"
+      },
+      {
+        "speaker": "D",
+        "start_sec": 18.51,
+        "end_sec": 18.96,
+        "text": "twelve"
+      },
+      {
+        "speaker": "D",
+        "start_sec": 18.96,
+        "end_sec": 19.71,
+        "text": "fifty"
+      },
+      {
+        "speaker": "D",
+        "start_sec": 19.71,
+        "end_sec": 20.42,
+        "text": "Euros"
+      },
+      {
+        "speaker": "D",
+        "start_sec": 20.42,
+        "end_sec": 22.27,
+        "text": "per"
+      },
+      {
+        "speaker": "A",
+        "start_sec": 22.77,
+        "end_sec": 23.46,
+        "text": "Well"
+      },
+      {
+        "speaker": "D",
+        "start_sec": 23.78,
+        "end_sec": 24.06,
+        "text": "Well"
+      },
+      {
+        "speaker": "D",
+        "start_sec": 24.06,
+        "end_sec": 24.19,
+        "text": "who"
+      },
+      {
+        "speaker": "D",
+        "start_sec": 24.19,
+        "end_sec": 24.43,
+        "text": "knows"
+      },
+      {
+        "speaker": "D",
+        "start_sec": 24.43,
+        "end_sec": 24.52,
+        "text": "if"
+      },
+      {
+        "speaker": "D",
+        "start_sec": 24.52,
+        "end_sec": 24.59,
+        "text": "we"
+      },
+      {
+        "speaker": "D",
+        "start_sec": 24.59,
+        "end_sec": 24.77,
+        "text": "get"
+      },
+      {
+        "speaker": "D",
+        "start_sec": 24.77,
+        "end_sec": 24.85,
+        "text": "a"
+      },
+      {
+        "speaker": "D",
+        "start_sec": 24.85,
+        "end_sec": 25.26,
+        "text": "really"
+      },
+      {
+        "speaker": "D",
+        "start_sec": 25.26,
+        "end_sec": 25.44,
+        "text": "good"
+      },
+      {
+        "speaker": "D",
+        "start_sec": 25.44,
+        "end_sec": 25.9,
+        "text": "designer"
+      },
+      {
+        "speaker": "D",
+        "start_sec": 25.9,
+        "end_sec": 26.06,
+        "text": "maybe"
+      },
+      {
+        "speaker": "D",
+        "start_sec": 26.06,
+        "end_sec": 26.21,
+        "text": "we"
+      },
+      {
+        "speaker": "C",
+        "start_sec": 26.18,
+        "end_sec": 26.79,
+        "text": "Yeah"
+      },
+      {
+        "speaker": "D",
+        "start_sec": 26.21,
+        "end_sec": 26.41,
+        "text": "can"
+      },
+      {
+        "speaker": "D",
+        "start_sec": 26.41,
+        "end_sec": 26.56,
+        "text": "do"
+      },
+      {
+        "speaker": "D",
+        "start_sec": 26.56,
+        "end_sec": 26.75,
+        "text": "that"
+      },
+      {
+        "speaker": "D",
+        "start_sec": 28.17,
+        "end_sec": 28.33,
+        "text": "We"
+      },
+      {
+        "speaker": "D",
+        "start_sec": 28.33,
+        "end_sec": 28.65,
+        "text": "certainly"
+      },
+      {
+        "speaker": "D",
+        "start_sec": 28.65,
+        "end_sec": 28.8,
+        "text": "can"
+      },
+      {
+        "speaker": "D",
+        "start_sec": 28.8,
+        "end_sec": 29.16,
+        "text": "try"
+      },
+      {
+        "speaker": "D",
+        "start_sec": 29.16,
+        "end_sec": 29.66,
+        "text": "to"
+      },
+      {
+        "speaker": "D",
+        "start_sec": 29.66,
+        "end_sec": 29.82,
+        "text": "I"
+      },
+      {
+        "speaker": "D",
+        "start_sec": 29.82,
+        "end_sec": 30.03,
+        "text": "agree"
+      },
+      {
+        "speaker": "D",
+        "start_sec": 30.03,
+        "end_sec": 30.17,
+        "text": "with"
+      },
+      {
+        "speaker": "D",
+        "start_sec": 30.17,
+        "end_sec": 30.37,
+        "text": "her"
+      },
+      {
+        "speaker": "D",
+        "start_sec": 30.37,
+        "end_sec": 30.62,
+        "text": "that"
+      },
+      {
+        "speaker": "D",
+        "start_sec": 30.62,
+        "end_sec": 30.73,
+        "text": "to"
+      },
+      {
+        "speaker": "D",
+        "start_sec": 30.73,
+        "end_sec": 31.07,
+        "text": "market"
+      },
+      {
+        "speaker": "D",
+        "start_sec": 31.07,
+        "end_sec": 31.41,
+        "text": "something"
+      },
+      {
+        "speaker": "D",
+        "start_sec": 31.41,
+        "end_sec": 32.09,
+        "text": "successfully"
+      },
+      {
+        "speaker": "D",
+        "start_sec": 32.09,
+        "end_sec": 32.19,
+        "text": "it"
+      },
+      {
+        "speaker": "D",
+        "start_sec": 32.19,
+        "end_sec": 32.4,
+        "text": "should"
+      },
+      {
+        "speaker": "D",
+        "start_sec": 32.4,
+        "end_sec": 32.59,
+        "text": "do"
+      },
+      {
+        "speaker": "D",
+        "start_sec": 32.59,
+        "end_sec": 32.78,
+        "text": "some"
+      },
+      {
+        "speaker": "D",
+        "start_sec": 32.78,
+        "end_sec": 32.98,
+        "text": "more"
+      },
+      {
+        "speaker": "D",
+        "start_sec": 32.98,
+        "end_sec": 33.57,
+        "text": "things"
+      },
+      {
+        "speaker": "A",
+        "start_sec": 33.11,
+        "end_sec": 33.25,
+        "text": "It"
+      },
+      {
+        "speaker": "A",
+        "start_sec": 33.25,
+        "end_sec": 33.46,
+        "text": "should"
+      },
+      {
+        "speaker": "A",
+        "start_sec": 33.46,
+        "end_sec": 33.59,
+        "text": "be"
+      },
+      {
+        "speaker": "A",
+        "start_sec": 33.59,
+        "end_sec": 34.04,
+        "text": "something"
+      },
+      {
+        "speaker": "A",
+        "start_sec": 34.04,
+        "end_sec": 34.19,
+        "text": "new"
+      },
+      {
+        "speaker": "A",
+        "start_sec": 34.19,
+        "end_sec": 34.3,
+        "text": "it"
+      },
+      {
+        "speaker": "A",
+        "start_sec": 34.3,
+        "end_sec": 34.55,
+        "text": "should"
+      },
+      {
+        "speaker": "A",
+        "start_sec": 34.55,
+        "end_sec": 34.67,
+        "text": "be"
+      },
+      {
+        "speaker": "A",
+        "start_sec": 34.67,
+        "end_sec": 34.78,
+        "text": "s"
+      },
+      {
+        "speaker": "A",
+        "start_sec": 34.78,
+        "end_sec": 35.04,
+        "text": "it"
+      },
+      {
+        "speaker": "A",
+        "start_sec": 35.04,
+        "end_sec": 35.18,
+        "text": "it"
+      },
+      {
+        "speaker": "A",
+        "start_sec": 35.18,
+        "end_sec": 35.46,
+        "text": "should"
+      },
+      {
+        "speaker": "A",
+        "start_sec": 35.46,
+        "end_sec": 35.63,
+        "text": "do"
+      },
+      {
+        "speaker": "A",
+        "start_sec": 35.63,
+        "end_sec": 35.96,
+        "text": "something"
+      },
+      {
+        "speaker": "A",
+        "start_sec": 35.96,
+        "end_sec": 36.38,
+        "text": "different"
+      },
+      {
+        "speaker": "A",
+        "start_sec": 36.38,
+        "end_sec": 36.78,
+        "text": "than"
+      },
+      {
+        "speaker": "A",
+        "start_sec": 36.78,
+        "end_sec": 36.96,
+        "text": "than"
+      },
+      {
+        "speaker": "A",
+        "start_sec": 36.96,
+        "end_sec": 37.23,
+        "text": "just"
+      },
+      {
+        "speaker": "A",
+        "start_sec": 37.23,
+        "end_sec": 37.38,
+        "text": "what"
+      },
+      {
+        "speaker": "D",
+        "start_sec": 37.36,
+        "end_sec": 37.53,
+        "text": "That's"
+      },
+      {
+        "speaker": "A",
+        "start_sec": 37.38,
+        "end_sec": 37.47,
+        "text": "we"
+      },
+      {
+        "speaker": "A",
+        "start_sec": 37.47,
+        "end_sec": 38.12,
+        "text": "have"
+      },
+      {
+        "speaker": "D",
+        "start_sec": 37.53,
+        "end_sec": 37.76,
+        "text": "right"
+      },
+      {
+        "speaker": "C",
+        "start_sec": 37.8,
+        "end_sec": 38.38,
+        "text": "Yeah"
+      },
+      {
+        "speaker": "A",
+        "start_sec": 38.12,
+        "end_sec": 38.32,
+        "text": "Now"
+      },
+      {
+        "speaker": "B",
+        "start_sec": 38.13,
+        "end_sec": 38.5,
+        "text": "Yeah"
+      },
+      {
+        "speaker": "A",
+        "start_sec": 38.32,
+        "end_sec": 38.43,
+        "text": "of"
+      },
+      {
+        "speaker": "C",
+        "start_sec": 38.38,
+        "end_sec": 38.51,
+        "text": "of"
+      },
+      {
+        "speaker": "A",
+        "start_sec": 38.43,
+        "end_sec": 38.72,
+        "text": "course"
+      },
+      {
+        "speaker": "C",
+        "start_sec": 38.51,
+        "end_sec": 38.74,
+        "text": "course"
+      },
+      {
+        "speaker": "A",
+        "start_sec": 38.72,
+        "end_sec": 38.79,
+        "text": "the"
+      },
+      {
+        "speaker": "A",
+        "start_sec": 38.79,
+        "end_sec": 38.98,
+        "text": "other"
+      },
+      {
+        "speaker": "A",
+        "start_sec": 38.98,
+        "end_sec": 39.2,
+        "text": "thing"
+      },
+      {
+        "speaker": "A",
+        "start_sec": 39.2,
+        "end_sec": 39.32,
+        "text": "to"
+      },
+      {
+        "speaker": "A",
+        "start_sec": 39.32,
+        "end_sec": 39.62,
+        "text": "think"
+      },
+      {
+        "speaker": "A",
+        "start_sec": 39.62,
+        "end_sec": 39.94,
+        "text": "there"
+      },
+      {
+        "speaker": "A",
+        "start_sec": 39.94,
+        "end_sec": 40.1,
+        "text": "is"
+      },
+      {
+        "speaker": "A",
+        "start_sec": 40.1,
+        "end_sec": 40.34,
+        "text": "maybe"
+      },
+      {
+        "speaker": "A",
+        "start_sec": 40.34,
+        "end_sec": 40.46,
+        "text": "the"
+      },
+      {
+        "speaker": "A",
+        "start_sec": 40.46,
+        "end_sec": 41.07,
+        "text": "design"
+      },
+      {
+        "speaker": "B",
+        "start_sec": 41.06,
+        "end_sec": 41.29,
+        "text": "Yeah"
+      },
+      {
+        "speaker": "B",
+        "start_sec": 41.29,
+        "end_sec": 41.7,
+        "text": "design"
+      },
+      {
+        "speaker": "B",
+        "start_sec": 41.7,
+        "end_sec": 41.96,
+        "text": "should"
+      },
+      {
+        "speaker": "B",
+        "start_sec": 41.96,
+        "end_sec": 42.14,
+        "text": "be"
+      },
+      {
+        "speaker": "B",
+        "start_sec": 42.14,
+        "end_sec": 42.36,
+        "text": "yeah"
+      },
+      {
+        "speaker": "B",
+        "start_sec": 42.36,
+        "end_sec": 42.49,
+        "text": "it"
+      },
+      {
+        "speaker": "B",
+        "start_sec": 42.49,
+        "end_sec": 42.72,
+        "text": "should"
+      },
+      {
+        "speaker": "B",
+        "start_sec": 42.72,
+        "end_sec": 42.84,
+        "text": "be"
+      },
+      {
+        "speaker": "B",
+        "start_sec": 42.84,
+        "end_sec": 43.26,
+        "text": "different"
+      },
+      {
+        "speaker": "B",
+        "start_sec": 43.26,
+        "end_sec": 43.53,
+        "text": "All"
+      },
+      {
+        "speaker": "B",
+        "start_sec": 43.53,
+        "end_sec": 43.73,
+        "text": "the"
+      },
+      {
+        "speaker": "B",
+        "start_sec": 43.73,
+        "end_sec": 44.13,
+        "text": "almost"
+      },
+      {
+        "speaker": "B",
+        "start_sec": 44.13,
+        "end_sec": 44.34,
+        "text": "all"
+      },
+      {
+        "speaker": "A",
+        "start_sec": 44.22,
+        "end_sec": 44.48,
+        "text": "Like"
+      },
+      {
+        "speaker": "B",
+        "start_sec": 44.34,
+        "end_sec": 44.95,
+        "text": "the"
+      },
+      {
+        "speaker": "A",
+        "start_sec": 44.48,
+        "end_sec": 44.8,
+        "text": "trendy"
+      },
+      {
+        "speaker": "A",
+        "start_sec": 44.8,
+        "end_sec": 44.93,
+        "text": "no"
+      },
+      {
+        "speaker": "A",
+        "start_sec": 44.93,
+        "end_sec": 45.23,
+        "text": "like"
+      },
+      {
+        "speaker": "B",
+        "start_sec": 44.95,
+        "end_sec": 45.41,
+        "text": "remotes"
+      },
+      {
+        "speaker": "A",
+        "start_sec": 45.23,
+        "end_sec": 45.36,
+        "text": "f"
+      },
+      {
+        "speaker": "A",
+        "start_sec": 45.36,
+        "end_sec": 45.45,
+        "text": "for"
+      },
+      {
+        "speaker": "A",
+        "start_sec": 45.45,
+        "end_sec": 45.72,
+        "text": "earlier"
+      },
+      {
+        "speaker": "A",
+        "start_sec": 45.72,
+        "end_sec": 45.82,
+        "text": "we"
+      },
+      {
+        "speaker": "A",
+        "start_sec": 45.82,
+        "end_sec": 46.08,
+        "text": "saw"
+      },
+      {
+        "speaker": "A",
+        "start_sec": 46.08,
+        "end_sec": 46.31,
+        "text": "maybe"
+      },
+      {
+        "speaker": "A",
+        "start_sec": 46.31,
+        "end_sec": 46.38,
+        "text": "it"
+      },
+      {
+        "speaker": "A",
+        "start_sec": 46.38,
+        "end_sec": 46.51,
+        "text": "should"
+      },
+      {
+        "speaker": "A",
+        "start_sec": 46.51,
+        "end_sec": 46.61,
+        "text": "be"
+      },
+      {
+        "speaker": "A",
+        "start_sec": 46.61,
+        "end_sec": 47.01,
+        "text": "something"
+      },
+      {
+        "speaker": "A",
+        "start_sec": 47.01,
+        "end_sec": 47.57,
+        "text": "trendy"
+      },
+      {
+        "speaker": "A",
+        "start_sec": 47.57,
+        "end_sec": 47.74,
+        "text": "you"
+      },
+      {
+        "speaker": "A",
+        "start_sec": 47.74,
+        "end_sec": 48.29,
+        "text": "know"
+      },
+      {
+        "speaker": "C",
+        "start_sec": 47.83,
+        "end_sec": 48.19,
+        "text": "Yeah"
+      },
+      {
+        "speaker": "B",
+        "start_sec": 47.9,
+        "end_sec": 48.22,
+        "text": "Yes"
+      },
+      {
+        "speaker": "C",
+        "start_sec": 48.19,
+        "end_sec": 48.58,
+        "text": "maybe"
+      },
+      {
+        "speaker": "B",
+        "start_sec": 48.22,
+        "end_sec": 48.82,
+        "text": "exactly"
+      },
+      {
+        "speaker": "A",
+        "start_sec": 48.29,
+        "end_sec": 48.59,
+        "text": "Maybe"
+      },
+      {
+        "speaker": "C",
+        "start_sec": 48.58,
+        "end_sec": 49.21,
+        "text": "ten"
+      },
+      {
+        "speaker": "A",
+        "start_sec": 48.59,
+        "end_sec": 48.65,
+        "text": "it"
+      },
+      {
+        "speaker": "A",
+        "start_sec": 48.65,
+        "end_sec": 49.26,
+        "text": "should"
+      },
+      {
+        "speaker": "C",
+        "start_sec": 49.21,
+        "end_sec": 49.7,
+        "text": "I"
+      },
+      {
+        "speaker": "A",
+        "start_sec": 49.26,
+        "end_sec": 49.6,
+        "text": "different"
+      },
+      {
+        "speaker": "A",
+        "start_sec": 49.6,
+        "end_sec": 50.42,
+        "text": "colours"
+      },
+      {
+        "speaker": "C",
+        "start_sec": 49.7,
+        "end_sec": 49.94,
+        "text": "do"
+      },
+      {
+        "speaker": "C",
+        "start_sec": 49.94,
+        "end_sec": 50.4,
+        "text": "yeah"
+      },
+      {
+        "speaker": "C",
+        "start_sec": 50.4,
+        "end_sec": 50.69,
+        "text": "colours"
+      },
+      {
+        "speaker": "A",
+        "start_sec": 50.42,
+        "end_sec": 50.59,
+        "text": "or"
+      },
+      {
+        "speaker": "A",
+        "start_sec": 50.59,
+        "end_sec": 52.4,
+        "text": "materials"
+      },
+      {
+        "speaker": "B",
+        "start_sec": 50.68,
+        "end_sec": 50.79,
+        "text": "Are"
+      },
+      {
+        "speaker": "C",
+        "start_sec": 50.69,
+        "end_sec": 50.84,
+        "text": "and"
+      },
+      {
+        "speaker": "B",
+        "start_sec": 50.79,
+        "end_sec": 51.23,
+        "text": "different"
+      },
+      {
+        "speaker": "C",
+        "start_sec": 50.84,
+        "end_sec": 51.0,
+        "text": "al"
+      },
+      {
+        "speaker": "C",
+        "start_sec": 51.0,
+        "end_sec": 51.58,
+        "text": "shapes"
+      },
+      {
+        "speaker": "B",
+        "start_sec": 51.23,
+        "end_sec": 52.46,
+        "text": "shapes"
+      },
+      {
+        "speaker": "C",
+        "start_sec": 51.58,
+        "end_sec": 52.65,
+        "text": "also"
+      },
+      {
+        "speaker": "A",
+        "start_sec": 52.4,
+        "end_sec": 52.61,
+        "text": "or"
+      },
+      {
+        "speaker": "B",
+        "start_sec": 52.46,
+        "end_sec": 52.69,
+        "text": "Yes"
+      },
+      {
+        "speaker": "A",
+        "start_sec": 52.61,
+        "end_sec": 52.79,
+        "text": "you"
+      },
+      {
+        "speaker": "C",
+        "start_sec": 52.65,
+        "end_sec": 53.05,
+        "text": "Yeah"
+      },
+      {
+        "speaker": "A",
+        "start_sec": 52.79,
+        "end_sec": 53.45,
+        "text": "know"
+      },
+      {
+        "speaker": "A",
+        "start_sec": 53.45,
+        "end_sec": 54.11,
+        "text": "Um"
+      },
+      {
+        "speaker": "A",
+        "start_sec": 54.11,
+        "end_sec": 54.54,
+        "text": "so"
+      },
+      {
+        "speaker": "A",
+        "start_sec": 54.54,
+        "end_sec": 54.78,
+        "text": "yeah"
+      },
+      {
+        "speaker": "A",
+        "start_sec": 54.78,
+        "end_sec": 55.24,
+        "text": "shapes"
+      },
+      {
+        "speaker": "A",
+        "start_sec": 55.24,
+        "end_sec": 55.57,
+        "text": "right"
+      },
+      {
+        "speaker": "A",
+        "start_sec": 55.57,
+        "end_sec": 55.72,
+        "text": "you"
+      },
+      {
+        "speaker": "A",
+        "start_sec": 55.72,
+        "end_sec": 55.99,
+        "text": "know"
+      },
+      {
+        "speaker": "A",
+        "start_sec": 55.99,
+        "end_sec": 56.18,
+        "text": "like"
+      },
+      {
+        "speaker": "A",
+        "start_sec": 56.18,
+        "end_sec": 56.48,
+        "text": "kidney"
+      },
+      {
+        "speaker": "A",
+        "start_sec": 56.48,
+        "end_sec": 56.77,
+        "text": "shape"
+      },
+      {
+        "speaker": "A",
+        "start_sec": 56.77,
+        "end_sec": 57.13,
+        "text": "feels"
+      },
+      {
+        "speaker": "B",
+        "start_sec": 57.03,
+        "end_sec": 57.48,
+        "text": "Yes"
+      },
+      {
+        "speaker": "A",
+        "start_sec": 57.13,
+        "end_sec": 57.35,
+        "text": "better"
+      },
+      {
+        "speaker": "A",
+        "start_sec": 57.35,
+        "end_sec": 57.44,
+        "text": "in"
+      },
+      {
+        "speaker": "A",
+        "start_sec": 57.44,
+        "end_sec": 57.6,
+        "text": "your"
+      },
+      {
+        "speaker": "A",
+        "start_sec": 57.6,
+        "end_sec": 57.91,
+        "text": "hand"
+      },
+      {
+        "speaker": "A",
+        "start_sec": 57.91,
+        "end_sec": 57.98,
+        "text": "or"
+      },
+      {
+        "speaker": "A",
+        "start_sec": 57.98,
+        "end_sec": 58.42,
+        "text": "something"
+      },
+      {
+        "speaker": "C",
+        "start_sec": 58.09,
+        "end_sec": 58.27,
+        "text": "Yeah"
+      },
+      {
+        "speaker": "C",
+        "start_sec": 58.27,
+        "end_sec": 58.59,
+        "text": "of"
+      },
+      {
+        "speaker": "A",
+        "start_sec": 58.42,
+        "end_sec": 58.55,
+        "text": "you"
+      },
+      {
+        "speaker": "D",
+        "start_sec": 58.53,
+        "end_sec": 58.64,
+        "text": "Yeah"
+      },
+      {
+        "speaker": "A",
+        "start_sec": 58.55,
+        "end_sec": 58.73,
+        "text": "know"
+      },
+      {
+        "speaker": "C",
+        "start_sec": 58.59,
+        "end_sec": 58.76,
+        "text": "course"
+      },
+      {
+        "speaker": "D",
+        "start_sec": 58.64,
+        "end_sec": 59.08,
+        "text": "okay"
+      },
+      {
+        "speaker": "C",
+        "start_sec": 58.76,
+        "end_sec": 59.24,
+        "text": "yeah"
+      },
+      {
+        "speaker": "D",
+        "start_sec": 59.08,
+        "end_sec": 59.48,
+        "text": "friendly"
+      }
+    ]
+  }
+]

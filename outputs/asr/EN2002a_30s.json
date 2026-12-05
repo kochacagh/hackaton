@@ -1,0 +1,59 @@
+{
+  "clip": "EN2002a_30s",
+  "audio_sha256": "55aa90540de2a01e6824ee2862d08763026d1752a3d7f6f8870015c74424e900",
+  "language_mode": "auto",
+  "asr": {
+    "text": "Yeah, yeah, but I don't know about you, but usually in Windows, right click doesn't do anything, it opens a menu. A menu, yeah. It might be a bit weird for it to just start bringing up stuff. Yeah, to just have the same sort of video throughout. Yeah. Or just a button. I guess a button makes a bit more sense because otherwise you don't really know that.",
+    "language": "en",
+    "language_probability": 0.998,
+    "segments": [
+      {
+        "start": 0.0,
+        "end": 8.0,
+        "text": "Yeah, yeah, but I don't know about you, but usually in Windows, right click doesn't do anything, it opens a menu.",
+        "speakers": [
+          "Mówca 1",
+          "Mówca 2"
+        ]
+      },
+      {
+        "start": 8.0,
+        "end": 14.0,
+        "text": "A menu, yeah. It might be a bit weird for it to just start bringing up stuff.",
+        "speakers": [
+          "Mówca 1",
+          "Mówca 2"
+        ]
+      },
+      {
+        "start": 14.0,
+        "end": 18.0,
+        "text": "Yeah, to just have the same sort of video throughout.",
+        "speakers": [
+          "Mówca 1",
+          "Mówca 2"
+        ]
+      },
+      {
+        "start": 18.0,
+        "end": 23.0,
+        "text": "Yeah. Or just a button.",
+        "speakers": [
+          "Mówca 1",
+          "Mówca 2"
+        ]
+      },
+      {
+        "start": 23.0,
+        "end": 29.72,
+        "text": "I guess a button makes a bit more sense because otherwise you don't really know that.",
+        "speakers": [
+          "Mówca 1",
+          "Mówca 2"
+        ]
+      }
+    ],
+    "reason": null,
+    "warnings": []
+  }
+}

@@ -1,0 +1,180 @@
+{
+  "clip": "hear_p_006",
+  "asr": {
+    "text": "controlling the temperature inside the house or for air conditioners or for heating system. So it should be a multifunctional gadget that would control all your household machines, basically. Yeah, exactly. 12.50 euros per. Well? Well, who knows if we get a really good designer, maybe we can do that. We certainly can try to. I agree with her that to market something successfully, it should do some more things. It should be something new. It should do something different than just what we have. Now, of course, the other thing to think there is maybe the design. Yeah, design should be, yeah, it should be different. All the, almost all the... Like trendy, you know, like earlier we saw maybe it should be something trendy, you know. Maybe different colors or materials also. Or, you know, so, yeah, shapes, right? You know, like kidney shape feels better in your hand or something, you know. Okay. Friendly shape.",
+    "language": "en",
+    "language_probability": 1.0,
+    "segments": [
+      {
+        "start": 0.0,
+        "end": 6.62,
+        "text": "controlling the temperature inside the house or for air conditioners or for heating system.",
+        "speakers": [
+          "Mówca 1",
+          "Mówca 2"
+        ]
+      },
+      {
+        "start": 6.62,
+        "end": 15.1,
+        "text": "So it should be a multifunctional gadget that would control all your household machines, basically.",
+        "speakers": [
+          "Mówca 1",
+          "Mówca 2"
+        ]
+      },
+      {
+        "start": 15.24,
+        "end": 15.58,
+        "text": "Yeah, exactly.",
+        "speakers": [
+          "Mówca 1",
+          "Mówca 2"
+        ]
+      },
+      {
+        "start": 18.22,
+        "end": 20.78,
+        "text": "12.50 euros per.",
+        "speakers": [
+          "Mówca 3"
+        ]
+      },
+      {
+        "start": 22.6,
+        "end": 23.16,
+        "text": "Well?",
+        "speakers": [
+          "Mówca 1",
+          "Mówca 2",
+          "Mówca 3"
+        ]
+      },
+      {
+        "start": 23.62,
+        "end": 26.78,
+        "text": "Well, who knows if we get a really good designer, maybe we can do that.",
+        "speakers": [
+          "Mówca 2",
+          "Mówca 3"
+        ]
+      },
+      {
+        "start": 27.9,
+        "end": 29.46,
+        "text": "We certainly can try to.",
+        "speakers": [
+          "Mówca 3"
+        ]
+      },
+      {
+        "start": 29.46,
+        "end": 33.26,
+        "text": "I agree with her that to market something successfully, it should do some more things.",
+        "speakers": [
+          "Mówca 2",
+          "Mówca 3"
+        ]
+      },
+      {
+        "start": 33.28,
+        "end": 34.2,
+        "text": "It should be something new.",
+        "speakers": [
+          "Mówca 2",
+          "Mówca 3"
+        ]
+      },
+      {
+        "start": 34.36,
+        "end": 37.78,
+        "text": "It should do something different than just what we have.",
+        "speakers": [
+          "Mówca 2",
+          "Mówca 3"
+        ]
+      },
+      {
+        "start": 38.2,
+        "end": 40.94,
+        "text": "Now, of course, the other thing to think there is maybe the design.",
+        "speakers": [
+          "Mówca 2"
+        ]
+      },
+      {
+        "start": 41.1,
+        "end": 43.2,
+        "text": "Yeah, design should be, yeah, it should be different.",
+        "speakers": [
+          "Mówca 1"
+        ]
+      },
+      {
+        "start": 43.48,
+        "end": 44.5,
+        "text": "All the, almost all the...",
+        "speakers": [
+          "Mówca 1",
+          "Mówca 2"
+        ]
+      },
+      {
+        "start": 44.5,
+        "end": 47.9,
+        "text": "Like trendy, you know, like earlier we saw maybe it should be something trendy, you know.",
+        "speakers": [
+          "Mówca 1",
+          "Mówca 2"
+        ]
+      },
+      {
+        "start": 48.08,
+        "end": 52.02,
+        "text": "Maybe different colors or materials also.",
+        "speakers": [
+          "Mówca 1",
+          "Mówca 2",
+          "Mówca 3"
+        ]
+      },
+      {
+        "start": 52.46,
+        "end": 55.5,
+        "text": "Or, you know, so, yeah, shapes, right?",
+        "speakers": [
+          "Mówca 2"
+        ]
+      },
+      {
+        "start": 55.62,
+        "end": 58.7,
+        "text": "You know, like kidney shape feels better in your hand or something, you know.",
+        "speakers": [
+          "Mówca 1",
+          "Mówca 2",
+          "Mówca 3"
+        ]
+      },
+      {
+        "start": 58.7,
+        "end": 58.9,
+        "text": "Okay.",
+        "speakers": [
+          "Mówca 1",
+          "Mówca 2"
+        ]
+      },
+      {
+        "start": 58.9,
+        "end": 59.86,
+        "text": "Friendly shape.",
+        "speakers": [
+          "Mówca 3"
+        ]
+      }
+    ],
+    "reason": null,
+    "warnings": []
+  }
+}

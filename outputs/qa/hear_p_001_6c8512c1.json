@@ -1,0 +1,20 @@
+{
+  "clip": "hear_p_001",
+  "question": "Who says: \"summarised\"",
+  "answer": "Mówca 1",
+  "confidence": "high",
+  "evidence": [
+    {
+      "segment_id": "S012",
+      "start": 55.64,
+      "end": 59.98,
+      "text": "Or we can put an extra few buttons next to the summarised box.",
+      "speakers": [
+        "Mówca 1"
+      ]
+    }
+  ],
+  "abstained": false,
+  "reason": null,
+  "asr_warnings": []
+}

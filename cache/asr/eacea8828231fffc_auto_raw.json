@@ -1,0 +1,123 @@
+{
+  "request": {
+    "file": "part012.wav",
+    "language": "auto",
+    "audio_mode": "raw"
+  },
+  "latency_sec": 9.203,
+  "response": {
+    "text": "She could be a hero. That's the question. I mean, it's so funny because she's, Arizona has this like weird obsession with John McCainism and being a maverick. You know who's maverick? I'll give him like a little bit, just a little bit. I know everyone's going to come for me. But what made him a quote unquote maverick is every once in a while, every once in a while, I'd be like, wow, the Republicans are going too far. I'm going to side with the people. She's doing just the opposite. She's like, I'm just going to side with the Arizona contractors. Like what? Lauren, yeah, I'm Arizona politics. What does this have this impact on the nation? Your senator, Chuck Schumer, you think he might have some power in pressuring her? Maybe if he really cared about unions, he's from a union state. Yeah, I think that I think that we're seeing total transparency, which is kind of impressive. It goes back to that quote, whenever someone shows you who they are, believe them the first time. But somehow, I mean, this has happened thousands of times, and we're still trying to figure out if these politicians are on our side.",
+    "language": "en",
+    "language_probability": 1.0,
+    "segments": [
+      {
+        "id": 1,
+        "start": 0.0,
+        "end": 1.08,
+        "text": " She could be a hero."
+      },
+      {
+        "id": 2,
+        "start": 1.56,
+        "end": 2.44,
+        "text": " That's the question."
+      },
+      {
+        "id": 3,
+        "start": 2.76,
+        "end": 8.4,
+        "text": " I mean, it's so funny because she's, Arizona has this like weird obsession with John McCainism"
+      },
+      {
+        "id": 4,
+        "start": 8.4,
+        "end": 9.32,
+        "text": " and being a maverick."
+      },
+      {
+        "id": 5,
+        "start": 9.66,
+        "end": 10.48,
+        "text": " You know who's maverick?"
+      },
+      {
+        "id": 6,
+        "start": 10.94,
+        "end": 13.1,
+        "text": " I'll give him like a little bit, just a little bit."
+      },
+      {
+        "id": 7,
+        "start": 13.28,
+        "end": 14.26,
+        "text": " I know everyone's going to come for me."
+      },
+      {
+        "id": 8,
+        "start": 14.26,
+        "end": 20.04,
+        "text": " But what made him a quote unquote maverick is every once in a while, every once in a"
+      },
+      {
+        "id": 9,
+        "start": 20.04,
+        "end": 22.22,
+        "text": " while, I'd be like, wow, the Republicans are going too far."
+      },
+      {
+        "id": 10,
+        "start": 22.3,
+        "end": 23.36,
+        "text": " I'm going to side with the people."
+      },
+      {
+        "id": 11,
+        "start": 23.8,
+        "end": 25.54,
+        "text": " She's doing just the opposite."
+      },
+      {
+        "id": 12,
+        "start": 25.54,
+        "end": 30.48,
+        "text": " She's like, I'm just going to side with the Arizona contractors."
+      },
+      {
+        "id": 13,
+        "start": 30.96,
+        "end": 35.54,
+        "text": " Like what? Lauren, yeah, I'm Arizona politics."
+      },
+      {
+        "id": 14,
+        "start": 36.32,
+        "end": 38.06,
+        "text": " What does this have this impact on the nation?"
+      },
+      {
+        "id": 15,
+        "start": 38.74,
+        "end": 42.98,
+        "text": " Your senator, Chuck Schumer, you think he might have some power in pressuring her?"
+      },
+      {
+        "id": 16,
+        "start": 43.0,
+        "end": 45.54,
+        "text": " Maybe if he really cared about unions, he's from a union state."
+      },
+      {
+        "id": 17,
+        "start": 45.98,
+        "end": 51.28,
+        "text": " Yeah, I think that I think that we're seeing total transparency, which is kind of impressive."
+      },
+      {
+        "id": 18,
+        "start": 51.28,
+        "end": 66.08,
+        "text": " It goes back to that quote, whenever someone shows you who they are, believe them the first time. But somehow, I mean, this has happened thousands of times, and we're still trying to figure out if these politicians are on our side."
+      }
+    ]
+  }
+}

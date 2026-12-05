@@ -1,0 +1,81 @@
+{
+  "language": "en",
+  "audio_mode": "raw",
+  "mean_wer": 0.27543779474568914,
+  "clips": [
+    {
+      "id": "hear_p_001",
+      "noise_snr_db": null,
+      "n_speakers": 3,
+      "overlap_sec_ref": 0.85,
+      "wer": 0.13157894736842105,
+      "asr_latency_sec": 6.938,
+      "cached": true,
+      "attempts": 0,
+      "warnings": [],
+      "language": "en"
+    },
+    {
+      "id": "hear_p_002",
+      "noise_snr_db": 12.0,
+      "n_speakers": 4,
+      "overlap_sec_ref": 30.08,
+      "wer": 0.6838709677419355,
+      "asr_latency_sec": 9.063,
+      "cached": true,
+      "attempts": 0,
+      "warnings": [],
+      "language": "en"
+    },
+    {
+      "id": "hear_p_003",
+      "noise_snr_db": null,
+      "n_speakers": 2,
+      "overlap_sec_ref": 0.0,
+      "wer": 0.10714285714285714,
+      "asr_latency_sec": 6.828,
+      "cached": true,
+      "attempts": 0,
+      "warnings": [],
+      "language": "en"
+    },
+    {
+      "id": "hear_p_004",
+      "noise_snr_db": null,
+      "n_speakers": 4,
+      "overlap_sec_ref": 19.34,
+      "wer": 0.2847222222222222,
+      "asr_latency_sec": 5.266,
+      "cached": true,
+      "attempts": 0,
+      "warnings": [],
+      "language": "en"
+    },
+    {
+      "id": "hear_p_005",
+      "noise_snr_db": 12.0,
+      "n_speakers": 2,
+      "overlap_sec_ref": 1.39,
+      "wer": 0.13725490196078433,
+      "asr_latency_sec": 7.718,
+      "cached": true,
+      "attempts": 0,
+      "warnings": [
+        "segment 11: czas przycięty 59.76-89.74 -> 59.76-60.00"
+      ],
+      "language": "en"
+    },
+    {
+      "id": "hear_p_006",
+      "noise_snr_db": null,
+      "n_speakers": 4,
+      "overlap_sec_ref": 22.23,
+      "wer": 0.3080568720379147,
+      "asr_latency_sec": 8.032,
+      "cached": true,
+      "attempts": 0,
+      "warnings": [],
+      "language": "en"
+    }
+  ]
+}

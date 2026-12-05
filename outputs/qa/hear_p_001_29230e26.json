@@ -1,0 +1,20 @@
+{
+  "clip": "hear_p_001",
+  "question": "Who says: \"the transcription\"",
+  "answer": "Mówca 1",
+  "confidence": "high",
+  "evidence": [
+    {
+      "segment_id": "S008",
+      "start": 27.0,
+      "end": 35.24,
+      "text": "the transcription box has got a summarize button which doesn't do anything yet",
+      "speakers": [
+        "Mówca 1"
+      ]
+    }
+  ],
+  "abstained": false,
+  "reason": null,
+  "asr_warnings": []
+}

@@ -1,0 +1,17 @@
+{
+  "clip": "EN2002a_30s",
+  "question": "o czym to jest",
+  "answer": "Rozmowa dotyczy funkcji kliknięcia prawym przyciskiem myszy w systemie Windows, czyli wyświetlania menu kontekstowego.",
+  "confidence": "medium",
+  "evidence": [
+    {
+      "segment_id": "S001",
+      "start": 0.0,
+      "end": 8.0,
+      "text": "Yeah, yeah, but I don't know about you, but usually in Windows, right click doesn't do anything, it opens a menu."
+    }
+  ],
+  "abstained": false,
+  "reason": null,
+  "asr_warnings": []
+}

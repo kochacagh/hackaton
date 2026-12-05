@@ -1,0 +1,74 @@
+[
+  {
+    "audio_id": "hear_p_001",
+    "question": "Who says: \"on the menu you can select a summarisation box which pops up and an audio player\"? Give the time interval.",
+    "answer": "C",
+    "evidence_sec": [
+      0,
+      6.96
+    ]
+  },
+  {
+    "audio_id": "hear_p_002",
+    "question": "Who says: \"Okay get rid of that next Good fun aye\"? Give the time interval.",
+    "answer": "D",
+    "evidence_sec": [
+      0,
+      7.184
+    ]
+  },
+  {
+    "audio_id": "hear_p_002",
+    "question": "Who says: \"The weekend The weekend's still four days off\"? Give the time interval.",
+    "answer": "C",
+    "evidence_sec": [
+      14.48,
+      23.326
+    ]
+  },
+  {
+    "audio_id": "hear_p_004",
+    "question": "Who says: \"Does it look like a dog actually\"? Give the time interval.",
+    "answer": "A",
+    "evidence_sec": [
+      4.336,
+      8.077
+    ]
+  },
+  {
+    "audio_id": "hear_p_004",
+    "question": "Who says: \"And also my drawing skill isn't that great so yeah\"? Give the time interval.",
+    "answer": "C",
+    "evidence_sec": [
+      11.376,
+      15.525
+    ]
+  },
+  {
+    "audio_id": "hear_p_005",
+    "question": "Who says: \"So maybe you wanna make some notes of that\"? Give the time interval.",
+    "answer": "A",
+    "evidence_sec": [
+      45.104,
+      47.14
+    ]
+  },
+  {
+    "audio_id": "hear_p_006",
+    "question": "Who says: \"the uh temperature inside the house or for air-conditioners or for heating system\"? Give the time interval.",
+    "answer": "B",
+    "evidence_sec": [
+      0,
+      6.768
+    ]
+  },
+  {
+    "audio_id": "hear_p_006",
+    "question": "Who says: \"At um twelve fifty Euros per\"? Give the time interval.",
+    "answer": "D",
+    "evidence_sec": [
+      16.144,
+      22.768
+    ]
+  }
+]

@@ -1,0 +1,111 @@
+{
+  "clip": "nagranie",
+  "audio_sha256": "755c80a83fcff086d415d9958e4eda6f7865d72b146ded5b360c48ab3b378635",
+  "language_mode": "auto",
+  "asr": {
+    "text": "on the menu you can select a summarization box which pops up and an audio player. And I think the search works as well. So you can pop up a search. And it loads up just the background window, so empty. And so when you start you have to either open a particular observation or do a search and open it through that. Does that make sense? the transcription box has got a summarize button which doesn't do anything yet now I wonder how we want to do you know we want to pop up window with the speaker characterization either we could do that you know when does the pop-up come either we can when you click on the the ID, any sort of ID in the transcription box. Or we can put an extra few buttons next to the summarised box.",
+    "language": "en",
+    "language_probability": 1.0,
+    "segments": [
+      {
+        "start": 0.0,
+        "end": 6.64,
+        "text": "on the menu you can select a summarization box which pops up and an audio player.",
+        "speakers": [
+          "Mówca 1"
+        ]
+      },
+      {
+        "start": 8.74,
+        "end": 11.38,
+        "text": "And I think the search works as well.",
+        "speakers": [
+          "Mówca 1"
+        ]
+      },
+      {
+        "start": 11.6,
+        "end": 12.62,
+        "text": "So you can pop up a search.",
+        "speakers": [
+          "Mówca 1"
+        ]
+      },
+      {
+        "start": 13.04,
+        "end": 16.38,
+        "text": "And it loads up just the background window, so empty.",
+        "speakers": [
+          "Mówca 1"
+        ]
+      },
+      {
+        "start": 17.04,
+        "end": 23.66,
+        "text": "And so when you start you have to either open a particular observation or do a search",
+        "speakers": [
+          "Mówca 1"
+        ]
+      },
+      {
+        "start": 23.66,
+        "end": 24.76,
+        "text": "and open it through that.",
+        "speakers": [
+          "Mówca 1"
+        ]
+      },
+      {
+        "start": 26.38,
+        "end": 27.0,
+        "text": "Does that make sense?",
+        "speakers": [
+          "Mówca 1"
+        ]
+      },
+      {
+        "start": 27.0,
+        "end": 35.24,
+        "text": "the transcription box has got a summarize button which doesn't do anything yet",
+        "speakers": [
+          "Mówca 1"
+        ]
+      },
+      {
+        "start": 35.24,
+        "end": 43.62,
+        "text": "now I wonder how we want to do you know we want to pop up window with the speaker characterization",
+        "speakers": [
+          "Mówca 1"
+        ]
+      },
+      {
+        "start": 43.62,
+        "end": 51.56,
+        "text": "either we could do that you know when does the pop-up come either we can when you click on the",
+        "speakers": [
+          "Mówca 1",
+          "Mówca 2"
+        ]
+      },
+      {
+        "start": 51.56,
+        "end": 54.92,
+        "text": "the ID, any sort of ID in the transcription box.",
+        "speakers": [
+          "Mówca 1"
+        ]
+      },
+      {
+        "start": 55.64,
+        "end": 59.98,
+        "text": "Or we can put an extra few buttons next to the summarised box.",
+        "speakers": [
+          "Mówca 1"
+        ]
+      }
+    ],
+    "reason": null,
+    "warnings": []
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "clip": "hear_p_004",
+  "question": "what animals they mention",
+  "answer": "crocodile, T‑Rex, pelican",
+  "confidence": "high",
+  "evidence": [
+    {
+      "segment_id": "S007",
+      "start": 30.0,
+      "end": 31.72,
+      "text": "Crocodile?"
+    },
+    {
+      "segment_id": "S008",
+      "start": 34.16,
+      "end": 35.36,
+      "text": "Yeah, it can be a crocodile."
+    },
+    {
+      "segment_id": "S009",
+      "start": 35.94,
+      "end": 36.82,
+      "text": "It can be a crocodile."
+    },
+    {
+      "segment_id": "S011",
+      "start": 39.08,
+      "end": 41.82,
+      "text": "Firstly, it was an attempt at a T-Rex,"
+    },
+    {
+      "segment_id": "S012",
+      "start": 42.0,
+      "end": 44.44,
+      "text": "and then it sort of changed into a pelican,"
+    }
+  ],
+  "abstained": false,
+  "reason": null,
+  "asr_warnings": []
+}

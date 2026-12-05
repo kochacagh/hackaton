@@ -1,0 +1,129 @@
+{
+  "request": {
+    "file": "hear_p_006.wav",
+    "language": "en",
+    "audio_mode": "raw"
+  },
+  "latency_sec": 8.032,
+  "response": {
+    "text": "controlling the temperature inside the house or for air conditioners or for heating system. So it should be a multifunctional gadget that would control all your household machines, basically. Yeah, exactly. 12.50 euros per. Well? Well, who knows if we get a really good designer, maybe we can do that. We certainly can try to. I agree with her that to market something successfully, it should do some more things. It should be something new. It should do something different than just what we have. Now, of course, the other thing to think there is maybe the design. Yeah, design should be, yeah, it should be different. All the, almost all the... Like trendy, you know, like earlier we saw maybe it should be something trendy, you know. Maybe different colors or materials also. Or, you know, so, yeah, shapes, right? You know, like kidney shape feels better in your hand or something, you know. Okay. Friendly shape.",
+    "language": "en",
+    "language_probability": 1.0,
+    "segments": [
+      {
+        "id": 1,
+        "start": 0.0,
+        "end": 6.62,
+        "text": " controlling the temperature inside the house or for air conditioners or for heating system."
+      },
+      {
+        "id": 2,
+        "start": 6.62,
+        "end": 15.1,
+        "text": " So it should be a multifunctional gadget that would control all your household machines, basically."
+      },
+      {
+        "id": 3,
+        "start": 15.24,
+        "end": 15.58,
+        "text": " Yeah, exactly."
+      },
+      {
+        "id": 4,
+        "start": 18.22,
+        "end": 20.78,
+        "text": " 12.50 euros per."
+      },
+      {
+        "id": 5,
+        "start": 22.6,
+        "end": 23.16,
+        "text": " Well?"
+      },
+      {
+        "id": 6,
+        "start": 23.62,
+        "end": 26.78,
+        "text": " Well, who knows if we get a really good designer, maybe we can do that."
+      },
+      {
+        "id": 7,
+        "start": 27.9,
+        "end": 29.46,
+        "text": " We certainly can try to."
+      },
+      {
+        "id": 8,
+        "start": 29.46,
+        "end": 33.26,
+        "text": " I agree with her that to market something successfully, it should do some more things."
+      },
+      {
+        "id": 9,
+        "start": 33.28,
+        "end": 34.2,
+        "text": " It should be something new."
+      },
+      {
+        "id": 10,
+        "start": 34.36,
+        "end": 37.78,
+        "text": " It should do something different than just what we have."
+      },
+      {
+        "id": 11,
+        "start": 38.2,
+        "end": 40.94,
+        "text": " Now, of course, the other thing to think there is maybe the design."
+      },
+      {
+        "id": 12,
+        "start": 41.1,
+        "end": 43.2,
+        "text": " Yeah, design should be, yeah, it should be different."
+      },
+      {
+        "id": 13,
+        "start": 43.48,
+        "end": 44.5,
+        "text": " All the, almost all the..."
+      },
+      {
+        "id": 14,
+        "start": 44.5,
+        "end": 47.9,
+        "text": " Like trendy, you know, like earlier we saw maybe it should be something trendy, you know."
+      },
+      {
+        "id": 15,
+        "start": 48.08,
+        "end": 52.02,
+        "text": " Maybe different colors or materials also."
+      },
+      {
+        "id": 16,
+        "start": 52.46,
+        "end": 55.5,
+        "text": " Or, you know, so, yeah, shapes, right?"
+      },
+      {
+        "id": 17,
+        "start": 55.62,
+        "end": 58.7,
+        "text": " You know, like kidney shape feels better in your hand or something, you know."
+      },
+      {
+        "id": 18,
+        "start": 58.7,
+        "end": 58.9,
+        "text": " Okay."
+      },
+      {
+        "id": 19,
+        "start": 58.9,
+        "end": 59.86,
+        "text": " Friendly shape."
+      }
+    ]
+  }
+}

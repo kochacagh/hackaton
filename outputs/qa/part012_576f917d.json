@@ -1,0 +1,107 @@
+{
+  "clip": "part012",
+  "question": "what is conversation about",
+  "answer": "The conversation is about Arizona politics, specifically the political stance of a senator and how it relates to unions and contractors in the state.",
+  "confidence": "high",
+  "evidence": [
+    {
+      "segment_id": "S003",
+      "start": 2.76,
+      "end": 8.4,
+      "text": "I mean, it's so funny because she's, Arizona has this like weird obsession with John McCainism"
+    },
+    {
+      "segment_id": "S004",
+      "start": 8.4,
+      "end": 9.32,
+      "text": "and being a maverick."
+    },
+    {
+      "segment_id": "S005",
+      "start": 9.66,
+      "end": 10.48,
+      "text": "You know who's maverick?"
+    },
+    {
+      "segment_id": "S006",
+      "start": 10.94,
+      "end": 13.1,
+      "text": "I'll give him like a little bit, just a little bit."
+    },
+    {
+      "segment_id": "S007",
+      "start": 13.28,
+      "end": 14.26,
+      "text": "I know everyone's going to come for me."
+    },
+    {
+      "segment_id": "S008",
+      "start": 14.26,
+      "end": 20.04,
+      "text": "But what made him a quote unquote maverick is every once in a while, every once in a"
+    },
+    {
+      "segment_id": "S009",
+      "start": 20.04,
+      "end": 22.22,
+      "text": "while, I'd be like, wow, the Republicans are going too far."
+    },
+    {
+      "segment_id": "S010",
+      "start": 22.3,
+      "end": 23.36,
+      "text": "I'm going to side with the people."
+    },
+    {
+      "segment_id": "S011",
+      "start": 23.8,
+      "end": 25.54,
+      "text": "She's doing just the opposite."
+    },
+    {
+      "segment_id": "S012",
+      "start": 25.54,
+      "end": 30.48,
+      "text": "She's like, I'm just going to side with the Arizona contractors."
+    },
+    {
+      "segment_id": "S013",
+      "start": 30.96,
+      "end": 35.54,
+      "text": "Like what? Lauren, yeah, I'm Arizona politics."
+    },
+    {
+      "segment_id": "S014",
+      "start": 36.32,
+      "end": 38.06,
+      "text": "What does this have this impact on the nation?"
+    },
+    {
+      "segment_id": "S015",
+      "start": 38.74,
+      "end": 42.98,
+      "text": "Your senator, Chuck Schumer, you think he might have some power in pressuring her?"
+    },
+    {
+      "segment_id": "S016",
+      "start": 43.0,
+      "end": 45.54,
+      "text": "Maybe if he really cared about unions, he's from a union state."
+    },
+    {
+      "segment_id": "S017",
+      "start": 45.98,
+      "end": 51.28,
+      "text": "Yeah, I think that I think that we're seeing total transparency, which is kind of impressive."
+    },
+    {
+      "segment_id": "S018",
+      "start": 51.28,
+      "end": 66.08,
+      "text": "It goes back to that quote, whenever someone shows you who they are, believe them the first time. But somehow, I mean, this has happened thousands of times, and we're still trying to figure out if these politicians are on our side."
+    }
+  ],
+  "abstained": false,
+  "reason": null,
+  "asr_warnings": []
+}

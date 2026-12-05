@@ -1,0 +1,77 @@
+{
+  "clip": "hear_p_001",
+  "question": "whwat is main topic of conversation?",
+  "answer": "The conversation is about the features and user interface of a transcription and summarization tool, including the menu, summarization box, audio player, search functionality, and plans for a speaker‑characterization pop‑up.",
+  "confidence": "high",
+  "evidence": [
+    {
+      "segment_id": "S001",
+      "start": 0.0,
+      "end": 6.64,
+      "text": "on the menu you can select a summarization box which pops up and an audio player."
+    },
+    {
+      "segment_id": "S002",
+      "start": 8.74,
+      "end": 11.38,
+      "text": "And I think the search works as well."
+    },
+    {
+      "segment_id": "S003",
+      "start": 11.6,
+      "end": 12.62,
+      "text": "So you can pop up a search."
+    },
+    {
+      "segment_id": "S004",
+      "start": 13.04,
+      "end": 16.38,
+      "text": "And it loads up just the background window, so empty."
+    },
+    {
+      "segment_id": "S005",
+      "start": 17.04,
+      "end": 23.66,
+      "text": "And so when you start you have to either open a particular observation or do a search"
+    },
+    {
+      "segment_id": "S006",
+      "start": 23.66,
+      "end": 24.76,
+      "text": "and open it through that."
+    },
+    {
+      "segment_id": "S008",
+      "start": 27.0,
+      "end": 35.24,
+      "text": "the transcription box has got a summarize button which doesn't do anything yet"
+    },
+    {
+      "segment_id": "S009",
+      "start": 35.24,
+      "end": 43.62,
+      "text": "now I wonder how we want to do you know we want to pop up window with the speaker characterization"
+    },
+    {
+      "segment_id": "S010",
+      "start": 43.62,
+      "end": 51.56,
+      "text": "either we could do that you know when does the pop-up come either we can when you click on the"
+    },
+    {
+      "segment_id": "S011",
+      "start": 51.56,
+      "end": 54.92,
+      "text": "the ID, any sort of ID in the transcription box."
+    },
+    {
+      "segment_id": "S012",
+      "start": 55.64,
+      "end": 59.98,
+      "text": "Or we can put an extra few buttons next to the summarised box."
+    }
+  ],
+  "abstained": false,
+  "reason": null,
+  "asr_warnings": []
+}

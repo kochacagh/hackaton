@@ -1,0 +1,664 @@
+{
+  "clip": "hear_p_002",
+  "audio_sha256": "b410eefd865eba3b026889b7147357a869cf4be877ffb7216efacd96bb1b5676",
+  "model": "small.en",
+  "diarization_signature": "93f001ce0df58ef7bfa30cfc653c486cee112e23f9f3dc4467f33bcf646a8c8a",
+  "words": [
+    {
+      "start": 0.0,
+      "end": 0.7,
+      "text": "Okay,",
+      "speakers": [
+        "Mówca 1",
+        "Mówca 2"
+      ]
+    },
+    {
+      "start": 0.88,
+      "end": 0.98,
+      "text": "go",
+      "speakers": [
+        "Mówca 1",
+        "Mówca 2"
+      ]
+    },
+    {
+      "start": 0.98,
+      "end": 1.1,
+      "text": "with",
+      "speakers": [
+        "Mówca 1",
+        "Mówca 2"
+      ]
+    },
+    {
+      "start": 1.1,
+      "end": 1.26,
+      "text": "that",
+      "speakers": [
+        "Mówca 1",
+        "Mówca 2"
+      ]
+    },
+    {
+      "start": 1.26,
+      "end": 1.6,
+      "text": "next.",
+      "speakers": [
+        "Mówca 1",
+        "Mówca 2"
+      ]
+    },
+    {
+      "start": 2.54,
+      "end": 2.58,
+      "text": "I'm",
+      "speakers": [
+        "Mówca 1",
+        "Mówca 2"
+      ]
+    },
+    {
+      "start": 2.58,
+      "end": 2.84,
+      "text": "sorry.",
+      "speakers": [
+        "Mówca 1",
+        "Mówca 2"
+      ]
+    },
+    {
+      "start": 11.559999999999992,
+      "end": 12.019999999999996,
+      "text": "As",
+      "speakers": []
+    },
+    {
+      "start": 12.019999999999996,
+      "end": 12.48,
+      "text": "I",
+      "speakers": [
+        "Mówca 1",
+        "Mówca 2"
+      ]
+    },
+    {
+      "start": 12.48,
+      "end": 12.6,
+      "text": "said,",
+      "speakers": [
+        "Mówca 1"
+      ]
+    },
+    {
+      "start": 12.7,
+      "end": 12.92,
+      "text": "we've",
+      "speakers": [
+        "Mówca 1"
+      ]
+    },
+    {
+      "start": 12.92,
+      "end": 12.98,
+      "text": "got",
+      "speakers": [
+        "Mówca 1"
+      ]
+    },
+    {
+      "start": 12.98,
+      "end": 13.24,
+      "text": "kind",
+      "speakers": [
+        "Mówca 1"
+      ]
+    },
+    {
+      "start": 13.24,
+      "end": 13.38,
+      "text": "of",
+      "speakers": [
+        "Mówca 1"
+      ]
+    },
+    {
+      "start": 13.38,
+      "end": 13.46,
+      "text": "this",
+      "speakers": [
+        "Mówca 1"
+      ]
+    },
+    {
+      "start": 13.46,
+      "end": 13.72,
+      "text": "work.",
+      "speakers": [
+        "Mówca 1"
+      ]
+    },
+    {
+      "start": 14.5,
+      "end": 14.68,
+      "text": "that's",
+      "speakers": [
+        "Mówca 1",
+        "Mówca 2"
+      ]
+    },
+    {
+      "start": 14.68,
+      "end": 14.78,
+      "text": "what",
+      "speakers": [
+        "Mówca 1"
+      ]
+    },
+    {
+      "start": 14.78,
+      "end": 15.04,
+      "text": "I'm",
+      "speakers": [
+        "Mówca 1"
+      ]
+    },
+    {
+      "start": 15.04,
+      "end": 15.3,
+      "text": "feeling.",
+      "speakers": [
+        "Mówca 1",
+        "Mówca 2"
+      ]
+    },
+    {
+      "start": 16.1,
+      "end": 16.26,
+      "text": "Yeah,",
+      "speakers": [
+        "Mówca 1"
+      ]
+    },
+    {
+      "start": 16.48,
+      "end": 16.68,
+      "text": "what",
+      "speakers": [
+        "Mówca 1"
+      ]
+    },
+    {
+      "start": 16.68,
+      "end": 17.24,
+      "text": "I'm",
+      "speakers": [
+        "Mówca 1"
+      ]
+    },
+    {
+      "start": 17.24,
+      "end": 17.72,
+      "text": "feeling,",
+      "speakers": [
+        "Mówca 1"
+      ]
+    },
+    {
+      "start": 17.9,
+      "end": 18.2,
+      "text": "We",
+      "speakers": [
+        "Mówca 1",
+        "Mówca 2"
+      ]
+    },
+    {
+      "start": 18.2,
+      "end": 18.48,
+      "text": "can",
+      "speakers": [
+        "Mówca 2"
+      ]
+    },
+    {
+      "start": 18.48,
+      "end": 19.38,
+      "text": "still",
+      "speakers": [
+        "Mówca 2"
+      ]
+    },
+    {
+      "start": 19.38,
+      "end": 19.7,
+      "text": "fall",
+      "speakers": [
+        "Mówca 2"
+      ]
+    },
+    {
+      "start": 19.7,
+      "end": 19.9,
+      "text": "down",
+      "speakers": [
+        "Mówca 2"
+      ]
+    },
+    {
+      "start": 19.9,
+      "end": 20.14,
+      "text": "there.",
+      "speakers": [
+        "Mówca 2"
+      ]
+    },
+    {
+      "start": 21.1,
+      "end": 21.56,
+      "text": "Yeah.",
+      "speakers": [
+        "Mówca 1",
+        "Mówca 2"
+      ]
+    },
+    {
+      "start": 23.16,
+      "end": 23.62,
+      "text": "Still",
+      "speakers": [
+        "Mówca 1",
+        "Mówca 2"
+      ]
+    },
+    {
+      "start": 23.62,
+      "end": 23.7,
+      "text": "a",
+      "speakers": [
+        "Mówca 1",
+        "Mówca 2"
+      ]
+    },
+    {
+      "start": 23.7,
+      "end": 23.82,
+      "text": "little",
+      "speakers": [
+        "Mówca 1",
+        "Mówca 2"
+      ]
+    },
+    {
+      "start": 23.82,
+      "end": 23.96,
+      "text": "bottom",
+      "speakers": [
+        "Mówca 1",
+        "Mówca 2"
+      ]
+    },
+    {
+      "start": 23.96,
+      "end": 24.08,
+      "text": "of",
+      "speakers": [
+        "Mówca 1",
+        "Mówca 2"
+      ]
+    },
+    {
+      "start": 24.08,
+      "end": 24.16,
+      "text": "the",
+      "speakers": [
+        "Mówca 1",
+        "Mówca 2"
+      ]
+    },
+    {
+      "start": 24.16,
+      "end": 24.38,
+      "text": "mountain.",
+      "speakers": [
+        "Mówca 1",
+        "Mówca 2"
+      ]
+    },
+    {
+      "start": 26.04,
+      "end": 26.26,
+      "text": "I'm",
+      "speakers": [
+        "Mówca 1",
+        "Mówca 2"
+      ]
+    },
+    {
+      "start": 26.26,
+      "end": 26.6,
+      "text": "excited.",
+      "speakers": [
+        "Mówca 1",
+        "Mówca 2"
+      ]
+    },
+    {
+      "start": 29.700000000000003,
+      "end": 30.14,
+      "text": "Well,",
+      "speakers": [
+        "Mówca 1"
+      ]
+    },
+    {
+      "start": 30.22,
+      "end": 30.38,
+      "text": "since",
+      "speakers": [
+        "Mówca 1"
+      ]
+    },
+    {
+      "start": 30.38,
+      "end": 30.6,
+      "text": "you've",
+      "speakers": [
+        "Mówca 1"
+      ]
+    },
+    {
+      "start": 30.6,
+      "end": 30.8,
+      "text": "finally",
+      "speakers": [
+        "Mówca 1",
+        "Mówca 2"
+      ]
+    },
+    {
+      "start": 30.8,
+      "end": 31.14,
+      "text": "walked",
+      "speakers": [
+        "Mówca 1",
+        "Mówca 2"
+      ]
+    },
+    {
+      "start": 31.14,
+      "end": 31.34,
+      "text": "in",
+      "speakers": [
+        "Mówca 1",
+        "Mówca 2"
+      ]
+    },
+    {
+      "start": 31.34,
+      "end": 31.62,
+      "text": "to",
+      "speakers": [
+        "Mówca 1",
+        "Mówca 2"
+      ]
+    },
+    {
+      "start": 31.62,
+      "end": 31.78,
+      "text": "explore",
+      "speakers": [
+        "Mówca 1",
+        "Mówca 2"
+      ]
+    },
+    {
+      "start": 31.78,
+      "end": 32.02,
+      "text": "any",
+      "speakers": [
+        "Mówca 1",
+        "Mówca 2"
+      ]
+    },
+    {
+      "start": 32.02,
+      "end": 32.34,
+      "text": "other,",
+      "speakers": [
+        "Mówca 1",
+        "Mówca 2"
+      ]
+    },
+    {
+      "start": 35.3,
+      "end": 36.2,
+      "text": "how's",
+      "speakers": [
+        "Mówca 1",
+        "Mówca 2"
+      ]
+    },
+    {
+      "start": 36.2,
+      "end": 36.72,
+      "text": "your",
+      "speakers": [
+        "Mówca 1"
+      ]
+    },
+    {
+      "start": 36.72,
+      "end": 38.9,
+      "text": "quantify",
+      "speakers": [
+        "Mówca 1"
+      ]
+    },
+    {
+      "start": 38.9,
+      "end": 39.06,
+      "text": "of",
+      "speakers": [
+        "Mówca 1"
+      ]
+    },
+    {
+      "start": 39.06,
+      "end": 39.28,
+      "text": "races?",
+      "speakers": [
+        "Mówca 1"
+      ]
+    },
+    {
+      "start": 42.98,
+      "end": 43.22,
+      "text": "I",
+      "speakers": [
+        "Mówca 1",
+        "Mówca 2"
+      ]
+    },
+    {
+      "start": 43.22,
+      "end": 43.46,
+      "text": "can't",
+      "speakers": [
+        "Mówca 2"
+      ]
+    },
+    {
+      "start": 43.46,
+      "end": 43.66,
+      "text": "remember",
+      "speakers": [
+        "Mówca 2"
+      ]
+    },
+    {
+      "start": 43.66,
+      "end": 43.88,
+      "text": "what",
+      "speakers": [
+        "Mówca 2"
+      ]
+    },
+    {
+      "start": 43.88,
+      "end": 44.02,
+      "text": "I'm",
+      "speakers": [
+        "Mówca 2"
+      ]
+    },
+    {
+      "start": 44.02,
+      "end": 44.18,
+      "text": "supposed",
+      "speakers": [
+        "Mówca 2"
+      ]
+    },
+    {
+      "start": 44.18,
+      "end": 44.38,
+      "text": "to",
+      "speakers": [
+        "Mówca 2"
+      ]
+    },
+    {
+      "start": 44.38,
+      "end": 44.52,
+      "text": "do,",
+      "speakers": [
+        "Mówca 2"
+      ]
+    },
+    {
+      "start": 44.66,
+      "end": 44.76,
+      "text": "whether",
+      "speakers": [
+        "Mówca 2"
+      ]
+    },
+    {
+      "start": 44.76,
+      "end": 45.06,
+      "text": "I'm",
+      "speakers": [
+        "Mówca 2"
+      ]
+    },
+    {
+      "start": 45.06,
+      "end": 45.22,
+      "text": "not",
+      "speakers": [
+        "Mówca 2"
+      ]
+    },
+    {
+      "start": 45.22,
+      "end": 45.4,
+      "text": "supposed",
+      "speakers": [
+        "Mówca 2"
+      ]
+    },
+    {
+      "start": 45.4,
+      "end": 45.54,
+      "text": "to",
+      "speakers": [
+        "Mówca 2"
+      ]
+    },
+    {
+      "start": 45.54,
+      "end": 45.68,
+      "text": "do",
+      "speakers": [
+        "Mówca 2"
+      ]
+    },
+    {
+      "start": 45.68,
+      "end": 46.0,
+      "text": "that,",
+      "speakers": [
+        "Mówca 2"
+      ]
+    },
+    {
+      "start": 46.56,
+      "end": 46.64,
+      "text": "can",
+      "speakers": [
+        "Mówca 2"
+      ]
+    },
+    {
+      "start": 46.64,
+      "end": 48.6,
+      "text": "I",
+      "speakers": [
+        "Mówca 2"
+      ]
+    },
+    {
+      "start": 48.6,
+      "end": 49.04,
+      "text": "Mm",
+      "speakers": []
+    },
+    {
+      "start": 49.04,
+      "end": 53.0,
+      "text": "-hmm,",
+      "speakers": []
+    },
+    {
+      "start": 53.54,
+      "end": 55.34,
+      "text": "-hmm,",
+      "speakers": [
+        "Mówca 2"
+      ]
+    },
+    {
+      "start": 55.34,
+      "end": 55.74,
+      "text": "mm",
+      "speakers": [
+        "Mówca 1"
+      ]
+    },
+    {
+      "start": 55.74,
+      "end": 56.08,
+      "text": "-hmm,",
+      "speakers": [
+        "Mówca 1"
+      ]
+    },
+    {
+      "start": 56.44,
+      "end": 59.46,
+      "text": "mm",
+      "speakers": [
+        "Mówca 1"
+      ]
+    },
+    {
+      "start": 59.46,
+      "end": 59.76,
+      "text": "-hmm.",
+      "speakers": [
+        "Mówca 2"
+      ]
+    }
+  ]
+}

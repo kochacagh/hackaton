@@ -1,0 +1,10 @@
+{
+  "clip": "hear_p_001",
+  "question": "Who says that there is an audio player?",
+  "answer": "Nie mogę wskazać mówcy: transkrypcja nie zawiera diarizacji.",
+  "confidence": "low",
+  "evidence": [],
+  "abstained": true,
+  "reason": "speaker_attribution_unavailable",
+  "asr_warnings": []
+}

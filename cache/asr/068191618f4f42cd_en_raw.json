@@ -1,0 +1,87 @@
+{
+  "request": {
+    "file": "hear_p_005.wav",
+    "language": "en",
+    "audio_mode": "raw"
+  },
+  "latency_sec": 7.718,
+  "response": {
+    "text": "Here is the opening, acquaintance, tool training. Well, the tools, I think we already, I guess the tool is really our computer, as far as I can see. We get, each of us will get instructions and we'll take it from there. Project plan that falls under the same heading pretty much. I don't think we have any great discussion at this point. Here is what this thing should be. This thing we are going to design. It's a new remote control. Should be original, trendy, and of course user-friendly. So maybe you want to make some notes of that. Thank you.",
+    "language": "en",
+    "language_probability": 1.0,
+    "segments": [
+      {
+        "id": 1,
+        "start": 0.0,
+        "end": 5.5,
+        "text": " Here is the opening, acquaintance, tool training."
+      },
+      {
+        "id": 2,
+        "start": 5.5,
+        "end": 11.7,
+        "text": " Well, the tools, I think we already, I guess the tool is really our computer, as far as"
+      },
+      {
+        "id": 3,
+        "start": 11.7,
+        "end": 12.7,
+        "text": " I can see."
+      },
+      {
+        "id": 4,
+        "start": 12.7,
+        "end": 18.38,
+        "text": " We get, each of us will get instructions and we'll take it from there."
+      },
+      {
+        "id": 5,
+        "start": 18.38,
+        "end": 21.92,
+        "text": " Project plan that falls under the same heading pretty much."
+      },
+      {
+        "id": 6,
+        "start": 21.92,
+        "end": 29.76,
+        "text": " I don't think we have any great discussion at this point."
+      },
+      {
+        "id": 7,
+        "start": 29.76,
+        "end": 31.88,
+        "text": " Here is what this thing should be."
+      },
+      {
+        "id": 8,
+        "start": 31.88,
+        "end": 34.88,
+        "text": " This thing we are going to design."
+      },
+      {
+        "id": 9,
+        "start": 34.88,
+        "end": 37.92,
+        "text": " It's a new remote control."
+      },
+      {
+        "id": 10,
+        "start": 37.92,
+        "end": 43.38,
+        "text": " Should be original, trendy, and of course user-friendly."
+      },
+      {
+        "id": 11,
+        "start": 43.38,
+        "end": 48.76,
+        "text": " So maybe you want to make some notes of that."
+      },
+      {
+        "id": 12,
+        "start": 59.76,
+        "end": 89.74,
+        "text": " Thank you."
+      }
+    ]
+  }
+}

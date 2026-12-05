@@ -1,0 +1,35 @@
+{
+  "clip": "part012",
+  "question": "what does maverick mean in context of conversatino",
+  "answer": "In the conversation, \"maverick\" refers to someone who occasionally breaks from party lines or mainstream positions—specifically, a politician who, at times, sides with the people rather than strictly following Republican policy. The speaker uses it to describe John McCain’s willingness to diverge from his party’s stance.",
+  "confidence": "medium",
+  "evidence": [
+    {
+      "segment_id": "S004",
+      "start": 8.4,
+      "end": 9.32,
+      "text": "and being a maverick."
+    },
+    {
+      "segment_id": "S008",
+      "start": 14.26,
+      "end": 20.04,
+      "text": "But what made him a quote unquote maverick is every once in a while, every once in a"
+    },
+    {
+      "segment_id": "S009",
+      "start": 20.04,
+      "end": 22.22,
+      "text": "while, I'd be like, wow, the Republicans are going too far."
+    },
+    {
+      "segment_id": "S010",
+      "start": 22.3,
+      "end": 23.36,
+      "text": "I'm going to side with the people."
+    }
+  ],
+  "abstained": false,
+  "reason": null,
+  "asr_warnings": []
+}

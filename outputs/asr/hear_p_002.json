@@ -1,0 +1,127 @@
+{
+  "clip": "hear_p_002",
+  "asr": {
+    "text": "Okay, go with that next. Yeah, it's so easy. So basically we've got to go and just do it. Weekend, weekend's still four days after that. Yeah, four. Still at the bottom of the mountain. I mean, I was a little bit too. I don't know if you have that much to do. Well, should you probably want to explore any other... How to quantify a razor? I can't remember what I'm supposed to do, by the way. Am I supposed to be going to move on to the other side? Mm-hmm.",
+    "language": "en",
+    "language_probability": 1.0,
+    "segments": [
+      {
+        "start": 0.0,
+        "end": 2.0,
+        "text": "Okay, go with that next.",
+        "speakers": [
+          "Mówca 1",
+          "Mówca 2"
+        ]
+      },
+      {
+        "start": 2.0,
+        "end": 4.0,
+        "text": "Yeah, it's so easy.",
+        "speakers": [
+          "Mówca 1",
+          "Mówca 2"
+        ]
+      },
+      {
+        "start": 12.0,
+        "end": 14.0,
+        "text": "So basically we've got to go and just do it.",
+        "speakers": [
+          "Mówca 1",
+          "Mówca 2"
+        ]
+      },
+      {
+        "start": 18.0,
+        "end": 20.0,
+        "text": "Weekend, weekend's still four days after that.",
+        "speakers": [
+          "Mówca 2"
+        ]
+      },
+      {
+        "start": 20.0,
+        "end": 22.0,
+        "text": "Yeah, four.",
+        "speakers": [
+          "Mówca 1",
+          "Mówca 2"
+        ]
+      },
+      {
+        "start": 22.0,
+        "end": 24.0,
+        "text": "Still at the bottom of the mountain.",
+        "speakers": [
+          "Mówca 1",
+          "Mówca 2"
+        ]
+      },
+      {
+        "start": 24.0,
+        "end": 26.0,
+        "text": "I mean, I was a little bit too.",
+        "speakers": [
+          "Mówca 1",
+          "Mówca 2"
+        ]
+      },
+      {
+        "start": 26.0,
+        "end": 29.0,
+        "text": "I don't know if you have that much to do.",
+        "speakers": [
+          "Mówca 1",
+          "Mówca 2"
+        ]
+      },
+      {
+        "start": 29.0,
+        "end": 33.0,
+        "text": "Well, should you probably want to explore any other...",
+        "speakers": [
+          "Mówca 1",
+          "Mówca 2"
+        ]
+      },
+      {
+        "start": 33.0,
+        "end": 40.0,
+        "text": "How to quantify a razor?",
+        "speakers": [
+          "Mówca 1",
+          "Mówca 2"
+        ]
+      },
+      {
+        "start": 40.0,
+        "end": 45.0,
+        "text": "I can't remember what I'm supposed to do, by the way.",
+        "speakers": [
+          "Mówca 1",
+          "Mówca 2"
+        ]
+      },
+      {
+        "start": 45.0,
+        "end": 48.0,
+        "text": "Am I supposed to be going to move on to the other side?",
+        "speakers": [
+          "Mówca 2"
+        ]
+      },
+      {
+        "start": 56.0,
+        "end": 59.6,
+        "text": "Mm-hmm.",
+        "speakers": [
+          "Mówca 1",
+          "Mówca 2"
+        ]
+      }
+    ],
+    "reason": null,
+    "warnings": []
+  }
+}

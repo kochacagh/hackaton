@@ -1,0 +1,21 @@
+{
+  "clip": "hear_p_001",
+  "question": "ile jest mówców",
+  "answer": "2",
+  "confidence": "high",
+  "evidence": [
+    {
+      "segment_id": "S010",
+      "start": 43.62,
+      "end": 51.56,
+      "text": "either we could do that you know when does the pop-up come either we can when you click on the",
+      "speakers": [
+        "Mówca 1",
+        "Mówca 2"
+      ]
+    }
+  ],
+  "abstained": false,
+  "reason": null,
+  "asr_warnings": []
+}

@@ -1,0 +1,87 @@
+{
+  "request": {
+    "file": "hear_p_001.wav",
+    "language": "en",
+    "audio_mode": "raw"
+  },
+  "latency_sec": 6.938,
+  "response": {
+    "text": "on the menu you can select a summarization box which pops up and an audio player. And I think the search works as well. So you can pop up a search. And it loads up just the background window, so empty. And so when you start you have to either open a particular observation or do a search and open it through that. Does that make sense? the transcription box has got a summarize button which doesn't do anything yet now I wonder how we want to do you know we want to pop up window with the speaker characterization either we could do that you know when does the pop-up come either we can when you click on the the ID, any sort of ID in the transcription box. Or we can put an extra few buttons next to the summarised box.",
+    "language": "en",
+    "language_probability": 1.0,
+    "segments": [
+      {
+        "id": 1,
+        "start": 0.0,
+        "end": 6.64,
+        "text": " on the menu you can select a summarization box which pops up and an audio player."
+      },
+      {
+        "id": 2,
+        "start": 8.74,
+        "end": 11.38,
+        "text": " And I think the search works as well."
+      },
+      {
+        "id": 3,
+        "start": 11.6,
+        "end": 12.62,
+        "text": " So you can pop up a search."
+      },
+      {
+        "id": 4,
+        "start": 13.04,
+        "end": 16.38,
+        "text": " And it loads up just the background window, so empty."
+      },
+      {
+        "id": 5,
+        "start": 17.04,
+        "end": 23.66,
+        "text": " And so when you start you have to either open a particular observation or do a search"
+      },
+      {
+        "id": 6,
+        "start": 23.66,
+        "end": 24.76,
+        "text": " and open it through that."
+      },
+      {
+        "id": 7,
+        "start": 26.38,
+        "end": 27.0,
+        "text": " Does that make sense?"
+      },
+      {
+        "id": 8,
+        "start": 27.0,
+        "end": 35.24,
+        "text": " the transcription box has got a summarize button which doesn't do anything yet"
+      },
+      {
+        "id": 9,
+        "start": 35.24,
+        "end": 43.62,
+        "text": " now I wonder how we want to do you know we want to pop up window with the speaker characterization"
+      },
+      {
+        "id": 10,
+        "start": 43.62,
+        "end": 51.56,
+        "text": " either we could do that you know when does the pop-up come either we can when you click on the"
+      },
+      {
+        "id": 11,
+        "start": 51.56,
+        "end": 54.92,
+        "text": " the ID, any sort of ID in the transcription box."
+      },
+      {
+        "id": 12,
+        "start": 55.64,
+        "end": 59.98,
+        "text": " Or we can put an extra few buttons next to the summarised box."
+      }
+    ]
+  }
+}

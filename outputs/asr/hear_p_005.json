@@ -1,0 +1,107 @@
+{
+  "clip": "hear_p_005",
+  "asr": {
+    "text": "Here is the opening, acquaintance, tool training. Well, the tools, I think we already, I guess the tool is really our computer, as far as I can see. We get, each of us will get instructions and we'll take it from there. Project plan that falls under the same heading pretty much. I don't think we have any great discussion at this point. Here is what this thing should be. This thing we are going to design. It's a new remote control. Should be original, trendy, and of course user-friendly. So maybe you want to make some notes of that. Thank you.",
+    "language": "en",
+    "language_probability": 1.0,
+    "segments": [
+      {
+        "start": 0.0,
+        "end": 5.5,
+        "text": "Here is the opening, acquaintance, tool training.",
+        "speakers": [
+          "Mówca 1"
+        ]
+      },
+      {
+        "start": 5.5,
+        "end": 11.7,
+        "text": "Well, the tools, I think we already, I guess the tool is really our computer, as far as",
+        "speakers": [
+          "Mówca 1"
+        ]
+      },
+      {
+        "start": 11.7,
+        "end": 12.7,
+        "text": "I can see.",
+        "speakers": [
+          "Mówca 1"
+        ]
+      },
+      {
+        "start": 12.7,
+        "end": 18.38,
+        "text": "We get, each of us will get instructions and we'll take it from there.",
+        "speakers": [
+          "Mówca 1"
+        ]
+      },
+      {
+        "start": 18.38,
+        "end": 21.92,
+        "text": "Project plan that falls under the same heading pretty much.",
+        "speakers": [
+          "Mówca 1"
+        ]
+      },
+      {
+        "start": 21.92,
+        "end": 29.76,
+        "text": "I don't think we have any great discussion at this point.",
+        "speakers": [
+          "Mówca 1"
+        ]
+      },
+      {
+        "start": 29.76,
+        "end": 31.88,
+        "text": "Here is what this thing should be.",
+        "speakers": [
+          "Mówca 1"
+        ]
+      },
+      {
+        "start": 31.88,
+        "end": 34.88,
+        "text": "This thing we are going to design.",
+        "speakers": [
+          "Mówca 1"
+        ]
+      },
+      {
+        "start": 34.88,
+        "end": 37.92,
+        "text": "It's a new remote control.",
+        "speakers": [
+          "Mówca 1"
+        ]
+      },
+      {
+        "start": 37.92,
+        "end": 43.38,
+        "text": "Should be original, trendy, and of course user-friendly.",
+        "speakers": [
+          "Mówca 1",
+          "Mówca 2"
+        ]
+      },
+      {
+        "start": 43.38,
+        "end": 48.76,
+        "text": "So maybe you want to make some notes of that.",
+        "speakers": [
+          "Mówca 1"
+        ]
+      },
+      {
+        "start": 59.76,
+        "end": 60.0,
+        "text": "Thank you.",
+        "speakers": []
+      }
+    ],
+    "reason": null,
+    "warnings": []
+  }
+}

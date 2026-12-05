@@ -1,0 +1,10 @@
+{
+  "clip": "hear_p_002",
+  "question": "what animals they mention",
+  "answer": "Brak wystarczających danych w transkrypcji.",
+  "confidence": "low",
+  "evidence": [],
+  "abstained": true,
+  "reason": "insufficient_transcript_evidence",
+  "asr_warnings": []
+}

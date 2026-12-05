@@ -1,0 +1,10 @@
+{
+  "clip": "part012",
+  "question": "who is called maverick?",
+  "answer": "Brak wystarczających danych w transkrypcji.",
+  "confidence": "low",
+  "evidence": [],
+  "abstained": true,
+  "reason": "insufficient_transcript_evidence",
+  "asr_warnings": []
+}

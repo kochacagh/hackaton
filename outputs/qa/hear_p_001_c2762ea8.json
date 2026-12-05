@@ -1,0 +1,17 @@
+{
+  "clip": "hear_p_001",
+  "question": "What can users select from the menu?",
+  "answer": "Użytkownicy mogą wybrać z menu pole podsumowania, które się wyświetla, oraz odtwarzacz audio.",
+  "confidence": "high",
+  "evidence": [
+    {
+      "segment_id": "S001",
+      "start": 0.0,
+      "end": 6.64,
+      "text": "on the menu you can select a summarization box which pops up and an audio player."
+    }
+  ],
+  "abstained": false,
+  "reason": null,
+  "asr_warnings": []
+}

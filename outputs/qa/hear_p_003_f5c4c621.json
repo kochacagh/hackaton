@@ -1,0 +1,41 @@
+{
+  "clip": "hear_p_003",
+  "question": "what are requirements of the product described?",
+  "answer": "The product must be original and not already available in stores; it should be trendy and appealing to a wide market while avoiding a bulky metal form; it must be user‑friendly for a broad demographic ranging from grandmothers to children and even pets.",
+  "confidence": "high",
+  "evidence": [
+    {
+      "segment_id": "S002",
+      "start": 2.06,
+      "end": 6.98,
+      "text": "We want it to be original, something that people haven't thought of,"
+    },
+    {
+      "segment_id": "S003",
+      "start": 7.02,
+      "end": 8.06,
+      "text": "it's not out in the shops."
+    },
+    {
+      "segment_id": "S004",
+      "start": 9.38,
+      "end": 14.82,
+      "text": "Trendy, appealing to a wide market, but not a hunk of metal."
+    },
+    {
+      "segment_id": "S005",
+      "start": 15.56,
+      "end": 20.12,
+      "text": "And user-friendly, grannies to kids, maybe even pooches,"
+    },
+    {
+      "segment_id": "S006",
+      "start": 20.2,
+      "end": 21.02,
+      "text": "should be able to use it."
+    }
+  ],
+  "abstained": false,
+  "reason": null,
+  "asr_warnings": []
+}
